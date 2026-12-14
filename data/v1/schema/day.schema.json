@@ -1,0 +1,2059 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://www.cameronsutcliff.com/magpie-data/schema/day.schema.json",
+ "title": "Magpie edition (magpie.day/1)",
+ "description": "One morning's edition of Magpie: every AI capability collected that day, ranked, with the editor's words, new possibilities, recommended viewing, rising repos, product updates, official constraints and security threats. Fields may be added; existing fields keep their meaning within magpie.day/1.",
+ "type": "object",
+ "required": [
+  "schema",
+  "date",
+  "generated_at",
+  "run",
+  "edition",
+  "coverage",
+  "top",
+  "events",
+  "topics"
+ ],
+ "properties": {
+  "schema": {
+   "const": "magpie.day/1"
+  },
+  "date": {
+   "type": "string",
+   "format": "date",
+   "description": "The edition's date in US Central time."
+  },
+  "generated_at": {
+   "type": "string",
+   "format": "date-time"
+  },
+  "run": {
+   "type": "object",
+   "properties": {
+    "where": {
+     "type": "string"
+    },
+    "editor": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "enriched": {
+     "type": "integer"
+    },
+    "seconds": {
+     "type": "number"
+    },
+    "threats": {
+     "type": "object",
+     "description": "The threats lane's receipt: editor lane, candidate counts, what was dropped and why, and each security source's health.",
+     "properties": {
+      "lane": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "candidates": {
+       "type": "integer"
+      },
+      "classified": {
+       "type": "integer"
+      },
+      "rejected": {
+       "type": "integer"
+      },
+      "deferred": {
+       "type": "integer"
+      },
+      "dropped": {
+       "type": "array"
+      },
+      "errors": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "sources": {
+       "type": "array"
+      }
+     }
+    }
+   }
+  },
+  "edition": {
+   "type": "object",
+   "properties": {
+    "headline": {
+     "type": "string"
+    },
+    "dek": {
+     "type": "string"
+    },
+    "read_minutes": {
+     "type": "integer"
+    },
+    "backfilled": {
+     "type": "boolean",
+     "description": "Rebuilt from archives after the fact."
+    },
+    "note": {
+     "type": "string"
+    }
+   }
+  },
+  "coverage": {
+   "type": "object",
+   "properties": {
+    "events": {
+     "type": "integer"
+    },
+    "items": {
+     "type": "integer"
+    },
+    "sources_ok": {
+     "type": "integer"
+    },
+    "sources_total": {
+     "type": "integer"
+    },
+    "watch": {
+     "type": "object",
+     "description": "What Magpie watches: feeds, live APIs, YouTube channels, X accounts."
+    },
+    "sources": {
+     "type": "array"
+    }
+   }
+  },
+  "top": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "description": "The day's five leads, as event ids in rank order."
+  },
+  "events": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/event"
+   },
+   "description": "Up to 260 capabilities, ranked."
+  },
+  "possibilities": {
+   "type": "object",
+   "properties": {
+    "items": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/possibility"
+     }
+    },
+    "note": {
+     "type": "string"
+    },
+    "pool": {
+     "type": "object",
+     "description": "What the ideas were drawn from: today's edited capabilities, the library capabilities retrieved for them, how many were checked live, and which were dropped as gone or archived (`not_live`) or could not be checked (`unchecked`).",
+     "properties": {
+      "today": {
+       "type": "integer"
+      },
+      "library": {
+       "type": "integer"
+      },
+      "checked": {
+       "type": "integer"
+      },
+      "not_live": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "unchecked": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      }
+     }
+    }
+   },
+   "description": "Reasoned ideas built from the day's capabilities and the earlier ones they lift (the library), not reported news."
+  },
+  "viewing": {
+   "type": "object",
+   "properties": {
+    "items": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/video"
+     }
+    },
+    "considered": {
+     "type": "integer"
+    },
+    "watch": {
+     "type": "integer"
+    },
+    "skim": {
+     "type": "integer"
+    },
+    "skip": {
+     "type": "integer"
+    }
+   },
+   "description": "Videos judged worth watching from their transcripts."
+  },
+  "rising": {
+   "type": "object",
+   "properties": {
+    "day": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/rising"
+     }
+    },
+    "week": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/rising"
+     }
+    },
+    "month": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/rising"
+     }
+    },
+    "new": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/rising"
+     }
+    }
+   }
+  },
+  "updates": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "date": {
+      "type": "string"
+     },
+     "vendor": {
+      "type": "string"
+     },
+     "product": {
+      "type": "string"
+     },
+     "title": {
+      "type": "string"
+     },
+     "url": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string"
+     },
+     "summary": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "topics": {
+   "type": "object",
+   "additionalProperties": {
+    "type": "string"
+   },
+   "description": "Topic id to label."
+  },
+  "hats": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "label": {
+      "type": "string"
+     },
+     "question": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "constraints": {
+   "type": "object",
+   "description": "Official actions with a document that make AI harder, slower or costlier to train, publish, host, reach or buy. New ones first, then those still open.",
+   "properties": {
+    "items": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/constraint"
+     }
+    },
+    "layers": {
+     "type": "object",
+     "additionalProperties": {
+      "type": "string"
+     }
+    },
+    "lane": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "candidates": {
+     "type": "integer"
+    },
+    "classified": {
+     "type": "integer"
+    },
+    "dropped": {
+     "type": "array"
+    },
+    "errors": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "note": {
+     "type": "string"
+    },
+    "rejected": {
+     "type": "integer",
+     "description": "Candidates the editor judged not to be an official action today."
+    },
+    "deferred": {
+     "type": "integer",
+     "description": "New candidates over the per-run limit; they are classified on the next run."
+    }
+   }
+  },
+  "trackers": {
+   "type": "object",
+   "properties": {
+    "gap": {
+     "type": "object",
+     "description": "How far open-weight models trail the closed frontier on Epoch AI's Capabilities Index (CC BY 4.0).",
+     "properties": {
+      "lag_months": {
+       "type": "number",
+       "description": "At the open frontier's latest release: months since a closed model first reached the same score."
+      },
+      "today_months": {
+       "type": "number",
+       "description": "From that closed model to this edition's date; grows until an open model moves the frontier."
+      },
+      "points_behind": {
+       "type": "number"
+      },
+      "open": {
+       "type": [
+        "object",
+        "null"
+       ],
+       "properties": {
+        "model": {
+         "type": "string"
+        },
+        "org": {
+         "type": "string"
+        },
+        "country": {
+         "type": "string"
+        },
+        "date": {
+         "type": "string"
+        },
+        "eci": {
+         "type": "number"
+        }
+       }
+      },
+      "closed_match": {
+       "type": [
+        "object",
+        "null"
+       ],
+       "properties": {
+        "model": {
+         "type": "string"
+        },
+        "org": {
+         "type": "string"
+        },
+        "country": {
+         "type": "string"
+        },
+        "date": {
+         "type": "string"
+        },
+        "eci": {
+         "type": "number"
+        }
+       }
+      },
+      "closed_frontier": {
+       "type": [
+        "object",
+        "null"
+       ],
+       "properties": {
+        "model": {
+         "type": "string"
+        },
+        "org": {
+         "type": "string"
+        },
+        "country": {
+         "type": "string"
+        },
+        "date": {
+         "type": "string"
+        },
+        "eci": {
+         "type": "number"
+        }
+       }
+      },
+      "china": {
+       "type": [
+        "object",
+        "null"
+       ],
+       "properties": {
+        "model": {
+         "type": "string"
+        },
+        "org": {
+         "type": "string"
+        },
+        "country": {
+         "type": "string"
+        },
+        "date": {
+         "type": "string"
+        },
+        "eci": {
+         "type": "number"
+        }
+       }
+      },
+      "us": {
+       "type": [
+        "object",
+        "null"
+       ],
+       "properties": {
+        "model": {
+         "type": "string"
+        },
+        "org": {
+         "type": "string"
+        },
+        "country": {
+         "type": "string"
+        },
+        "date": {
+         "type": "string"
+        },
+        "eci": {
+         "type": "number"
+        }
+       }
+      },
+      "history": {
+       "type": "array"
+      },
+      "source": {
+       "type": "object"
+      },
+      "method": {
+       "type": "string"
+      }
+     }
+    },
+    "hardware": {
+     "type": "object",
+     "description": "What it costs to run open weights at home: specs from makers, dated list and street prices.",
+     "properties": {
+      "reference": {
+       "type": "object"
+      },
+      "finding": {
+       "type": "string"
+      },
+      "method": {
+       "type": "string"
+      },
+      "devices": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "id": {
+          "type": "string"
+         },
+         "name": {
+          "type": "string"
+         },
+         "memory_gb": {
+          "type": "number"
+         },
+         "bandwidth_gbs": {
+          "type": "number"
+         },
+         "list": {
+          "type": [
+           "object",
+           "null"
+          ]
+         },
+         "street": {
+          "type": [
+           "object",
+           "null"
+          ]
+         },
+         "first_list": {
+          "type": [
+           "object",
+           "null"
+          ]
+         },
+         "list_change_pct": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "street_premium_pct": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "ceiling_tps": {
+          "type": "number",
+          "description": "Bandwidth divided by the reference model's size: the decode ceiling."
+         },
+         "fits_b": {
+          "type": "integer",
+          "description": "Largest model, in billions of parameters at 4-bit, that fits in memory."
+         },
+         "dollars_per_gbs": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "stale": {
+          "type": "boolean"
+         }
+        }
+       }
+      }
+     }
+    },
+    "errors": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "read": {
+   "type": "object",
+   "description": "The read under the headline: two or three paragraphs on the day's top-ranked events, each leading with its finding and citing the events it draws on. A paragraph that states a number its events do not is dropped.",
+   "properties": {
+    "items": {
+     "type": "array",
+     "maxItems": 3,
+     "items": {
+      "type": "object",
+      "required": [
+       "lead",
+       "ids"
+      ],
+      "properties": {
+       "lead": {
+        "type": "string"
+       },
+       "body": {
+        "type": "string"
+       },
+       "ids": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    },
+    "lane": {
+     "type": "string"
+    },
+    "offered": {
+     "type": "integer"
+    },
+    "kept": {
+     "type": "integer"
+    },
+    "note": {
+     "type": "string"
+    },
+    "errors": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "threats": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/threat"
+   },
+   "description": "Threats sighted today, newest and most severe first, then critical and high threats first seen in the last week. Every threat stays in the register at threats.json."
+  },
+  "recent": {
+   "$ref": "#/$defs/recent"
+  },
+  "findings": {
+   "type": "object",
+   "description": "One code-built line per empty section: \"No new constraint today. Latest: <title> (<date>)\"; for threats \"No new threat today. Most serious still open: <title> (<severity>, <date>)\"; with nothing recent, \"No threats recorded since <date> (<title>, <status>)\".",
+   "properties": {
+    "constraints": {
+     "type": "string"
+    },
+    "threats": {
+     "type": "string"
+    },
+    "possibilities": {
+     "type": "string"
+    },
+    "ripples": {
+     "type": "string"
+    },
+    "viewing": {
+     "type": "string"
+    }
+   }
+  },
+  "radar": {
+   "type": "object",
+   "description": "Public Thoughtworks Technology Radar volume metadata and match count for this edition.",
+   "required": [
+    "volume",
+    "published",
+    "url",
+    "blips",
+    "matched_events"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "volume": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "published": {
+     "type": "string",
+     "pattern": "^\\d{4}-\\d{2}$"
+    },
+    "url": {
+     "type": "string",
+     "format": "uri"
+    },
+    "pdf_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "format": "uri"
+    },
+    "blips": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "matched_events": {
+     "type": "integer",
+     "minimum": 0
+    }
+   }
+  }
+ },
+ "$defs": {
+  "source": {
+   "type": "object",
+   "required": [
+    "name",
+    "url",
+    "title"
+   ],
+   "properties": {
+    "name": {
+     "type": "string",
+     "description": "The source that carried it, e.g. 'X: @handle' or 'Hacker News'."
+    },
+    "kind": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "repo, model, space, paper, social, video, newsletter, blog, changelog, community or news."
+    },
+    "url": {
+     "type": "string",
+     "format": "uri"
+    },
+    "title": {
+     "type": "string"
+    },
+    "discussion": {
+     "type": "string",
+     "format": "uri",
+     "description": "A discussion thread, when the source has one."
+    }
+   }
+  },
+  "integration": {
+   "type": "object",
+   "required": [
+    "name"
+   ],
+   "properties": {
+    "name": {
+     "type": "string",
+     "description": "The tool, model or platform, spelled as the event's own title, summary, context or source titles spell it."
+    },
+    "how": {
+     "type": "string",
+     "description": "Up to about ten words on how they connect."
+    }
+   },
+   "additionalProperties": false
+  },
+  "event": {
+   "type": "object",
+   "required": [
+    "id",
+    "key",
+    "kind",
+    "title",
+    "url",
+    "topics",
+    "evidence",
+    "signal",
+    "impact",
+    "sources",
+    "mentions"
+   ],
+   "properties": {
+    "id": {
+     "type": "string",
+     "description": "A hash of the capability's canonical key: the same capability has the same id on every day it appears. Its page on one edition is /magpie/c/<date>-<id>."
+    },
+    "key": {
+     "type": "string",
+     "description": "Canonical key: gh:owner/repo, hf:org/model, hfs:org/space, arxiv:id, or url:host/path."
+    },
+    "kind": {
+     "type": "string",
+     "description": "The lead source's kind, or `constraint` for an official action that makes AI harder to use (see `constraint`)."
+    },
+    "title": {
+     "type": "string"
+    },
+    "summary": {
+     "type": "string"
+    },
+    "url": {
+     "type": "string",
+     "format": "uri"
+    },
+    "maker": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Who made it, not who it targets."
+    },
+    "vendors": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "topics": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "description": "Topic ids; labels are in the day's `topics` map."
+    },
+    "evidence": {
+     "enum": [
+      "reported",
+      "reproduced",
+      "corroborated",
+      "official"
+     ],
+     "description": "reported: one source group. reproduced: something runnable plus two or more groups. corroborated: three or more groups. official: the issuer's own document (constraints only)."
+    },
+    "signal": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 100,
+     "description": "Computed by code from novelty, actionability, momentum, corroboration, trust and ripple."
+    },
+    "impact": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 5,
+     "description": "How far it ripples into other technology, rated by the editor (0 when unedited)."
+    },
+    "rank_score": {
+     "type": "number"
+    },
+    "metrics": {
+     "type": "object",
+     "additionalProperties": {
+      "type": "number"
+     },
+     "description": "Momentum numbers such as stars_day, stars_week, hn_points, hf_trending."
+    },
+    "doubt": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Present when X flagged it: a Community Note or credible pushback, level 2 or 3.",
+     "properties": {
+      "level": {
+       "type": "integer"
+      },
+      "note": {
+       "type": "string"
+      },
+      "url": {
+       "type": [
+        "string",
+        "null"
+       ]
+      }
+     }
+    },
+    "sources": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/source"
+     }
+    },
+    "mentions": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/source"
+     },
+     "description": "Sources that mentioned it while covering something else."
+    },
+    "brief": {
+     "type": "object",
+     "description": "Written by the editor for the strongest candidates. The editor cannot change scores or add facts.",
+     "properties": {
+      "headline": {
+       "type": "string"
+      },
+      "newly_possible": {
+       "type": "string"
+      },
+      "why": {
+       "type": "string"
+      },
+      "try": {
+       "type": "string"
+      },
+      "limits": {
+       "type": "string"
+      },
+      "impact": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "hype": {
+       "type": "boolean"
+      },
+      "ripples": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "topic": {
+          "type": "string"
+         },
+         "effect": {
+          "type": [
+           "string",
+           "null"
+          ]
+         }
+        }
+       }
+      },
+      "hats": {
+       "type": "object",
+       "additionalProperties": {
+        "type": "string"
+       },
+       "description": "The same capability read through roles such as architect or security engineer."
+      },
+      "works_with": {
+       "type": "array",
+       "maxItems": 5,
+       "items": {
+        "$ref": "#/$defs/integration"
+       },
+       "description": "Named integrations: tools, models or platforms the capability integrates with, runs on or plugs into. Code keeps a name only if the event's own text spells it; it is not the capability (its title, a part of the title, its repo, model or owner, with or without a version), a leading part of its maker's name, or a source that reported it; every number in the item is in that text; and the redaction gate passes it. Checked again when a cached brief is reused. Absent when none survive."
+      },
+      "harder": {
+       "type": "string",
+       "description": "Constraints only: what becomes harder, slower, costlier or impossible, and for whom."
+      },
+      "who": {
+       "type": "string",
+       "description": "Constraints only: who is affected."
+      }
+     }
+    },
+    "constraint": {
+     "$ref": "#/$defs/constraint_fields",
+     "description": "Present when kind is constraint."
+    },
+    "reported": {
+     "type": "string",
+     "format": "date",
+     "description": "A follow-up: the latest earlier edition (of the last 14) that wrote this capability up. Its words say only what is new since then."
+    },
+    "page_url": {
+     "type": "string",
+     "format": "uri",
+     "pattern": "^https://www\\.cameronsutcliff\\.com/magpie/c/\\d{4}-\\d{2}-\\d{2}-[0-9a-f]{12}$",
+     "description": "This capability's own page on this edition: the edition's date and its id. It never moves; the same capability on another day has its own."
+    },
+    "radar": {
+     "type": "array",
+     "minItems": 1,
+     "description": "Matched Thoughtworks Technology Radar blips for this capability.",
+     "items": {
+      "type": "object",
+      "required": [
+       "name",
+       "slug",
+       "quadrant",
+       "ring",
+       "is_new",
+       "url",
+       "volume"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "name": {
+        "type": "string",
+        "minLength": 1
+       },
+       "slug": {
+        "type": "string",
+        "minLength": 1
+       },
+       "quadrant": {
+        "enum": [
+         "techniques",
+         "tools",
+         "platforms",
+         "languages-and-frameworks"
+        ]
+       },
+       "ring": {
+        "enum": [
+         "Adopt",
+         "Trial",
+         "Assess",
+         "Caution",
+         "Hold"
+        ]
+       },
+       "is_new": {
+        "type": "boolean"
+       },
+       "url": {
+        "type": "string",
+        "format": "uri"
+       },
+       "volume": {
+        "type": "integer",
+        "minimum": 1
+       }
+      }
+     }
+    },
+    "sdlc_stages": {
+     "type": "array",
+     "minItems": 1,
+     "maxItems": 3,
+     "description": "Deterministic software lifecycle stages tagged by code.",
+     "items": {
+      "enum": [
+       "spec",
+       "build",
+       "test",
+       "review",
+       "deploy",
+       "operate",
+       "govern"
+      ]
+     }
+    }
+   }
+  },
+  "possibility": {
+   "type": "object",
+   "required": [
+    "title",
+    "ingredients"
+   ],
+   "properties": {
+    "title": {
+     "type": "string",
+     "description": "The consequence, stated as a claim."
+    },
+    "connection": {
+     "type": "string"
+    },
+    "ingredients": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "description": "Event ids, at least one from that day. Others may come from any earlier edition (the library)."
+    },
+    "ingredient_refs": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string"
+       },
+       "title": {
+        "type": "string"
+       },
+       "date": {
+        "type": "string",
+        "format": "date",
+        "description": "The edition the ingredient's text comes from."
+       },
+       "today": {
+        "type": "boolean",
+        "description": "True when the ingredient is in that day's edition."
+       },
+       "maker": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "url": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "first_seen": {
+        "type": "string",
+        "format": "date",
+        "description": "The first edition the ingredient appeared in."
+       }
+      }
+     }
+    },
+    "context": {
+     "type": "string"
+    },
+    "chain": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "description": "What changed, the mechanism, then two 'and then what' steps."
+    },
+    "who": {
+     "type": "string"
+    },
+    "variable": {
+     "type": "string"
+    },
+    "versus": {
+     "type": "string"
+    },
+    "smallest_test": {
+     "type": "string"
+    },
+    "disconfirm": {
+     "type": "string"
+    },
+    "effort": {
+     "enum": [
+      "an afternoon",
+      "a week",
+      "a month",
+      "a quarter"
+     ]
+    },
+    "scores": {
+     "type": "object",
+     "properties": {
+      "novelty": {
+       "type": "integer",
+       "minimum": 1,
+       "maximum": 5
+      },
+      "feasibility": {
+       "type": "integer",
+       "minimum": 1,
+       "maximum": 5
+      },
+      "value": {
+       "type": "integer",
+       "minimum": 1,
+       "maximum": 5
+      },
+      "evidence": {
+       "type": "integer",
+       "minimum": 1,
+       "maximum": 5
+      }
+     }
+    },
+    "rank": {
+     "type": "number",
+     "description": "amplification x value x feasibility x sqrt(evidence) x sqrt(novelty) / (1 + effort days / 30)."
+    },
+    "mix": {
+     "enum": [
+      "today_x_today",
+      "today_x_library"
+     ],
+     "description": "today_x_today: every ingredient is in that day's edition. today_x_library: at least one comes from an earlier edition."
+    },
+    "amplification": {
+     "type": "object",
+     "required": [
+      "factor"
+     ],
+     "description": "How much the idea lifts something that had already taken hold: 1 plus the adoption of its most established ingredient. The rank is multiplied by `factor`; 1 when every ingredient is new that day.",
+     "properties": {
+      "factor": {
+       "type": "number",
+       "minimum": 1,
+       "maximum": 2
+      },
+      "lifts": {
+       "type": "string",
+       "description": "The id of that ingredient."
+      },
+      "adoption": {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 1,
+       "description": "The mean of days seen (of 7), peak signal (of 100), stars gained (log scale, of 10,000) and works-with neighbours (of 6; combined in a possibility or covered by the same post), each capped at 1, all from the editions before that day."
+      },
+      "signals": {
+       "type": "object",
+       "properties": {
+        "first_seen": {
+         "type": "string",
+         "format": "date"
+        },
+        "days_seen": {
+         "type": "integer"
+        },
+        "featured": {
+         "type": "integer"
+        },
+        "peak": {
+         "type": "number"
+        },
+        "stars_gained": {
+         "type": "integer"
+        },
+        "works_with": {
+         "type": "integer"
+        }
+       }
+      }
+     }
+    },
+    "builds_on": {
+     "type": "object",
+     "description": "The earlier Magpie possibility this one builds on (MAGPIE_BUILD_ON_IDEAS=1). It is not an ingredient. id is that possibility's id (in editions before 2026-10-24, its place in the pool: idea-<date>-<position>), url its page.",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "date": {
+       "type": "string",
+       "format": "date"
+      },
+      "title": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     }
+    },
+    "id": {
+     "type": "string",
+     "pattern": "^\\d{4}-\\d{2}-\\d{2}-[a-z0-9-]+$",
+     "description": "Its page, /magpie/i/<id>: the edition date and the first six words of the title, with -2 and on for a repeat that day. Set by code, never by the model."
+    },
+    "page_url": {
+     "type": "string",
+     "format": "uri",
+     "pattern": "^https://www\\.cameronsutcliff\\.com/magpie/i/\\d{4}-\\d{2}-\\d{2}-[a-z0-9][a-z0-9-]{0,99}$",
+     "description": "Its page, /magpie/i/<id>."
+    }
+   }
+  },
+  "video": {
+   "type": "object",
+   "required": [
+    "platform",
+    "id",
+    "url",
+    "title"
+   ],
+   "properties": {
+    "platform": {
+     "enum": [
+      "youtube",
+      "x"
+     ]
+    },
+    "id": {
+     "type": "string"
+    },
+    "url": {
+     "type": "string",
+     "format": "uri"
+    },
+    "title": {
+     "type": "string"
+    },
+    "channel": {
+     "type": "string"
+    },
+    "duration_s": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "thumbnail": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "why": {
+     "type": "string"
+    },
+    "learn": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "audience": {
+     "type": "string"
+    },
+    "caution": {
+     "type": "string"
+    },
+    "verdict": {
+     "type": "string"
+    },
+    "scores": {
+     "type": "object",
+     "properties": {
+      "substance": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "novelty": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "hype": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      }
+     }
+    }
+   }
+  },
+  "rising": {
+   "type": "object",
+   "required": [
+    "repo"
+   ],
+   "properties": {
+    "repo": {
+     "type": "string",
+     "description": "owner/name"
+    },
+    "description": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "language": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "stars_total": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "stars_window": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "window": {
+     "type": "string"
+    },
+    "rank": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "ai": {
+     "type": [
+      "boolean",
+      "null"
+     ]
+    },
+    "created_at": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "readme": {
+     "type": "string",
+     "description": "The opening of the README as plain text."
+    },
+    "buzz": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/source"
+     },
+     "description": "Posts, videos, threads and newsletters that mentioned it that day."
+    },
+    "event_id": {
+     "type": "string",
+     "description": "The capability event for this repo, when it is published."
+    }
+   }
+  },
+  "constraint_fields": {
+   "type": "object",
+   "properties": {
+    "status": {
+     "enum": [
+      "proposed",
+      "draft",
+      "final",
+      "in_force",
+      "withdrawn"
+     ]
+    },
+    "instrument": {
+     "enum": [
+      "law",
+      "bill",
+      "rule",
+      "order",
+      "export_control",
+      "procurement",
+      "standard",
+      "guidance",
+      "court",
+      "company_notice"
+     ]
+    },
+    "layers": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "training",
+       "publishing",
+       "hosting",
+       "access",
+       "chips",
+       "distribution",
+       "data",
+       "use"
+      ]
+     },
+     "description": "Where it acts: training runs, publishing weights, hosting and procurement, access to models, chips and memory, model hubs, training data, or use in one sector."
+    },
+    "jurisdiction": {
+     "type": "string"
+    },
+    "issuer": {
+     "type": "string"
+    },
+    "effective": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "format": "date",
+     "description": "From the issuer's own data, or a date the document text states."
+    },
+    "comment_deadline": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "format": "date"
+    },
+    "access_now": {
+     "type": "boolean",
+     "description": "In force and changes who can use an existing model or product today. Only these may lead the page."
+    },
+    "doc_url": {
+     "type": "string",
+     "format": "uri"
+    },
+    "primary": {
+     "type": "boolean",
+     "description": "The source is the issuer's own document or notice."
+    }
+   }
+  },
+  "constraint": {
+   "type": "object",
+   "required": [
+    "id",
+    "key",
+    "headline",
+    "harder",
+    "status",
+    "layers",
+    "url",
+    "first_seen",
+    "signal"
+   ],
+   "properties": {
+    "id": {
+     "type": "string"
+    },
+    "key": {
+     "type": "string",
+     "description": "policy:fr:<document number> for the Federal Register, else policy:<page key>."
+    },
+    "headline": {
+     "type": "string"
+    },
+    "title": {
+     "type": "string",
+     "description": "The document's own title."
+    },
+    "harder": {
+     "type": "string"
+    },
+    "who": {
+     "type": "string"
+    },
+    "why": {
+     "type": "string"
+    },
+    "limits": {
+     "type": "string"
+    },
+    "status": {
+     "$ref": "#/$defs/constraint_fields/properties/status"
+    },
+    "instrument": {
+     "$ref": "#/$defs/constraint_fields/properties/instrument"
+    },
+    "layers": {
+     "$ref": "#/$defs/constraint_fields/properties/layers"
+    },
+    "jurisdiction": {
+     "type": "string"
+    },
+    "issuer": {
+     "type": "string"
+    },
+    "effective": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "comment_deadline": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "access_now": {
+     "type": "boolean"
+    },
+    "impact": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 5
+    },
+    "ripples": {
+     "type": "array"
+    },
+    "hats": {
+     "type": "object"
+    },
+    "url": {
+     "type": "string",
+     "format": "uri"
+    },
+    "doc_url": {
+     "type": "string",
+     "format": "uri"
+    },
+    "primary": {
+     "type": "boolean"
+    },
+    "sources": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "title": {
+        "type": "string"
+       }
+      }
+     }
+    },
+    "first_seen": {
+     "type": "string",
+     "format": "date"
+    },
+    "last_seen": {
+     "type": "string",
+     "format": "date"
+    },
+    "signal": {
+     "type": "number",
+     "description": "Computed by code from status, reach, primary source, novelty, urgency and impact."
+    },
+    "new": {
+     "type": "boolean",
+     "description": "First seen in this edition. The rest are still open: a deadline or effective date ahead, or seen in the last 7 days."
+    }
+   }
+  },
+  "threat": {
+   "type": "object",
+   "description": "A security event that changes what is safe to run, trust or depend on when building with or running AI. It always rests on a primary document. Code sets every enum; title, headline, summary and actions are the editor's words, checked against the documents (numbers, versions and dates must appear there; quote is verbatim).",
+   "required": [
+    "id",
+    "kind",
+    "category",
+    "title",
+    "headline",
+    "summary",
+    "severity",
+    "exploited",
+    "status",
+    "act_now",
+    "affects",
+    "fixed_in",
+    "actions",
+    "who",
+    "first_seen",
+    "doc",
+    "sources",
+    "quote",
+    "evidence"
+   ],
+   "properties": {
+    "id": {
+     "type": "string",
+     "description": "thr-<published or first seen>-<slug>; stable once recorded."
+    },
+    "kind": {
+     "const": "threat"
+    },
+    "category": {
+     "enum": [
+      "trust-infrastructure",
+      "supply-chain",
+      "ai-framework-vuln",
+      "model-or-agent-attack",
+      "platform-breach",
+      "exploited-vuln",
+      "model-or-agent-failure"
+     ]
+    },
+    "title": {
+     "type": "string"
+    },
+    "headline": {
+     "type": "string"
+    },
+    "summary": {
+     "type": "string"
+    },
+    "severity": {
+     "enum": [
+      "critical",
+      "high",
+      "medium"
+     ],
+     "description": "From the source when it states one (the advisory's rating, a CVSS score, the CVE record). Otherwise the editor's estimate, clamped, capped at high for trust infrastructure, with severity_basis \"editor\" (show it as an editor's estimate). Anything below medium is dropped."
+    },
+    "severity_basis": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Where the severity came from: advisory rating, CVSS <score>, CVSS <score> (CNA or ADP), or editor."
+    },
+    "exploited": {
+     "type": [
+      "boolean",
+      "null"
+     ],
+     "description": "true only for a CISA KEV entry or when the primary document says so in an unnegated sentence (see exploited_quote); otherwise null, never false. Never set by the model."
+    },
+    "status": {
+     "enum": [
+      "active",
+      "mitigated",
+      "patched",
+      "disputed"
+     ],
+     "description": "Set by code from the documents: disputed when one disputes it explicitly, patched when a fixed version is stated, mitigated when a revocation or block is stated, else active."
+    },
+    "act_now": {
+     "type": "boolean",
+     "description": "Computed: severity critical or high, and something to do (fixed versions or actions)."
+    },
+    "affects": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "name"
+      ],
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "ecosystem": {
+        "type": "string"
+       },
+       "versions": {
+        "type": "string"
+       }
+      }
+     },
+     "description": "Each package and its versions come from structured data or appear together in one line, table row or sentence of a source document."
+    },
+    "fixed_in": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "name"
+      ],
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "version": {
+        "type": "string"
+       }
+      }
+     },
+     "description": "As affects: structured, or package and version together in one line, table row or sentence of a source document."
+    },
+    "actions": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "description": "Built by code from fixed_in (\"Update <package> to <version> or later\"), then at most two editor actions, each backed by a verbatim quote (action_quotes)."
+    },
+    "who": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "published": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "format": "date"
+    },
+    "first_seen": {
+     "type": "string",
+     "format": "date"
+    },
+    "updated": {
+     "type": "string",
+     "format": "date"
+    },
+    "last_seen": {
+     "type": "string",
+     "format": "date",
+     "description": "The last edition that sighted it."
+    },
+    "cves": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "kev": {
+     "type": "boolean",
+     "description": "Listed in CISA's Known Exploited Vulnerabilities catalog."
+    },
+    "doc": {
+     "type": "string",
+     "format": "uri",
+     "description": "The primary document."
+    },
+    "sources": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "name",
+       "url"
+      ],
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string",
+        "format": "uri"
+       },
+       "primary": {
+        "type": "boolean"
+       },
+       "official": {
+        "type": "boolean"
+       }
+      }
+     }
+    },
+    "quote": {
+     "type": "string",
+     "description": "4 to 60 words copied verbatim from the primary document."
+    },
+    "evidence": {
+     "enum": [
+      "official",
+      "reported",
+      "corroborated"
+     ],
+     "description": "official: a primary document from the issuer, the affected vendor or an advisory authority; corroborated: two or more independent sources; reported: one."
+    },
+    "key": {
+     "type": "string",
+     "description": "Internal identity: threat:<CVE, GHSA or OSV id>, threat:bz:<bug>, or a page key."
+    },
+    "idents": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "description": "Every document identity merged into it."
+    },
+    "exploited_quote": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "The words of the primary document that state exploitation, verbatim."
+    },
+    "action_quotes": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "action",
+       "quote"
+      ],
+      "properties": {
+       "action": {
+        "type": "string"
+       },
+       "quote": {
+        "type": "string"
+       }
+      }
+     },
+     "description": "The editor's actions and the verbatim sentence from the primary document behind each."
+    },
+    "incident": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "For a package advisory that belongs to an umbrella incident: the umbrella's id. Found by code: the advisory cites the incident's documents, the incident's document links the advisory, or both name the same package fixed in the same version within 30 days."
+    },
+    "children": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "description": "For an umbrella incident: the ids of its package advisories, which follow it in the day's list. Show them nested under the umbrella, not as separate stories."
+    },
+    "merged_ids": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "description": "Ids of recorded threats merged into this one because they share a document identity, directly or through another sighting; old links to them resolve here."
+    },
+    "reach": {
+     "type": "integer",
+     "minimum": 0,
+     "description": "How far it reaches, computed by code from stored fields: each affected package (its full name in its ecosystem) and each fixed package no affected one names, the ecosystems in affects (with those of its nested package advisories), one for each nested advisory, plus 10 for trust infrastructure. Threats are listed by tier, then reach."
+    },
+    "wide": {
+     "type": "boolean",
+     "description": "Trust infrastructure, any nested package advisory, or two or more ecosystems: it ranks with the critical threats whatever its own severity or severity_basis."
+    }
+   }
+  },
+  "recent": {
+   "type": "object",
+   "description": "For each section whose own list is empty today, up to 5 of the most impactful recent items, each with its date. Copied from stored fields of the registers (the last 90 days; older constraints only while in force) and the last 14 editions; no model call. Package advisories that belong to an incident are left to the incident.",
+   "properties": {
+    "constraints": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "date",
+       "id",
+       "title"
+      ],
+      "properties": {
+       "date": {
+        "type": "string",
+        "format": "date"
+       },
+       "id": {
+        "type": "string"
+       },
+       "title": {
+        "type": "string"
+       },
+       "status": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "doc": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "why": {
+        "type": "string"
+       }
+      }
+     }
+    },
+    "threats": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "date",
+       "id",
+       "title"
+      ],
+      "properties": {
+       "date": {
+        "type": "string",
+        "format": "date"
+       },
+       "id": {
+        "type": "string"
+       },
+       "title": {
+        "type": "string"
+       },
+       "severity": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "doc": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "why": {
+        "type": "string"
+       },
+       "status": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      }
+     }
+    },
+    "possibilities": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "date",
+       "title"
+      ],
+      "properties": {
+       "date": {
+        "type": "string",
+        "format": "date"
+       },
+       "id": {
+        "type": "string"
+       },
+       "title": {
+        "type": "string"
+       },
+       "why": {
+        "type": "string"
+       },
+       "page_url": {
+        "type": "string",
+        "format": "uri",
+        "pattern": "^https://www\\.cameronsutcliff\\.com/magpie/i/\\d{4}-\\d{2}-\\d{2}-[a-z0-9][a-z0-9-]{0,99}$",
+        "description": "Its page, when it has an id."
+       }
+      }
+     }
+    },
+    "ripples": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "date",
+       "from",
+       "to"
+      ],
+      "properties": {
+       "date": {
+        "type": "string",
+        "format": "date"
+       },
+       "from": {
+        "type": "string"
+       },
+       "to": {
+        "type": "string"
+       },
+       "why": {
+        "type": "string"
+       }
+      }
+     }
+    },
+    "viewing": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "date",
+       "title",
+       "url"
+      ],
+      "properties": {
+       "date": {
+        "type": "string",
+        "format": "date"
+       },
+       "id": {
+        "type": "string"
+       },
+       "title": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string",
+        "format": "uri"
+       },
+       "why": {
+        "type": "string"
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

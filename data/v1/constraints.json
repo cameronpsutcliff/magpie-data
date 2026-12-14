@@ -1,0 +1,449 @@
+{
+ "schema": "magpie.constraints/1",
+ "updated": "2026-12-14",
+ "layers": {
+  "training": "Training runs and compute",
+  "publishing": "Publishing model weights",
+  "hosting": "Hosting and deployment",
+  "access": "Access to models and APIs",
+  "chips": "Chips, memory and hardware",
+  "distribution": "Model hubs and app stores",
+  "data": "Training data",
+  "use": "Use in a sector"
+ },
+ "items": [
+  {
+   "id": "d83930f8feb2",
+   "key": "policy:inbox:url:claude.com/changelog/cyber-safeguards-cryptanalysis",
+   "headline": "Anthropic Usage Policy bars cryptanalysis work for all Claude customers",
+   "title": "Anthropic Usage Policy now bars using Claude to develop new or improved methods to break widely used cryptography",
+   "harder": "All Claude customers, including Cyber Verification Program members, can no longer use Claude to develop new or improved methods to break widely used cryptography, and related math research may face false-positive blocks.",
+   "quote": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.",
+   "who": "All Claude customers, cryptography researchers, and math researchers",
+   "why": "Teams doing cryptography research, protocol design, number theory, or computational complexity theory on Claude Opus 5.5, Fable 5.2, or Mythos 5.2 risk blocked sessions.",
+   "limits": "Safeguards may trigger false positives on permitted work, and Anthropic says it will keep refining them.",
+   "status": "in_force",
+   "instrument": "company_notice",
+   "layers": [
+    "access",
+    "use"
+   ],
+   "jurisdiction": "Global",
+   "issuer": "Anthropic",
+   "effective": "2026-12-08",
+   "comment_deadline": null,
+   "access_now": false,
+   "impact": 2,
+   "ripples": [
+    {
+     "topic": "security",
+     "effect": "Cryptanalysis and protocol research are blocked on frontier Claude models."
+    },
+    {
+     "topic": "research",
+     "effect": "Number theory and new cryptography design risk false-positive session blocks."
+    }
+   ],
+   "hats": {
+    "architect": "Do not rely on Claude Opus 5.5, Fable 5.2, or Mythos 5.2 for cryptography design workflows.",
+    "quality": "Test defensive security workflows on Claude for false positives and report blocks via /feedback in Claude Code.",
+    "security": "Defensive crypto code auditing stays permitted, but novel cryptanalysis is barred even for Cyber Verification Program members.",
+    "product": "Avoid building cryptanalysis or mathematical attack-research features on the Claude Platform.",
+    "scout": "Watch for similar frontier-model usage restrictions on advanced mathematical and cryptographic capabilities.",
+    "combinator": "Route cryptography design or number theory tasks to alternative models if safeguards block permitted sessions."
+   },
+   "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+   "doc_url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+   "primary": true,
+   "sources": [
+    {
+     "name": "Anthropic",
+     "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+     "title": "Anthropic Usage Policy now bars using Claude to develop new or improved methods to break widely used cryptography"
+    }
+   ],
+   "published_at": "2026-12-09T12:00:00+00:00",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-14",
+   "signal": 78.8
+  },
+  {
+   "id": "956dc3f29814",
+   "key": "policy:inbox:url:cisa.gov/resources-tools/resources/careful-adoption-agentic-ai-services",
+   "headline": "CISA, NSA, and ACSC update agentic AI security guidance for operators",
+   "title": "CISA, NSA, ASD's ACSC and partners update joint guidance Careful Adoption of Agentic AI Services, adding harness and managed service provider considerations",
+   "harder": "Organizations deploying agentic AI across government, critical infrastructure, and industry face added governance, harness security, continuous monitoring, and managed service provider oversight recommendations.",
+   "quote": "It emphasizes layered defenses, strong governance, and continuous monitoring and human oversight while highlighting the importance of collaboration and sharing best practices for expanding threat intelligence and developing robust agent-specific evaluations.",
+   "who": "Organizations and managed service providers building or operating agentic AI",
+   "why": "Builders and buyers deploying agentic AI in government, critical infrastructure, or industry may need harness controls, human oversight, and managed service provider reviews to align with agency guidance.",
+   "limits": "Voluntary joint guidance, not a binding mandate.",
+   "status": "final",
+   "instrument": "guidance",
+   "layers": [
+    "hosting",
+    "use"
+   ],
+   "jurisdiction": "US",
+   "issuer": "CISA, NSA and ASD's ACSC with international partners",
+   "effective": "2026-12-11",
+   "comment_deadline": null,
+   "access_now": false,
+   "impact": 2,
+   "ripples": [
+    {
+     "topic": "agents",
+     "effect": "Agent harnesses and MSPs face new governance and monitoring expectations."
+    },
+    {
+     "topic": "evals",
+     "effect": "Guidance calls for robust agent-specific evaluations alongside continuous monitoring."
+    }
+   ],
+   "hats": {
+    "architect": "Treat the agent harness and managed service providers as security-critical dependencies with layered defenses.",
+    "quality": "Build agent-specific evaluations and continuous monitoring for behavioral, structural, and accountability vulnerabilities.",
+    "security": "Assess privilege, identity, design, and MSP risks in agentic systems using CISA and NSA guidance.",
+    "product": "Plan human oversight and governance controls for agentic features targeting government or critical infrastructure buyers.",
+    "scout": "Track follow-on national requirements building on CISA, NSA, and ASD ACSC agentic AI guidance.",
+    "combinator": "Review how managed service providers operate third-party agents inside customer environments."
+   },
+   "url": "https://www.cisa.gov/resources-tools/resources/careful-adoption-agentic-ai-services",
+   "doc_url": "https://www.cisa.gov/resources-tools/resources/careful-adoption-agentic-ai-services",
+   "primary": true,
+   "sources": [
+    {
+     "name": "CISA, NSA and ASD's ACSC with international partners",
+     "url": "https://www.cisa.gov/resources-tools/resources/careful-adoption-agentic-ai-services",
+     "title": "CISA, NSA, ASD's ACSC and partners update joint guidance Careful Adoption of Agentic AI Services, adding harness and managed service provider considerations"
+    }
+   ],
+   "published_at": "2026-12-12T12:00:00+00:00",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-14",
+   "signal": 62.9
+  },
+  {
+   "id": "e5603c9984de",
+   "key": "policy:url:nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+   "headline": "NIST drafts Super Intelligence Risk Management Framework 2.0 for AI developers",
+   "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
+   "harder": "Aligning with US federal AI risk standards becomes a moving target as NIST drafts SI Risk Management Framework 2.0 to succeed AI Risk Management Framework 1.0.",
+   "quote": "NIST has released a draft of its SI Risk Management Framework 2.0, the successor to the AI Risk Management Framework 1.0.",
+   "who": "AI developers and organizations following NIST risk frameworks",
+   "why": "Teams that align governance or procurement with NIST AI Risk Management Framework 1.0 face an updated draft federal framework for super intelligence risks.",
+   "limits": "Draft framework open for public comment; detailed provisions and comment deadline are not stated",
+   "status": "draft",
+   "instrument": "standard",
+   "layers": [
+    "training",
+    "hosting"
+   ],
+   "jurisdiction": "US",
+   "issuer": "NIST",
+   "effective": null,
+   "comment_deadline": null,
+   "access_now": false,
+   "impact": 2,
+   "ripples": [
+    {
+     "topic": "evals",
+     "effect": "Updated NIST framework may expand risk evaluation expectations for frontier models"
+    },
+    {
+     "topic": "security",
+     "effect": "Draft SI framework updates federal risk management benchmarks beyond version 1.0"
+    }
+   ],
+   "hats": {
+    "architect": "Track draft NIST SI Risk Management Framework 2.0 changes that could affect future system governance design.",
+    "quality": "Expect updated risk evaluation and documentation practices when NIST replaces AI Risk Management Framework 1.0.",
+    "security": "Review the draft SI Risk Management Framework 2.0 and prepare public comments on risk controls.",
+    "product": "Monitor whether enterprise buyers shift compliance checklists from NIST AI RMF 1.0 to version 2.0.",
+    "scout": "Watch for NIST to publish the comment deadline and finalized SI Risk Management Framework 2.0."
+   },
+   "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+   "doc_url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+   "primary": true,
+   "sources": [
+    {
+     "name": "NIST news (includes CAISI)",
+     "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+     "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment"
+    }
+   ],
+   "published_at": "2026-12-09T12:00:00+00:00",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-13",
+   "signal": 56.4
+  },
+  {
+   "id": "d73042d2bec4",
+   "key": "policy:url:digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+   "headline": "EU AI Act bans nudification AI systems and queries app stores",
+   "title": "EU ban on AI ‘nudification' apps starts to apply",
+   "harder": "AI systems generating non-consensual sexually explicit content or child sexual abuse material cannot be marketed, put into service, or used in the EU, with fines up to €35 million or 7% of worldwide annual turnover.",
+   "quote": "Such AI systems cannot be placed on the market of the European Union, put into service, or used in the EU.",
+   "who": "AI nudification app makers, EU users, app stores, and search platforms",
+   "why": "Teams building or distributing image generation apps in the EU face direct bans, court enforcement, and turnover-based fines if their systems produce non-consensual intimate content.",
+   "limits": "Supporting implementation guidelines remain in draft for feedback until 8 January 2027.",
+   "status": "in_force",
+   "instrument": "law",
+   "layers": [
+    "distribution",
+    "hosting",
+    "use"
+   ],
+   "jurisdiction": "EU",
+   "issuer": "European Commission",
+   "effective": "2026-12-02",
+   "comment_deadline": "2027-01-08",
+   "access_now": false,
+   "impact": 3,
+   "ripples": [
+    {
+     "topic": "multimodal",
+     "effect": "EU image generation apps must strictly block non-consensual intimate outputs."
+    },
+    {
+     "topic": "security",
+     "effect": "App stores and search engines face DSA scrutiny over illegal AI apps."
+    }
+   ],
+   "hats": {
+    "architect": "Add hard input and output blocks for intimate image generation in EU-facing multimodal pipelines.",
+    "quality": "Test image generation flows against non-consensual intimate prompts before shipping updates to EU users.",
+    "security": "Prepare risk assessments and mitigation logs for EU AI Office or national authority inquiries.",
+    "product": "Audit EU app store listings and complaint channels to avoid market bans and turnover fines.",
+    "scout": "Track the draft prohibited-practices guidelines through the 8 January 2027 feedback deadline.",
+    "combinator": "Review third-party image models integrated into EU products to confirm prohibited outputs are blocked."
+   },
+   "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+   "doc_url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+   "primary": true,
+   "sources": [
+    {
+     "name": "European Commission: digital strategy (AI Act)",
+     "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+     "title": "EU ban on AI ‘nudification' apps starts to apply"
+    }
+   ],
+   "published_at": "2026-12-02T08:58:00+00:00",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-05",
+   "signal": 79.8
+  },
+  {
+   "id": "7c795860edcf",
+   "key": "policy:url:digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+   "headline": "EU consults AI providers and deployers on draft prohibited practices guidelines",
+   "title": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material",
+   "harder": "AI system providers, deployers, and general-purpose AI model developers in the EU face new compliance and mitigation expectations under draft guidelines interpreting the AI Act bans on non-consensual intimate material and child sexual abuse material.",
+   "quote": "This includes clarifying the relevant concepts, the responsibilities of providers and deployers, the circumstances in which AI systems may fall within or outside their scope and the relevance of appropriate mitigation measures.",
+   "who": "AI system providers, deployers, and general-purpose AI model developers",
+   "why": "The draft guidelines will shape which AI systems fall inside or outside the Article 5 prohibitions that took effect on 2 December 2026 and what mitigation measures providers and deployers must adopt.",
+   "limits": "Guidelines are a draft addendum open for public consultation until 8 January 2027",
+   "status": "draft",
+   "instrument": "guidance",
+   "layers": [
+    "hosting",
+    "access",
+    "use"
+   ],
+   "jurisdiction": "EU",
+   "issuer": "European Commission",
+   "effective": null,
+   "comment_deadline": "2027-01-08",
+   "access_now": false,
+   "impact": 2,
+   "ripples": [
+    {
+     "topic": "models",
+     "effect": "General-purpose AI developers face scope and mitigation rules under Article 5."
+    },
+    {
+     "topic": "multimodal",
+     "effect": "Providers and deployers get clearer boundaries on prohibited content generation systems."
+    }
+   ],
+   "hats": {
+    "architect": "Review draft guidelines to see how scope boundaries and mitigation measures apply to general-purpose AI deployments.",
+    "quality": "Assess whether existing mitigation measures meet the draft guidelines for Article 5(1)(ba) and Article 5(bb) prohibitions.",
+    "security": "Check provider and deployer responsibilities under the draft addendum before final enforcement guidance is set.",
+    "product": "Submit stakeholder feedback on scope and responsibilities before the consultation closes on 8 January 2027.",
+    "scout": "Monitor the final addendum after 8 January 2027 for binding interpretation of scope and mitigation expectations.",
+    "combinator": "Clarify shared responsibilities between model developers, providers, and deployers when combining AI systems for EU use."
+   },
+   "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+   "doc_url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+   "primary": true,
+   "sources": [
+    {
+     "name": "European Commission: digital strategy (AI Act)",
+     "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+     "title": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material"
+    }
+   ],
+   "published_at": "2026-12-02T01:00:00+00:00",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-05",
+   "signal": 68.6
+  },
+  {
+   "id": "2dbcc4984048",
+   "key": "policy:fr:2026-23529",
+   "headline": "Commerce rule restricts chip exports to data centers serving D:5 firms",
+   "title": "Addressing Remote Access to Advanced Semiconductors",
+   "harder": "Overseas data centers that remotely supply significant compute to companies headquartered in Country Group D:5 or Macau face new export restrictions, and chip exporters, foundries and data centers must perform due diligence on customers.",
+   "quote": "These restrictions will undermine the ability of companies headquartered in countries of concern from using U.S. advanced Super Intelligence (SI) semiconductors to train advanced SI models.",
+   "who": "Overseas data centers, foreign foundries, chip exporters, and D:5 or Macau headquartered firms",
+   "why": "Cloud compute providers abroad must now screen customer ownership and control before supplying large volumes of compute built on U.S. chips.",
+   "limits": "Interim final rule open for comment; thresholds for significant compute volumes not stated in the summary",
+   "status": "in_force",
+   "instrument": "export_control",
+   "layers": [
+    "chips",
+    "hosting",
+    "training"
+   ],
+   "jurisdiction": "US",
+   "issuer": "Commerce Department",
+   "effective": "2026-11-19",
+   "comment_deadline": "2027-01-19",
+   "access_now": false,
+   "impact": 4,
+   "ripples": [
+    {
+     "topic": "infra",
+     "effect": "Overseas cloud providers add customer ownership checks before selling compute."
+    },
+    {
+     "topic": "models",
+     "effect": "Training runs by D:5 headquartered firms on offshore U.S. chips get harder."
+    }
+   ],
+   "hats": {
+    "architect": "Plan for compute providers requiring ownership disclosures before provisioning large training capacity overseas.",
+    "product": "Customer onboarding with overseas compute vendors may slow due to new due diligence requirements.",
+    "scout": "Watch the comment period closing 2027-01-19 for possible changes to the interim rule.",
+    "combinator": "Pairs with earlier chip export controls to extend reach to remote compute access."
+   },
+   "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+   "doc_url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+   "primary": true,
+   "sources": [
+    {
+     "name": "Federal Register",
+     "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+     "title": "Addressing Remote Access to Advanced Semiconductors"
+    }
+   ],
+   "published_at": "2026-11-19T12:00:00+00:00",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-20",
+   "signal": 84.6
+  },
+  {
+   "id": "7fcc5ec3286b",
+   "key": "policy:fr:2026-21447",
+   "headline": "DHS order bars DeepSeek products from federal civilian agencies",
+   "title": "Notice of Order Regarding Exclusion and Removal of DeepSeek Products From Federal Civilian Executive Branch Information Technology Systems and Procurements",
+   "harder": "Federal civilian agencies can no longer buy DeepSeek IT products and services and must remove them, along with third-party products built using DeepSeek implementations, from their systems.",
+   "quote": "removing all DeepSeek and DeepSeek-affiliate products, and third-party products and services developed using DeepSeek implementations, from civilian agency information technology.",
+   "who": "DeepSeek, its affiliates, and vendors whose products use DeepSeek",
+   "why": "Vendors selling to US federal civilian agencies cannot ship products developed using DeepSeek implementations.",
+   "limits": "effective date not stated in the notice",
+   "status": "final",
+   "instrument": "procurement",
+   "layers": [
+    "hosting",
+    "access"
+   ],
+   "jurisdiction": "US",
+   "issuer": "Homeland Security Department",
+   "effective": null,
+   "comment_deadline": null,
+   "access_now": false,
+   "impact": 3,
+   "ripples": [
+    {
+     "topic": "models",
+     "effect": "DeepSeek models leave federal civilian agency IT systems"
+    },
+    {
+     "topic": "security",
+     "effect": "Vendors must trace DeepSeek components inside third-party products"
+    }
+   ],
+   "hats": {
+    "architect": "Federal-facing products need a model layer that can drop DeepSeek implementations.",
+    "quality": "Test that replacement models meet the behavior previously delivered by DeepSeek components.",
+    "security": "Inventory dependencies for DeepSeek or DeepSeek-affiliate code before federal civilian deployments.",
+    "product": "DeepSeek-based features cannot be offered to federal civilian agency customers.",
+    "scout": "Watch for which affiliated entities the applicable regulations cover."
+   },
+   "url": "https://www.federalregister.gov/documents/2026/10/20/2026-21447/notice-of-order-regarding-exclusion-and-removal-of-deepseek-products-from-federal-civilian-executive",
+   "doc_url": "https://www.federalregister.gov/documents/2026/10/20/2026-21447/notice-of-order-regarding-exclusion-and-removal-of-deepseek-products-from-federal-civilian-executive",
+   "primary": true,
+   "sources": [
+    {
+     "name": "Federal Register",
+     "url": "https://www.federalregister.gov/documents/2026/10/20/2026-21447/notice-of-order-regarding-exclusion-and-removal-of-deepseek-products-from-federal-civilian-executive",
+     "title": "Notice of Order Regarding Exclusion and Removal of DeepSeek Products From Federal Civilian Executive Branch Information Technology Systems and Procurements"
+    }
+   ],
+   "published_at": "2026-10-20T12:00:00+00:00",
+   "first_seen": "2026-10-20",
+   "last_seen": "2026-10-20",
+   "signal": 77.7
+  },
+  {
+   "id": "2a7852da610c",
+   "key": "policy:url:digital-strategy.ec.europa.eu/en/library/first-harmonised-standard-supporting-ai-act-published-official-journal",
+   "headline": "EU publishes first AI Act harmonised standard for high-risk providers",
+   "title": "First harmonised standard supporting the AI Act published in the Official Journal",
+   "harder": "Providers of high-risk AI systems in the EU now have a defined operational quality management system to build or adopt in order to gain presumption of conformity with Article 17.",
+   "quote": "Organisations without ISO/IEC 42001 that plan to place or put into service high-risk AI systems in the EU market can use EN 18286 to expand an existing QMS or build one that fulfills the requirements of article 17 requirements.",
+   "who": "Providers of high-risk AI systems in the EU",
+   "why": "Teams placing high-risk AI systems on the EU market now have a concrete QMS benchmark to meet.",
+   "limits": "further harmonised standards still expected; high-risk requirements not yet applying",
+   "status": "final",
+   "instrument": "standard",
+   "layers": [
+    "use"
+   ],
+   "jurisdiction": "EU",
+   "issuer": "European Commission",
+   "effective": null,
+   "comment_deadline": null,
+   "access_now": false,
+   "impact": 2,
+   "ripples": [
+    {
+     "topic": "evals",
+     "effect": "Lifecycle QMS processes become the reference for high-risk compliance"
+    }
+   ],
+   "hats": {
+    "architect": "Design high-risk AI system lifecycles to map onto EN 18286 QMS processes.",
+    "quality": "QMS processes mapped to Article 17 become the benchmark for high-risk systems.",
+    "product": "Budget QMS work before shipping high-risk AI systems into the EU market.",
+    "scout": "Watch for further harmonised standards supporting the AI Act.",
+    "combinator": "EN 18286 layers on ISO/IEC 42001, ISO 9001 or sectoral QMS like ISO 13485."
+   },
+   "url": "https://digital-strategy.ec.europa.eu/en/library/first-harmonised-standard-supporting-ai-act-published-official-journal",
+   "doc_url": "https://digital-strategy.ec.europa.eu/en/library/first-harmonised-standard-supporting-ai-act-published-official-journal",
+   "primary": true,
+   "sources": [
+    {
+     "name": "European Commission: digital strategy (AI Act)",
+     "url": "https://digital-strategy.ec.europa.eu/en/library/first-harmonised-standard-supporting-ai-act-published-official-journal",
+     "title": "First harmonised standard supporting the AI Act published in the Official Journal"
+    }
+   ],
+   "published_at": "2026-10-19T07:37:54+00:00",
+   "first_seen": "2026-10-20",
+   "last_seen": "2026-10-20",
+   "signal": 63.9
+  }
+ ]
+}
