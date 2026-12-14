@@ -62,7 +62,8 @@
       "security_cve",
       "pricing_caching",
       "api_contract",
-      "regulatory_exclusion"
+      "regulatory_exclusion",
+      "major_release"
      ]
     },
     "severity": {
