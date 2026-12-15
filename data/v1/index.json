@@ -3,9 +3,9 @@
  "days": [
   {
    "date": "2026-12-15",
-   "headline": "DeepSeek-V4.1-Flash-1214, OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems, Hentai-Park, and more",
-   "events": 343,
-   "sources": 631,
+   "headline": "DeepSeek-V4.1-Flash-1214, Hentai-Park, PhysHow: Grounding Procedural Knowledge into Physical Experience, and more",
+   "events": 347,
+   "sources": 634,
    "enriched": false,
    "top": [
     {
@@ -14,13 +14,6 @@
      "impact": 5,
      "vendor": "DeepSeek",
      "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-15-dc1c7d62fff3"
-    },
-    {
-     "id": "3829b0f609c2",
-     "title": "OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems",
-     "impact": 5,
-     "vendor": "Research",
-     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-15-3829b0f609c2"
     },
     {
      "id": "30c327b6fc7d",
@@ -42,6 +35,13 @@
      "impact": 5,
      "vendor": "Open source",
      "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-15-a5e4e26565b5"
+    },
+    {
+     "id": "b5ca056bbb6d",
+     "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+     "impact": 4,
+     "vendor": "Research",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-15-b5ca056bbb6d"
     }
    ],
    "vendors": [
@@ -53,31 +53,31 @@
     "LangChain"
    ],
    "topics": {
-    "models": 137,
-    "agents": 117,
-    "coding": 102,
-    "multimodal": 77,
-    "infra": 43,
-    "local": 34,
+    "models": 136,
+    "agents": 119,
+    "coding": 103,
+    "multimodal": 74,
+    "infra": 42,
+    "local": 33,
     "mcp": 32,
-    "evals": 30,
-    "research": 24,
-    "memory": 22,
-    "security": 19,
+    "evals": 31,
+    "research": 25,
+    "memory": 23,
+    "security": 17,
     "robotics": 14,
-    "reverse": 13
+    "reverse": 14
    },
    "kinds": {
-    "social": 71,
-    "blog": 50,
+    "social": 67,
+    "blog": 52,
     "changelog": 47,
     "repo": 45,
     "paper": 40,
+    "community": 31,
     "model": 30,
-    "community": 26,
     "space": 20,
     "news": 9,
-    "newsletter": 5
+    "newsletter": 6
    },
    "constraints": [],
    "threats": []
