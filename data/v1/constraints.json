@@ -13,6 +13,58 @@
  },
  "items": [
   {
+   "id": "de12ac6ddbae",
+   "key": "policy:fr:2026-25447",
+   "headline": "Commerce requires worldwide licenses for quantum and semiconductor technology exporters",
+   "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
+   "harder": "Exporters of large-scale helium refrigeration systems, Cryo-ECAD software, ultra stable resonator cavities, and backside power delivery software and technology must obtain a worldwide BIS license.",
+   "quote": "To establish these controls, this interim final rule (IFR) adds four new Export Control Classification Numbers (ECCNs) to the Commerce Control List (CCL) and revises four existing ECCNs.",
+   "who": "Quantum and semiconductor technology exporters",
+   "why": "Worldwide export licensing on backside power delivery and Cryo-ECAD software adds compliance friction to semiconductor and quantum technology supply chains.",
+   "limits": "Interim final rule open for public comment until 2027-02-16",
+   "status": "in_force",
+   "instrument": "export_control",
+   "layers": [
+    "chips"
+   ],
+   "jurisdiction": "US",
+   "issuer": "Commerce Department",
+   "effective": "2026-12-15",
+   "comment_deadline": "2027-02-16",
+   "access_now": false,
+   "impact": 3,
+   "ripples": [
+    {
+     "topic": "infra",
+     "effect": "Licensing requirements can slow cross-border semiconductor and backside power delivery toolchains."
+    },
+    {
+     "topic": "research",
+     "effect": "International teams sharing Cryo-ECAD or quantum software face new EAR licenses."
+    }
+   ],
+   "hats": {
+    "architect": "Account for potential licensing delays in semiconductor toolchains using backside power delivery technology.",
+    "security": "Review whether internal semiconductor or quantum software transfers trigger the four new or revised ECCNs.",
+    "scout": "Monitor BIS public comments through February 16, 2027 for revisions to the new semiconductor ECCNs.",
+    "combinator": "Track how worldwide export controls on backside power delivery software affect future hardware availability."
+   },
+   "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+   "doc_url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+   "primary": true,
+   "sources": [
+    {
+     "name": "Federal Register",
+     "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+     "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies"
+    }
+   ],
+   "published_at": "2026-12-15T12:00:00+00:00",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "signal": 85.4
+  },
+  {
    "id": "d83930f8feb2",
    "key": "policy:inbox:url:claude.com/changelog/cyber-safeguards-cryptanalysis",
    "headline": "Anthropic Usage Policy bars cryptanalysis work for all Claude customers",
@@ -64,7 +116,7 @@
    ],
    "published_at": "2026-12-09T12:00:00+00:00",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "signal": 78.8
   },
   {
@@ -119,7 +171,7 @@
    ],
    "published_at": "2026-12-12T12:00:00+00:00",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "signal": 62.9
   },
   {

@@ -3,44 +3,44 @@
  "days": [
   {
    "date": "2026-12-15",
-   "headline": "DeepSeek-V4.1-Flash-1214, Hentai-Park, PhysHow: Grounding Procedural Knowledge into Physical Experience, and more",
-   "events": 347,
-   "sources": 634,
-   "enriched": false,
+   "headline": "Running open multimodal agents, self-hosting full-duplex voice, eliminating RL mismatch, and more",
+   "events": 436,
+   "sources": 665,
+   "enriched": true,
    "top": [
     {
      "id": "dc1c7d62fff3",
-     "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+     "title": "DeepSeek releases MIT-licensed V4.1-Flash-1214 multimodal weights",
      "impact": 5,
      "vendor": "DeepSeek",
      "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-15-dc1c7d62fff3"
     },
     {
-     "id": "30c327b6fc7d",
-     "title": "twobirdsfly/Hentai-Park",
+     "id": "c5cd801bc759",
+     "title": "Freefall brings MIT-licensed voice-and-screen agent to macOS",
      "impact": 4,
      "vendor": "Open source",
-     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-15-30c327b6fc7d"
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-15-c5cd801bc759"
     },
     {
      "id": "62ffb4d21470",
-     "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
-     "impact": 4,
-     "vendor": "Research",
+     "title": "PhysHow converts written guides into verified robot simulations",
+     "impact": 3,
+     "vendor": "Stanford and Johns Hopkins",
      "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-15-62ffb4d21470"
     },
     {
-     "id": "a5e4e26565b5",
-     "title": "tt-a1i/archify",
-     "impact": 5,
+     "id": "0a49f1ce9ea6",
+     "title": "Magnitude inference engine stays trending on GitHub this week",
+     "impact": 4,
      "vendor": "Open source",
-     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-15-a5e4e26565b5"
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-15-0a49f1ce9ea6"
     },
     {
      "id": "b5ca056bbb6d",
-     "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
-     "impact": 4,
-     "vendor": "Research",
+     "title": "OpenPhysics-Bench evaluates autonomous AI agents on physics research",
+     "impact": 3,
+     "vendor": "OpenPhysics-Bench",
      "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-15-b5ca056bbb6d"
     }
    ],
@@ -50,37 +50,77 @@
     "OpenAI",
     "Anthropic",
     "AWS",
-    "LangChain"
+    "Google"
    ],
    "topics": {
-    "models": 136,
-    "agents": 119,
-    "coding": 103,
-    "multimodal": 74,
-    "infra": 42,
-    "local": 33,
-    "mcp": 32,
-    "evals": 31,
-    "research": 25,
-    "memory": 23,
-    "security": 17,
-    "robotics": 14,
-    "reverse": 14
+    "models": 141,
+    "agents": 132,
+    "coding": 106,
+    "multimodal": 82,
+    "infra": 52,
+    "local": 36,
+    "mcp": 34,
+    "research": 33,
+    "evals": 33,
+    "memory": 28,
+    "security": 22,
+    "robotics": 15,
+    "reverse": 12
    },
    "kinds": {
-    "social": 67,
-    "blog": 52,
-    "changelog": 47,
-    "repo": 45,
+    "video": 89,
+    "social": 76,
+    "blog": 51,
+    "changelog": 46,
+    "repo": 41,
     "paper": 40,
-    "community": 31,
     "model": 30,
+    "community": 29,
     "space": 20,
-    "news": 9,
-    "newsletter": 6
+    "news": 8,
+    "newsletter": 6,
+    "constraint": 1
    },
-   "constraints": [],
-   "threats": []
+   "constraints": [
+    {
+     "id": "de12ac6ddbae",
+     "headline": "Commerce requires worldwide licenses for quantum and semiconductor technology exporters",
+     "status": "in_force",
+     "jurisdiction": "US"
+    }
+   ],
+   "threats": [
+    {
+     "id": "thr-2026-12-15-root-agent-command-execution-in-baarai-artex",
+     "title": "Root agent command execution in BaaRai ARTEX",
+     "severity": "critical",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-15-missing-authentication-in-google-mcp-toolbox",
+     "title": "Missing authentication in Google MCP Toolbox",
+     "severity": "critical",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-15-unsafe-pickle-loading-in-sglang-rife-interpolator",
+     "title": "Unsafe pickle loading in SGLang RIFE interpolator",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-15-unpatched-pickle-deserialization-flaw-in-pathway-connectors",
+     "title": "Unpatched pickle deserialization flaw in Pathway connectors",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-15-integer-overflow-in-vllm-cpu-int8-moe",
+     "title": "Integer overflow in vLLM CPU int8 MoE kernel",
+     "severity": "high",
+     "exploited": null
+    }
+   ]
   },
   {
    "date": "2026-12-14",
