@@ -1,6 +1,6 @@
 {
  "schema": "magpie.threats/1",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "threats": [
   {
    "id": "thr-2026-12-14-mcphub-better-auth-sso-authentication-bypass",
@@ -3464,7 +3464,7 @@
     "url:github.com/pydantic/pydantic-ai/security/advisories/GHSA-7rc6-jpf2-2wcw",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-148141"
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "reach": 2,
    "wide": false
   },
@@ -8637,7 +8637,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-145673",
     "url:osv.dev/vulnerability/GHSA-g5ff-637f-6q2m"
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "reach": 2,
    "wide": false
   },
@@ -8999,7 +8999,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-145674",
     "url:osv.dev/vulnerability/GHSA-hhww-mrg2-969h"
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "reach": 2,
    "wide": false
   },

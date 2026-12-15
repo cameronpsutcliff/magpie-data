@@ -2,6 +2,87 @@
  "schema": "magpie.index/1",
  "days": [
   {
+   "date": "2026-12-15",
+   "headline": "DeepSeek-V4.1-Flash-1214, OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems, Hentai-Park, and more",
+   "events": 343,
+   "sources": 631,
+   "enriched": false,
+   "top": [
+    {
+     "id": "dc1c7d62fff3",
+     "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+     "impact": 5,
+     "vendor": "DeepSeek",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-15-dc1c7d62fff3"
+    },
+    {
+     "id": "3829b0f609c2",
+     "title": "OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems",
+     "impact": 5,
+     "vendor": "Research",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-15-3829b0f609c2"
+    },
+    {
+     "id": "30c327b6fc7d",
+     "title": "twobirdsfly/Hentai-Park",
+     "impact": 4,
+     "vendor": "Open source",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-15-30c327b6fc7d"
+    },
+    {
+     "id": "62ffb4d21470",
+     "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+     "impact": 4,
+     "vendor": "Research",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-15-62ffb4d21470"
+    },
+    {
+     "id": "a5e4e26565b5",
+     "title": "tt-a1i/archify",
+     "impact": 5,
+     "vendor": "Open source",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-15-a5e4e26565b5"
+    }
+   ],
+   "vendors": [
+    "Open source",
+    "Research",
+    "OpenAI",
+    "Anthropic",
+    "AWS",
+    "LangChain"
+   ],
+   "topics": {
+    "models": 137,
+    "agents": 117,
+    "coding": 102,
+    "multimodal": 77,
+    "infra": 43,
+    "local": 34,
+    "mcp": 32,
+    "evals": 30,
+    "research": 24,
+    "memory": 22,
+    "security": 19,
+    "robotics": 14,
+    "reverse": 13
+   },
+   "kinds": {
+    "social": 71,
+    "blog": 50,
+    "changelog": 47,
+    "repo": 45,
+    "paper": 40,
+    "model": 30,
+    "community": 26,
+    "space": 20,
+    "news": 9,
+    "newsletter": 5
+   },
+   "constraints": [],
+   "threats": []
+  },
+  {
    "date": "2026-12-14",
    "headline": "Self-drafting faster models, serving 64 local chats, seeding open weights, and more",
    "events": 266,
@@ -7578,5 +7659,5 @@
    }
   }
  ],
- "latest": "2026-12-14"
+ "latest": "2026-12-15"
 }

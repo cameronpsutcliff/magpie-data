@@ -1,6 +1,6 @@
 {
  "schema": "magpie.hardware/1",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "devices": [
   {
    "id": "rtx-5090",
