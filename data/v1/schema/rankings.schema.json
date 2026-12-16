@@ -89,6 +89,8 @@
           "creator": {"type": "string", "minLength": 1},
           "tier": {"enum": ["S", "A", "B", "C", "D", "F"]},
           "overall_score": {"type": "number", "minimum": 0, "maximum": 100},
+          "local_score": {"type": ["number", "null"], "minimum": 0, "maximum": 100},
+          "local_tier": {"type": ["string", "null"], "enum": ["S", "A", "B", "C", "D", "F", null]},
           "categories": {
             "type": "array",
             "minItems": 1,
