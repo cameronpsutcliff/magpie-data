@@ -2,6 +2,87 @@
  "schema": "magpie.index/1",
  "days": [
   {
+   "date": "2026-12-16",
+   "headline": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds, DeepSeek-V4.1-Flash-1214, hotd0g, and more",
+   "events": 407,
+   "sources": 635,
+   "enriched": false,
+   "top": [
+    {
+     "id": "300a2eb1619b",
+     "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+     "impact": 5,
+     "vendor": "Research",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-16-300a2eb1619b"
+    },
+    {
+     "id": "dc1c7d62fff3",
+     "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+     "impact": 5,
+     "vendor": "DeepSeek",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-16-dc1c7d62fff3"
+    },
+    {
+     "id": "aee15fc5e6f8",
+     "title": "lostfnm/hotd0g",
+     "impact": 4,
+     "vendor": "Open source",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-16-aee15fc5e6f8"
+    },
+    {
+     "id": "f040e8be47c2",
+     "title": "unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+     "impact": 4,
+     "vendor": "Unsloth",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-16-f040e8be47c2"
+    },
+    {
+     "id": "c1a5769f0ab4",
+     "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+     "impact": 4,
+     "vendor": "Research",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-16-c1a5769f0ab4"
+    }
+   ],
+   "vendors": [
+    "Open source",
+    "Research",
+    "OpenAI",
+    "AWS",
+    "Google",
+    "Anthropic"
+   ],
+   "topics": {
+    "models": 165,
+    "agents": 132,
+    "coding": 120,
+    "multimodal": 103,
+    "infra": 57,
+    "mcp": 50,
+    "memory": 47,
+    "evals": 44,
+    "local": 42,
+    "reverse": 26,
+    "research": 23,
+    "security": 16,
+    "robotics": 12
+   },
+   "kinds": {
+    "social": 91,
+    "blog": 72,
+    "changelog": 61,
+    "repo": 50,
+    "paper": 40,
+    "model": 30,
+    "community": 21,
+    "space": 20,
+    "news": 17,
+    "newsletter": 5
+   },
+   "constraints": [],
+   "threats": []
+  },
+  {
    "date": "2026-12-15",
    "headline": "Running open multimodal agents, self-hosting full-duplex voice, eliminating RL mismatch, and more",
    "events": 436,
@@ -7699,5 +7780,5 @@
    }
   }
  ],
- "latest": "2026-12-15"
+ "latest": "2026-12-16"
 }
