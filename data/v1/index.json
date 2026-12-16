@@ -3,84 +3,134 @@
  "days": [
   {
    "date": "2026-12-16",
-   "headline": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds, DeepSeek-V4.1-Flash-1214, hotd0g, and more",
-   "events": 407,
-   "sources": 635,
-   "enriched": false,
+   "headline": "Upgrading Gemini routing, editing Lyria 4 stems, running multi-framework agents, and more",
+   "events": 492,
+   "sources": 673,
+   "enriched": true,
    "top": [
     {
-     "id": "300a2eb1619b",
-     "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
-     "impact": 5,
-     "vendor": "Research",
-     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-16-300a2eb1619b"
-    },
-    {
      "id": "dc1c7d62fff3",
-     "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-     "impact": 5,
+     "title": "DeepSeek V4.1 Flash tops WebExploitBench Public-5",
+     "impact": 4,
      "vendor": "DeepSeek",
      "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-16-dc1c7d62fff3"
     },
     {
-     "id": "aee15fc5e6f8",
-     "title": "lostfnm/hotd0g",
-     "impact": 4,
-     "vendor": "Open source",
-     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-16-aee15fc5e6f8"
+     "id": "e0f27dc711a1",
+     "title": "Harness Leaderboard shows 30-point spread on DeepSeek V4.1 Flash",
+     "impact": 5,
+     "vendor": "Hugging Face",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-16-e0f27dc711a1"
     },
     {
-     "id": "f040e8be47c2",
-     "title": "unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
-     "impact": 4,
-     "vendor": "Unsloth",
-     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-16-f040e8be47c2"
+     "id": "300a2eb1619b",
+     "title": "HiDream Video paper targets physical and causal coherence",
+     "impact": 3,
+     "vendor": "HiDream",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-16-300a2eb1619b"
     },
     {
      "id": "c1a5769f0ab4",
-     "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
-     "impact": 4,
-     "vendor": "Research",
+     "title": "Just-in-Time Worlds links coding agents to streaming video",
+     "impact": 3,
+     "vendor": "JiT-World",
      "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-16-c1a5769f0ab4"
+    },
+    {
+     "id": "7c5cf5597294",
+     "title": "Lyria 4 adds stem and genre editing via API",
+     "impact": 4,
+     "vendor": "Google DeepMind",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-16-7c5cf5597294"
     }
    ],
    "vendors": [
     "Open source",
-    "Research",
     "OpenAI",
-    "AWS",
+    "Research",
+    "Anthropic",
     "Google",
-    "Anthropic"
+    "NVIDIA"
    ],
    "topics": {
-    "models": 165,
-    "agents": 132,
-    "coding": 120,
-    "multimodal": 103,
-    "infra": 57,
-    "mcp": 50,
-    "memory": 47,
-    "evals": 44,
-    "local": 42,
-    "reverse": 26,
-    "research": 23,
+    "models": 159,
+    "agents": 138,
+    "coding": 123,
+    "multimodal": 108,
+    "infra": 62,
+    "mcp": 54,
+    "local": 51,
+    "memory": 45,
+    "evals": 37,
+    "research": 32,
+    "reverse": 23,
     "security": 16,
-    "robotics": 12
+    "robotics": 11
    },
    "kinds": {
-    "social": 91,
-    "blog": 72,
-    "changelog": 61,
-    "repo": 50,
+    "video": 107,
+    "social": 92,
+    "blog": 58,
+    "repo": 52,
+    "changelog": 51,
     "paper": 40,
     "model": 30,
-    "community": 21,
     "space": 20,
-    "news": 17,
-    "newsletter": 5
+    "community": 20,
+    "news": 16,
+    "newsletter": 6
    },
    "constraints": [],
-   "threats": []
+   "threats": [
+    {
+     "id": "thr-2026-12-16-baarai-artex-symlink-race-lets-agents-escape",
+     "title": "BaaRai ARTEX symlink race lets agents escape workspace",
+     "severity": "critical",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-16-mcp-atlassian-sse-transport-authentication-bypass-vulnerabil",
+     "title": "mcp-atlassian SSE transport authentication bypass vulnerability",
+     "severity": "critical",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-16-schmitech-orbit-host-header-spoof-bypasses-mcp",
+     "title": "Schmitech ORBIT Host header spoof bypasses MCP authentication",
+     "severity": "critical",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-15-bex-deployment-platform-backdoored-to-leak-ci",
+     "title": "Bex deployment platform backdoored to leak CI credentials",
+     "severity": "critical",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-16-mcp-atlassian-http-transports-vulnerable-to-dns",
+     "title": "mcp-atlassian HTTP transports vulnerable to DNS rebinding",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-16-baarai-artex-agents-can-expand-sandbox-egress",
+     "title": "BaaRai ARTEX agents can expand sandbox egress scope",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-16-eclipse-theia-workspace-trust-bypass-auto-starts",
+     "title": "Eclipse Theia workspace trust bypass auto-starts MCP servers",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-16-loom-for-aws-bypasses-google-adk-tool",
+     "title": "Loom for AWS bypasses Google ADK tool approval policies",
+     "severity": "medium",
+     "exploited": null
+    }
+   ]
   },
   {
    "date": "2026-12-15",

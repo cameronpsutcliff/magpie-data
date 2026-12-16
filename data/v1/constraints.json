@@ -13,6 +13,61 @@
  },
  "items": [
   {
+   "id": "d83930f8feb2",
+   "key": "policy:inbox:url:claude.com/changelog/cyber-safeguards-cryptanalysis",
+   "headline": "Anthropic Usage Policy bars cryptanalysis work for all Claude customers",
+   "title": "Anthropic Usage Policy now bars using Claude to develop new or improved methods to break widely used cryptography",
+   "harder": "All Claude customers, including Cyber Verification Program members, cannot use Claude to develop new or improved methods to break widely used cryptography.",
+   "quote": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.",
+   "who": "All Claude customers, cryptography researchers, and Cyber Verification Program members",
+   "why": "Teams using Claude Opus 5.5, Fable 5.2, or Mythos 5.2 for cryptography design, number theory, or computational complexity work may face blocks or false positives.",
+   "limits": "False positive boundaries for permitted math and cryptography design remain under refinement",
+   "status": "in_force",
+   "instrument": "company_notice",
+   "layers": [
+    "access",
+    "use"
+   ],
+   "jurisdiction": "Global",
+   "issuer": "Anthropic",
+   "effective": "2026-12-08",
+   "comment_deadline": null,
+   "access_now": false,
+   "impact": 2,
+   "ripples": [
+    {
+     "topic": "security",
+     "effect": "Offensive cryptanalysis and overlapping math research face model blocks on Claude."
+    },
+    {
+     "topic": "research",
+     "effect": "Number theory and computational complexity workflows may hit false positive refusals."
+    }
+   ],
+   "hats": {
+    "architect": "Route permitted cryptography design or math research away from Claude models if safeguard blocks interrupt workflows.",
+    "quality": "Test defensive crypto auditing prompts against Opus 5.5, Fable 5.2, and Mythos 5.2 for false positives.",
+    "security": "Defensive cipher updates and code audits remain allowed, but cryptanalysis research is blocked even in Cyber Verification Program.",
+    "product": "Expect affected requests to appear under a cryptanalysis category and plan fallback handling for flagged math tasks.",
+    "scout": "Track whether Anthropic refines false positives affecting number theory, complexity theory, and new cryptography design.",
+    "combinator": "Pair Claude for defensive crypto code fixes with other tools when doing new cryptographic design or math."
+   },
+   "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+   "doc_url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+   "primary": true,
+   "sources": [
+    {
+     "name": "Anthropic",
+     "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+     "title": "Anthropic Usage Policy now bars using Claude to develop new or improved methods to break widely used cryptography"
+    }
+   ],
+   "published_at": "2026-12-09T12:00:00+00:00",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-16",
+   "signal": 78.8
+  },
+  {
    "id": "de12ac6ddbae",
    "key": "policy:fr:2026-25447",
    "headline": "Commerce requires worldwide licenses for quantum and semiconductor technology exporters",
@@ -61,63 +116,8 @@
    ],
    "published_at": "2026-12-15T12:00:00+00:00",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "signal": 85.4
-  },
-  {
-   "id": "d83930f8feb2",
-   "key": "policy:inbox:url:claude.com/changelog/cyber-safeguards-cryptanalysis",
-   "headline": "Anthropic Usage Policy bars cryptanalysis work for all Claude customers",
-   "title": "Anthropic Usage Policy now bars using Claude to develop new or improved methods to break widely used cryptography",
-   "harder": "All Claude customers, including Cyber Verification Program members, can no longer use Claude to develop new or improved methods to break widely used cryptography, and related math research may face false-positive blocks.",
-   "quote": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.",
-   "who": "All Claude customers, cryptography researchers, and math researchers",
-   "why": "Teams doing cryptography research, protocol design, number theory, or computational complexity theory on Claude Opus 5.5, Fable 5.2, or Mythos 5.2 risk blocked sessions.",
-   "limits": "Safeguards may trigger false positives on permitted work, and Anthropic says it will keep refining them.",
-   "status": "in_force",
-   "instrument": "company_notice",
-   "layers": [
-    "access",
-    "use"
-   ],
-   "jurisdiction": "Global",
-   "issuer": "Anthropic",
-   "effective": "2026-12-08",
-   "comment_deadline": null,
-   "access_now": false,
-   "impact": 2,
-   "ripples": [
-    {
-     "topic": "security",
-     "effect": "Cryptanalysis and protocol research are blocked on frontier Claude models."
-    },
-    {
-     "topic": "research",
-     "effect": "Number theory and new cryptography design risk false-positive session blocks."
-    }
-   ],
-   "hats": {
-    "architect": "Do not rely on Claude Opus 5.5, Fable 5.2, or Mythos 5.2 for cryptography design workflows.",
-    "quality": "Test defensive security workflows on Claude for false positives and report blocks via /feedback in Claude Code.",
-    "security": "Defensive crypto code auditing stays permitted, but novel cryptanalysis is barred even for Cyber Verification Program members.",
-    "product": "Avoid building cryptanalysis or mathematical attack-research features on the Claude Platform.",
-    "scout": "Watch for similar frontier-model usage restrictions on advanced mathematical and cryptographic capabilities.",
-    "combinator": "Route cryptography design or number theory tasks to alternative models if safeguards block permitted sessions."
-   },
-   "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
-   "doc_url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
-   "primary": true,
-   "sources": [
-    {
-     "name": "Anthropic",
-     "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
-     "title": "Anthropic Usage Policy now bars using Claude to develop new or improved methods to break widely used cryptography"
-    }
-   ],
-   "published_at": "2026-12-09T12:00:00+00:00",
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-15",
-   "signal": 78.8
+   "last_seen": "2026-12-16",
+   "signal": 72.8
   },
   {
    "id": "956dc3f29814",
@@ -171,7 +171,7 @@
    ],
    "published_at": "2026-12-12T12:00:00+00:00",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "signal": 62.9
   },
   {
