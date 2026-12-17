@@ -1,6 +1,6 @@
 {
  "schema": "magpie.constraints/1",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "layers": {
   "training": "Training runs and compute",
   "publishing": "Publishing model weights",
@@ -64,7 +64,7 @@
    ],
    "published_at": "2026-12-09T12:00:00+00:00",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "signal": 78.8
   },
   {
@@ -116,7 +116,7 @@
    ],
    "published_at": "2026-12-15T12:00:00+00:00",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "signal": 72.8
   },
   {
@@ -171,7 +171,7 @@
    ],
    "published_at": "2026-12-12T12:00:00+00:00",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "signal": 62.9
   },
   {

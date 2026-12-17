@@ -2,6 +2,143 @@
  "schema": "magpie.index/1",
  "days": [
   {
+   "date": "2026-12-17",
+   "headline": "Packing 27B models into 6 GB, streaming local songs, tracing Claude, and more",
+   "events": 468,
+   "sources": 676,
+   "enriched": true,
+   "top": [
+    {
+     "id": "9339fba6c899",
+     "title": "Loyal 6GB packs 27B tool-calling model into ternary GGUF",
+     "impact": 5,
+     "vendor": "Loyal AI",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-17-9339fba6c899"
+    },
+    {
+     "id": "d3f299827ee7",
+     "title": "Opensky adds open voice and text desktop control",
+     "impact": 4,
+     "vendor": "Open source",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-17-d3f299827ee7"
+    },
+    {
+     "id": "2ba63618fa71",
+     "title": "ACE Music V1 Flash streams local songs faster than realtime",
+     "impact": 4,
+     "vendor": "ACE Music",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-17-2ba63618fa71"
+    },
+    {
+     "id": "300a60bac9c7",
+     "title": "StreamDuo distills streaming video models under fixed memory",
+     "impact": 3,
+     "vendor": "Research",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-17-300a60bac9c7"
+    },
+    {
+     "id": "a4ae762e5b81",
+     "title": "Distilled Qwen4-35B-A3B coding GGUF lands on Hugging Face",
+     "impact": 3,
+     "vendor": "Open source",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-17-a4ae762e5b81"
+    }
+   ],
+   "vendors": [
+    "Open source",
+    "Research",
+    "Google",
+    "OpenAI",
+    "Anthropic",
+    "NVIDIA"
+   ],
+   "topics": {
+    "models": 146,
+    "agents": 128,
+    "coding": 118,
+    "multimodal": 110,
+    "infra": 67,
+    "mcp": 54,
+    "local": 45,
+    "evals": 41,
+    "memory": 35,
+    "research": 27,
+    "security": 22,
+    "reverse": 19,
+    "robotics": 18
+   },
+   "kinds": {
+    "video": 93,
+    "social": 91,
+    "blog": 61,
+    "changelog": 49,
+    "repo": 45,
+    "paper": 40,
+    "model": 30,
+    "community": 22,
+    "space": 20,
+    "news": 9,
+    "newsletter": 8
+   },
+   "constraints": [],
+   "threats": [
+    {
+     "id": "thr-2026-12-16-adodb-php-database-library-sql-injection-vulnerability",
+     "title": "ADOdb PHP database library SQL injection vulnerability",
+     "severity": "critical",
+     "exploited": true
+    },
+    {
+     "id": "thr-2026-12-16-grafana-cross-site-scripting-and-open-redirect",
+     "title": "Grafana cross-site scripting and open redirect vulnerability",
+     "severity": "high",
+     "exploited": true
+    },
+    {
+     "id": "thr-2026-12-17-context-mode-mcp-server-untrusted-interpreter-search",
+     "title": "context-mode MCP server untrusted interpreter search path",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-17-artex-ultra-webfetch-indirect-prompt-injection-command",
+     "title": "ARTEX-Ultra WebFetch indirect prompt injection command execution",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-17-pytorch-torchserve-densenet-handler-unsafe-deserialization",
+     "title": "PyTorch TorchServe DenseNet handler unsafe deserialization",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-17-schmitech-orbit-operator-privilege-escalation-to-code",
+     "title": "Schmitech ORBIT operator privilege escalation to code execution",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-17-network-ai-apsadapter-fail-open-signature-verification",
+     "title": "network-ai APSAdapter fail-open signature verification bypass",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-17-litellm-proxy-cross-tenant-improper-access-control",
+     "title": "LiteLLM proxy cross-tenant improper access control",
+     "severity": "medium",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-17-google-cloud-cli-remote-mcp-server-argument",
+     "title": "Google Cloud CLI remote MCP server argument injection",
+     "severity": "medium",
+     "exploited": null
+    }
+   ]
+  },
+  {
    "date": "2026-12-16",
    "headline": "Upgrading Gemini routing, editing Lyria 4 stems, running multi-framework agents, and more",
    "events": 492,
@@ -7830,5 +7967,5 @@
    }
   }
  ],
- "latest": "2026-12-16"
+ "latest": "2026-12-17"
 }
