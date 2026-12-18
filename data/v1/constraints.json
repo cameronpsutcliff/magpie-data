@@ -1,6 +1,6 @@
 {
  "schema": "magpie.constraints/1",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "layers": {
   "training": "Training runs and compute",
   "publishing": "Publishing model weights",
@@ -12,6 +12,61 @@
   "use": "Use in a sector"
  },
  "items": [
+  {
+   "id": "1474cd3d215c",
+   "key": "policy:inbox:url:openai.com/policies/usage-policies",
+   "headline": "OpenAI Usage Policies bar cryptographic attack work for all users",
+   "title": "OpenAI Usage Policies updated to prohibit using OpenAI services to develop or improve attacks on widely used cryptography",
+   "harder": "OpenAI users can no longer use its services for mathematical work that directly and materially advances attacks on widely used cryptography, even when no system is compromised.",
+   "quote": "Effective 2026-12-17; bars mathematical work that directly and materially advances attacks on widely used cryptography even if no system is compromised, paralleling Anthropic's Dec 9 cryptanalysis safeguard.",
+   "who": "OpenAI service users and cryptography researchers",
+   "why": "Teams using OpenAI models for cryptanalysis or defensive cryptography work risk losing access to OpenAI systems under the updated policy.",
+   "limits": "Enforcement details and any defensive research boundaries are not stated in the excerpt.",
+   "status": "in_force",
+   "instrument": "company_notice",
+   "layers": [
+    "access",
+    "use"
+   ],
+   "jurisdiction": "Global",
+   "issuer": "OpenAI",
+   "effective": "2026-12-17",
+   "comment_deadline": null,
+   "access_now": false,
+   "impact": 3,
+   "ripples": [
+    {
+     "topic": "security",
+     "effect": "Defensive cryptanalysis workflows on OpenAI services risk account penalties or suspension."
+    },
+    {
+     "topic": "local",
+     "effect": "Cryptography researchers may shift mathematical attack research to self-hosted open models."
+    }
+   ],
+   "hats": {
+    "architect": "Move mathematical cryptography analysis off OpenAI APIs to avoid losing service access.",
+    "quality": "Review automated evaluation prompts so security tests do not trip OpenAI usage enforcement.",
+    "security": "Audit defensive and offensive cryptanalysis workflows against OpenAI's December 17 policy ban.",
+    "product": "Restrict cryptographic attack prompts in OpenAI-powered tools to protect customer access.",
+    "scout": "Watch whether other major model providers follow Anthropic and OpenAI with cryptanalysis bans.",
+    "combinator": "Combine local models for cryptography analysis with OpenAI APIs for unrestricted tasks."
+   },
+   "url": "https://openai.com/policies/usage-policies/",
+   "doc_url": "https://openai.com/policies/usage-policies/",
+   "primary": true,
+   "sources": [
+    {
+     "name": "OpenAI",
+     "url": "https://openai.com/policies/usage-policies/",
+     "title": "OpenAI Usage Policies updated to prohibit using OpenAI services to develop or improve attacks on widely used cryptography"
+    }
+   ],
+   "published_at": "2026-12-18T12:00:00+00:00",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "signal": 88.6
+  },
   {
    "id": "d83930f8feb2",
    "key": "policy:inbox:url:claude.com/changelog/cyber-safeguards-cryptanalysis",
@@ -64,7 +119,7 @@
    ],
    "published_at": "2026-12-09T12:00:00+00:00",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "signal": 78.8
   },
   {
@@ -116,7 +171,7 @@
    ],
    "published_at": "2026-12-15T12:00:00+00:00",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "signal": 72.8
   },
   {
@@ -171,7 +226,7 @@
    ],
    "published_at": "2026-12-12T12:00:00+00:00",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "signal": 62.9
   },
   {

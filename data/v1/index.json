@@ -2,6 +2,145 @@
  "schema": "magpie.index/1",
  "days": [
   {
+   "date": "2026-12-18",
+   "headline": "Streaming unquantized weights, running Mistral 5 on workstations, rendering via MCP, and more",
+   "events": 523,
+   "sources": 676,
+   "enriched": true,
+   "top": [
+    {
+     "id": "74e31911d84f",
+     "title": "Mistral 5 Nano preview hits 255.9 tok/s on Blackwell",
+     "impact": 5,
+     "vendor": "Mistral",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-18-74e31911d84f"
+    },
+    {
+     "id": "46b1522332af",
+     "title": "Mistral posts NemoChonk Flash 422B open preview",
+     "impact": 4,
+     "vendor": "Mistral",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-18-46b1522332af"
+    },
+    {
+     "id": "4d02fd2cf416",
+     "title": "STBLarge streams 510 GB unquantized DeepSeek off NVMe",
+     "impact": 5,
+     "vendor": "joyzhang14-14",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-18-4d02fd2cf416"
+    },
+    {
+     "id": "3f5fd85d4b05",
+     "title": "AASIST4 speech deepfake detector generalizes across 40 languages",
+     "impact": 3,
+     "vendor": "Research",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-18-3f5fd85d4b05"
+    },
+    {
+     "id": "0582542b5cb3",
+     "title": "WorldAtlas unifies benchmarks for persistent world generation models",
+     "impact": 3,
+     "vendor": "Research",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-18-0582542b5cb3"
+    }
+   ],
+   "vendors": [
+    "Open source",
+    "Research",
+    "Anthropic",
+    "Google",
+    "OpenAI",
+    "Meta"
+   ],
+   "topics": {
+    "models": 179,
+    "agents": 145,
+    "coding": 127,
+    "multimodal": 122,
+    "infra": 90,
+    "local": 65,
+    "memory": 58,
+    "mcp": 50,
+    "evals": 44,
+    "research": 37,
+    "reverse": 34,
+    "security": 24,
+    "robotics": 15
+   },
+   "kinds": {
+    "social": 132,
+    "video": 79,
+    "blog": 65,
+    "changelog": 58,
+    "repo": 56,
+    "paper": 40,
+    "model": 30,
+    "community": 25,
+    "space": 19,
+    "newsletter": 10,
+    "news": 9,
+    "constraint": 1
+   },
+   "constraints": [
+    {
+     "id": "1474cd3d215c",
+     "headline": "OpenAI Usage Policies bar cryptographic attack work for all users",
+     "status": "in_force",
+     "jurisdiction": "Global"
+    }
+   ],
+   "threats": [
+    {
+     "id": "thr-2026-12-16-ai-agents-exposed-to-session-leaks-via",
+     "title": "AI agents exposed to session leaks via ShadowFeedback prompts",
+     "severity": "medium",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-18-prism-coder-unauthenticated-http-bridge-exposes-agent",
+     "title": "Prism Coder unauthenticated HTTP bridge exposes agent memory",
+     "severity": "critical",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-18-agentica-sandbox-escape-executes-host-commands-via",
+     "title": "Agentica sandbox escape executes host commands via git",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-18-comfyui-apt-preset-eval-injection-allows-python",
+     "title": "ComfyUI-Apt_Preset eval injection allows Python code execution",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-18-prowler-lighthouse-ai-missing-authorization-exposes-llm",
+     "title": "Prowler Lighthouse AI missing authorization exposes LLM keys",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-18-apache-iotdb-mcp-server-incorrect-authorization-vulnerabilit",
+     "title": "Apache IoTDB MCP Server incorrect authorization vulnerability",
+     "severity": "medium",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-18-windows-mcp-scrape-tool-ssrf-dns-rebinding",
+     "title": "Windows-MCP Scrape tool SSRF DNS rebinding vulnerability",
+     "severity": "medium",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-18-ui-tars-filesystem-mcp-server-path-traversal",
+     "title": "UI-TARS filesystem MCP server path traversal vulnerability",
+     "severity": "medium",
+     "exploited": null
+    }
+   ]
+  },
+  {
    "date": "2026-12-17",
    "headline": "Packing 27B models into 6 GB, streaming local songs, tracing Claude, and more",
    "events": 468,
@@ -7967,5 +8106,5 @@
    }
   }
  ],
- "latest": "2026-12-17"
+ "latest": "2026-12-18"
 }
