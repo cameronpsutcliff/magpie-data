@@ -1,6 +1,6 @@
 {
  "schema": "magpie.constraints/1",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "layers": {
   "training": "Training runs and compute",
   "publishing": "Publishing model weights",
@@ -12,6 +12,57 @@
   "use": "Use in a sector"
  },
  "items": [
+  {
+   "id": "f0823b9fd1b7",
+   "key": "policy:inbox:url:federalregister.gov/public-inspection/2026-26009/additions-and-revisions-to-the-entity-list",
+   "headline": "Commerce BIS adds 47 parties including Megaspeed unit to Entity List",
+   "title": "Commerce BIS files Entity List rule adding 47 entities, including Megaspeed's Indonesian operation, over alleged diversion of advanced Nvidia AI chips to China",
+   "harder": "Exporting advanced Nvidia AI chips to 47 newly added parties, including Megaspeed's Indonesian unit, becomes harder under the EAR Entity List.",
+   "quote": "Adds 47 parties including Megaspeed's Indonesian unit to the EAR Entity List following Senate testimony on Nvidia H200 chip diversion.",
+   "who": "47 listed parties, including Megaspeed's Indonesian unit, and chip suppliers",
+   "why": "Teams sourcing Nvidia H200 compute or hardware through third-party operators face tighter Entity List screening and supply constraints.",
+   "limits": "Filed for public inspection only; Federal Register publication is scheduled for 2026-12-22.",
+   "status": "in_force",
+   "instrument": "export_control",
+   "layers": [
+    "chips"
+   ],
+   "jurisdiction": "US",
+   "issuer": "U.S. Department of Commerce, Bureau of Industry and Security (BIS)",
+   "effective": "2026-12-18",
+   "comment_deadline": null,
+   "access_now": false,
+   "impact": 3,
+   "ripples": [
+    {
+     "topic": "infra",
+     "effect": "Tightens compliance checks on Nvidia H200 supply chains and GPU intermediaries."
+    },
+    {
+     "topic": "security",
+     "effect": "Increases export-control screening requirements for hardware vendors and compute buyers."
+    }
+   ],
+   "hats": {
+    "architect": "Check whether GPU providers or hardware resellers overlap with the 47 newly listed Entity List parties.",
+    "security": "Update vendor and compute-partner compliance screening for the 2026-12-18 EAR Entity List additions.",
+    "scout": "Review the 2026-12-22 Federal Register publication for the complete list of 47 named entities."
+   },
+   "url": "https://www.federalregister.gov/public-inspection/2026-26009/additions-and-revisions-to-the-entity-list",
+   "doc_url": "https://www.federalregister.gov/public-inspection/2026-26009/additions-and-revisions-to-the-entity-list",
+   "primary": true,
+   "sources": [
+    {
+     "name": "U.S. Department of Commerce, Bureau of Industry and Security (BIS)",
+     "url": "https://www.federalregister.gov/public-inspection/2026-26009/additions-and-revisions-to-the-entity-list",
+     "title": "Commerce BIS files Entity List rule adding 47 entities, including Megaspeed's Indonesian operation, over alleged diversion of advanced Nvidia AI chips to China"
+    }
+   ],
+   "published_at": "2026-12-19T12:00:00+00:00",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "signal": 82.6
+  },
   {
    "id": "1474cd3d215c",
    "key": "policy:inbox:url:openai.com/policies/usage-policies",
@@ -64,8 +115,8 @@
    ],
    "published_at": "2026-12-18T12:00:00+00:00",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
-   "signal": 88.6
+   "last_seen": "2026-12-19",
+   "signal": 81.6
   },
   {
    "id": "d83930f8feb2",
@@ -119,7 +170,7 @@
    ],
    "published_at": "2026-12-09T12:00:00+00:00",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "signal": 78.8
   },
   {
@@ -171,7 +222,7 @@
    ],
    "published_at": "2026-12-15T12:00:00+00:00",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "signal": 72.8
   },
   {
@@ -226,7 +277,7 @@
    ],
    "published_at": "2026-12-12T12:00:00+00:00",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "signal": 62.9
   },
   {

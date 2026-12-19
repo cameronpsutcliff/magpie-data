@@ -2,6 +2,127 @@
  "schema": "magpie.index/1",
  "days": [
   {
+   "date": "2026-12-19",
+   "headline": "Streaming full-duplex video, scaling parallel subagents, running 30B local coders, and more",
+   "events": 481,
+   "sources": 680,
+   "enriched": true,
+   "top": [
+    {
+     "id": "be6fcb1dcc8f",
+     "title": "Meta releases Muse Glimmer 1.5 30B open weights",
+     "impact": 4,
+     "vendor": "Meta",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-19-be6fcb1dcc8f"
+    },
+    {
+     "id": "9b1642a27232",
+     "title": "Anthropic publishes Rattle verified programming language preview",
+     "impact": 3,
+     "vendor": "Anthropic",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-19-9b1642a27232"
+    },
+    {
+     "id": "276337f8d26a",
+     "title": "Gemini Helium reaches general availability in GitHub Copilot",
+     "impact": 4,
+     "vendor": "GitHub",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-19-276337f8d26a"
+    },
+    {
+     "id": "085ed1dce3a6",
+     "title": "ARC-AGI-3D benchmarks agents on abstract 3D tasks",
+     "impact": 3,
+     "vendor": "ARC-AGI-3D",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-19-085ed1dce3a6"
+    },
+    {
+     "id": "3d8481cc654c",
+     "title": "Unsloth publishes Muse-Glimmer-1.5-30B GGUF weights for local use",
+     "impact": 3,
+     "vendor": "Unsloth",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-19-3d8481cc654c"
+    }
+   ],
+   "vendors": [
+    "Open source",
+    "Research",
+    "OpenAI",
+    "LangChain",
+    "Google",
+    "Anthropic"
+   ],
+   "topics": {
+    "models": 179,
+    "agents": 146,
+    "coding": 113,
+    "multimodal": 107,
+    "infra": 102,
+    "evals": 55,
+    "mcp": 55,
+    "memory": 50,
+    "local": 48,
+    "research": 28,
+    "reverse": 25,
+    "security": 19,
+    "robotics": 11
+   },
+   "kinds": {
+    "social": 117,
+    "blog": 70,
+    "video": 64,
+    "repo": 53,
+    "changelog": 53,
+    "paper": 40,
+    "model": 30,
+    "space": 19,
+    "community": 16,
+    "newsletter": 10,
+    "news": 9,
+    "constraint": 1
+   },
+   "constraints": [
+    {
+     "id": "f0823b9fd1b7",
+     "headline": "Commerce BIS adds 47 parties including Megaspeed unit to Entity List",
+     "status": "in_force",
+     "jurisdiction": "US"
+    }
+   ],
+   "threats": [
+    {
+     "id": "thr-2026-12-19-default-credential-admin-takeover-in-agenta",
+     "title": "Default credential admin takeover in Agenta",
+     "severity": "critical",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-19-out-of-bounds-memory-read-and-write",
+     "title": "Out-of-bounds memory read and write in llama.cpp ggml-rpc-server",
+     "severity": "critical",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-19-code-execution-in-jetbrains-intellij-platform-mcp",
+     "title": "Code execution in JetBrains IntelliJ Platform MCP debugger tools",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-19-python-eval-injection-in-comfyui-easy-use",
+     "title": "Python eval injection in ComfyUI-Easy-Use formula nodes",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-19-missing-authentication-in-mempalace-loopback-http-mcp",
+     "title": "Missing authentication in MemPalace loopback HTTP MCP server",
+     "severity": "medium",
+     "exploited": null
+    }
+   ]
+  },
+  {
    "date": "2026-12-18",
    "headline": "Streaming unquantized weights, running Mistral 5 on workstations, rendering via MCP, and more",
    "events": 523,
@@ -8106,5 +8227,5 @@
    }
   }
  ],
- "latest": "2026-12-18"
+ "latest": "2026-12-19"
 }
