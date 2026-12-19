@@ -3,24 +3,17 @@
  "days": [
   {
    "date": "2026-12-19",
-   "headline": "Streaming full-duplex video, scaling parallel subagents, running 30B local coders, and more",
-   "events": 481,
+   "headline": "Streaming full-duplex video, running local 30B coding agents, deploying parallel subagents, and more",
+   "events": 483,
    "sources": 680,
    "enriched": true,
    "top": [
     {
      "id": "be6fcb1dcc8f",
-     "title": "Meta releases Muse Glimmer 1.5 30B open weights",
-     "impact": 4,
+     "title": "Meta releases Muse-Glimmer-1.5-30B for local agentic coding",
+     "impact": 5,
      "vendor": "Meta",
      "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-19-be6fcb1dcc8f"
-    },
-    {
-     "id": "9b1642a27232",
-     "title": "Anthropic publishes Rattle verified programming language preview",
-     "impact": 3,
-     "vendor": "Anthropic",
-     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-19-9b1642a27232"
     },
     {
      "id": "276337f8d26a",
@@ -30,18 +23,25 @@
      "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-19-276337f8d26a"
     },
     {
+     "id": "9b1642a27232",
+     "title": "Anthropic publishes Rattle verified programming language preview",
+     "impact": 2,
+     "vendor": "Anthropic",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-19-9b1642a27232"
+    },
+    {
+     "id": "215a261f674f",
+     "title": "HexStrike AI exposes 150+ security tools via MCP",
+     "impact": 4,
+     "vendor": "Open source",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-19-215a261f674f"
+    },
+    {
      "id": "085ed1dce3a6",
-     "title": "ARC-AGI-3D benchmarks agents on abstract 3D tasks",
+     "title": "ARC-AGI-3D benchmarks abstract goal execution in 3D",
      "impact": 3,
      "vendor": "ARC-AGI-3D",
      "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-19-085ed1dce3a6"
-    },
-    {
-     "id": "3d8481cc654c",
-     "title": "Unsloth publishes Muse-Glimmer-1.5-30B GGUF weights for local use",
-     "impact": 3,
-     "vendor": "Unsloth",
-     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-19-3d8481cc654c"
     }
    ],
    "vendors": [
@@ -53,32 +53,32 @@
     "Anthropic"
    ],
    "topics": {
-    "models": 179,
-    "agents": 146,
-    "coding": 113,
-    "multimodal": 107,
-    "infra": 102,
-    "evals": 55,
-    "mcp": 55,
-    "memory": 50,
-    "local": 48,
-    "research": 28,
-    "reverse": 25,
-    "security": 19,
-    "robotics": 11
+    "models": 186,
+    "agents": 151,
+    "coding": 117,
+    "multimodal": 109,
+    "infra": 101,
+    "evals": 57,
+    "mcp": 56,
+    "memory": 52,
+    "local": 51,
+    "research": 33,
+    "reverse": 24,
+    "security": 16,
+    "robotics": 12
    },
    "kinds": {
-    "social": 117,
-    "blog": 70,
+    "social": 133,
     "video": 64,
-    "repo": 53,
-    "changelog": 53,
+    "blog": 61,
+    "changelog": 52,
+    "repo": 52,
     "paper": 40,
     "model": 30,
     "space": 19,
-    "community": 16,
-    "newsletter": 10,
+    "community": 14,
     "news": 9,
+    "newsletter": 9,
     "constraint": 1
    },
    "constraints": [
