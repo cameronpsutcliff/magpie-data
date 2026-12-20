@@ -1,6 +1,6 @@
 {
  "schema": "magpie.constraints/1",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "layers": {
   "training": "Training runs and compute",
   "publishing": "Publishing model weights",
@@ -13,55 +13,60 @@
  },
  "items": [
   {
-   "id": "f0823b9fd1b7",
-   "key": "policy:inbox:url:federalregister.gov/public-inspection/2026-26009/additions-and-revisions-to-the-entity-list",
-   "headline": "Commerce BIS adds 47 parties including Megaspeed unit to Entity List",
-   "title": "Commerce BIS files Entity List rule adding 47 entities, including Megaspeed's Indonesian operation, over alleged diversion of advanced Nvidia AI chips to China",
-   "harder": "Exporting advanced Nvidia AI chips to 47 newly added parties, including Megaspeed's Indonesian unit, becomes harder under the EAR Entity List.",
-   "quote": "Adds 47 parties including Megaspeed's Indonesian unit to the EAR Entity List following Senate testimony on Nvidia H200 chip diversion.",
-   "who": "47 listed parties, including Megaspeed's Indonesian unit, and chip suppliers",
-   "why": "Teams sourcing Nvidia H200 compute or hardware through third-party operators face tighter Entity List screening and supply constraints.",
-   "limits": "Filed for public inspection only; Federal Register publication is scheduled for 2026-12-22.",
+   "id": "5bfa0fdba4d3",
+   "key": "policy:inbox:url:anthropic.com/news/expanding-safeguards-ai-research",
+   "headline": "Anthropic blocks LLM pretraining research and slows R&D for Claude users",
+   "title": "Anthropic expands Claude safeguards to block LLM pretraining research starting with the next Opus model and slow LLM R&D gains in public releases",
+   "harder": "Claude users cannot run LLM pretraining research on the next Opus model and will see slower LLM R&D gains in public releases.",
+   "quote": "Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs).",
+   "who": "LLM researchers and Claude users doing model training work",
+   "why": "Teams using Claude for LLM training research must fall back to earlier models and may see related ML work flagged by imperfect blocks.",
+   "limits": "Pretraining blocks start with the next Opus model and may flag unintended LLM training work",
    "status": "in_force",
-   "instrument": "export_control",
+   "instrument": "company_notice",
    "layers": [
-    "chips"
+    "access",
+    "use"
    ],
-   "jurisdiction": "US",
-   "issuer": "U.S. Department of Commerce, Bureau of Industry and Security (BIS)",
+   "jurisdiction": "Global",
+   "issuer": "Anthropic",
    "effective": "2026-12-18",
    "comment_deadline": null,
    "access_now": false,
    "impact": 3,
    "ripples": [
     {
-     "topic": "infra",
-     "effect": "Tightens compliance checks on Nvidia H200 supply chains and GPU intermediaries."
+     "topic": "research",
+     "effect": "LLM pretraining teams must fall back to earlier Claude models."
     },
     {
-     "topic": "security",
-     "effect": "Increases export-control screening requirements for hardware vendors and compute buyers."
+     "topic": "models",
+     "effect": "Public Claude releases cap LLM R&D gains near Opus 5.5."
     }
    ],
    "hats": {
-    "architect": "Check whether GPU providers or hardware resellers overlap with the 47 newly listed Entity List parties.",
-    "security": "Update vendor and compute-partner compliance screening for the 2026-12-18 EAR Entity List additions.",
-    "scout": "Review the 2026-12-22 Federal Register publication for the complete list of 47 named entities."
+    "architect": "Plan multi-vendor routing if engineering workflows involve LLM training code or related ML tooling.",
+    "quality": "Test LLM-adjacent workflows for unintended blocks and check fallback behavior to earlier Claude models.",
+    "security": "Review how visible safeguard blocks and model fallbacks affect research environments and usage logs.",
+    "data": "Keep general ML and data pipeline work separate from LLM pretraining prompts to avoid blocks.",
+    "product": "Check whether Claude-based developer tools depend on LLM training support that future Opus models block.",
+    "scout": "Track whether other frontier labs cap LLM R&D capabilities on publicly released models.",
+    "combinator": "Pair earlier Claude models with non-LLM ML workflows when building tools near training pipelines."
    },
-   "url": "https://www.federalregister.gov/public-inspection/2026-26009/additions-and-revisions-to-the-entity-list",
-   "doc_url": "https://www.federalregister.gov/public-inspection/2026-26009/additions-and-revisions-to-the-entity-list",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "doc_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
    "primary": true,
    "sources": [
     {
-     "name": "U.S. Department of Commerce, Bureau of Industry and Security (BIS)",
-     "url": "https://www.federalregister.gov/public-inspection/2026-26009/additions-and-revisions-to-the-entity-list",
-     "title": "Commerce BIS files Entity List rule adding 47 entities, including Megaspeed's Indonesian operation, over alleged diversion of advanced Nvidia AI chips to China"
+     "name": "Anthropic",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+     "title": "Anthropic expands Claude safeguards to block LLM pretraining research starting with the next Opus model and slow LLM R&D gains in public releases"
     }
    ],
-   "published_at": "2026-12-19T12:00:00+00:00",
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
-   "signal": 82.6
+   "published_at": "2026-12-20T12:00:00+00:00",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "signal": 88.6
   },
   {
    "id": "1474cd3d215c",
@@ -115,7 +120,7 @@
    ],
    "published_at": "2026-12-18T12:00:00+00:00",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "signal": 81.6
   },
   {
@@ -170,60 +175,59 @@
    ],
    "published_at": "2026-12-09T12:00:00+00:00",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "signal": 78.8
   },
   {
-   "id": "de12ac6ddbae",
-   "key": "policy:fr:2026-25447",
-   "headline": "Commerce requires worldwide licenses for quantum and semiconductor technology exporters",
-   "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
-   "harder": "Exporters of large-scale helium refrigeration systems, Cryo-ECAD software, ultra stable resonator cavities, and backside power delivery software and technology must obtain a worldwide BIS license.",
-   "quote": "To establish these controls, this interim final rule (IFR) adds four new Export Control Classification Numbers (ECCNs) to the Commerce Control List (CCL) and revises four existing ECCNs.",
-   "who": "Quantum and semiconductor technology exporters",
-   "why": "Worldwide export licensing on backside power delivery and Cryo-ECAD software adds compliance friction to semiconductor and quantum technology supply chains.",
-   "limits": "Interim final rule open for public comment until 2027-02-16",
+   "id": "f0823b9fd1b7",
+   "key": "policy:inbox:url:federalregister.gov/public-inspection/2026-26009/additions-and-revisions-to-the-entity-list",
+   "headline": "Commerce BIS adds 47 parties including Megaspeed unit to Entity List",
+   "title": "Commerce BIS files Entity List rule adding 47 entities, including Megaspeed's Indonesian operation, over alleged diversion of advanced Nvidia AI chips to China",
+   "harder": "Exporting advanced Nvidia AI chips to 47 newly added parties, including Megaspeed's Indonesian unit, becomes harder under the EAR Entity List.",
+   "quote": "Adds 47 parties including Megaspeed's Indonesian unit to the EAR Entity List following Senate testimony on Nvidia H200 chip diversion.",
+   "who": "47 listed parties, including Megaspeed's Indonesian unit, and chip suppliers",
+   "why": "Teams sourcing Nvidia H200 compute or hardware through third-party operators face tighter Entity List screening and supply constraints.",
+   "limits": "Filed for public inspection only; Federal Register publication is scheduled for 2026-12-22.",
    "status": "in_force",
    "instrument": "export_control",
    "layers": [
     "chips"
    ],
    "jurisdiction": "US",
-   "issuer": "Commerce Department",
-   "effective": "2026-12-15",
-   "comment_deadline": "2027-02-16",
+   "issuer": "U.S. Department of Commerce, Bureau of Industry and Security (BIS)",
+   "effective": "2026-12-18",
+   "comment_deadline": null,
    "access_now": false,
    "impact": 3,
    "ripples": [
     {
      "topic": "infra",
-     "effect": "Licensing requirements can slow cross-border semiconductor and backside power delivery toolchains."
+     "effect": "Tightens compliance checks on Nvidia H200 supply chains and GPU intermediaries."
     },
     {
-     "topic": "research",
-     "effect": "International teams sharing Cryo-ECAD or quantum software face new EAR licenses."
+     "topic": "security",
+     "effect": "Increases export-control screening requirements for hardware vendors and compute buyers."
     }
    ],
    "hats": {
-    "architect": "Account for potential licensing delays in semiconductor toolchains using backside power delivery technology.",
-    "security": "Review whether internal semiconductor or quantum software transfers trigger the four new or revised ECCNs.",
-    "scout": "Monitor BIS public comments through February 16, 2027 for revisions to the new semiconductor ECCNs.",
-    "combinator": "Track how worldwide export controls on backside power delivery software affect future hardware availability."
+    "architect": "Check whether GPU providers or hardware resellers overlap with the 47 newly listed Entity List parties.",
+    "security": "Update vendor and compute-partner compliance screening for the 2026-12-18 EAR Entity List additions.",
+    "scout": "Review the 2026-12-22 Federal Register publication for the complete list of 47 named entities."
    },
-   "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
-   "doc_url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+   "url": "https://www.federalregister.gov/public-inspection/2026-26009/additions-and-revisions-to-the-entity-list",
+   "doc_url": "https://www.federalregister.gov/public-inspection/2026-26009/additions-and-revisions-to-the-entity-list",
    "primary": true,
    "sources": [
     {
-     "name": "Federal Register",
-     "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
-     "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies"
+     "name": "U.S. Department of Commerce, Bureau of Industry and Security (BIS)",
+     "url": "https://www.federalregister.gov/public-inspection/2026-26009/additions-and-revisions-to-the-entity-list",
+     "title": "Commerce BIS files Entity List rule adding 47 entities, including Megaspeed's Indonesian operation, over alleged diversion of advanced Nvidia AI chips to China"
     }
    ],
-   "published_at": "2026-12-15T12:00:00+00:00",
-   "first_seen": "2026-12-15",
-   "last_seen": "2026-12-19",
-   "signal": 72.8
+   "published_at": "2026-12-19T12:00:00+00:00",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
+   "signal": 75.6
   },
   {
    "id": "956dc3f29814",
@@ -277,8 +281,60 @@
    ],
    "published_at": "2026-12-12T12:00:00+00:00",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "signal": 62.9
+  },
+  {
+   "id": "de12ac6ddbae",
+   "key": "policy:fr:2026-25447",
+   "headline": "Commerce requires worldwide licenses for quantum and semiconductor technology exporters",
+   "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
+   "harder": "Exporters of large-scale helium refrigeration systems, Cryo-ECAD software, ultra stable resonator cavities, and backside power delivery software and technology must obtain a worldwide BIS license.",
+   "quote": "To establish these controls, this interim final rule (IFR) adds four new Export Control Classification Numbers (ECCNs) to the Commerce Control List (CCL) and revises four existing ECCNs.",
+   "who": "Quantum and semiconductor technology exporters",
+   "why": "Worldwide export licensing on backside power delivery and Cryo-ECAD software adds compliance friction to semiconductor and quantum technology supply chains.",
+   "limits": "Interim final rule open for public comment until 2027-02-16",
+   "status": "in_force",
+   "instrument": "export_control",
+   "layers": [
+    "chips"
+   ],
+   "jurisdiction": "US",
+   "issuer": "Commerce Department",
+   "effective": "2026-12-15",
+   "comment_deadline": "2027-02-16",
+   "access_now": false,
+   "impact": 3,
+   "ripples": [
+    {
+     "topic": "infra",
+     "effect": "Licensing requirements can slow cross-border semiconductor and backside power delivery toolchains."
+    },
+    {
+     "topic": "research",
+     "effect": "International teams sharing Cryo-ECAD or quantum software face new EAR licenses."
+    }
+   ],
+   "hats": {
+    "architect": "Account for potential licensing delays in semiconductor toolchains using backside power delivery technology.",
+    "security": "Review whether internal semiconductor or quantum software transfers trigger the four new or revised ECCNs.",
+    "scout": "Monitor BIS public comments through February 16, 2027 for revisions to the new semiconductor ECCNs.",
+    "combinator": "Track how worldwide export controls on backside power delivery software affect future hardware availability."
+   },
+   "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+   "doc_url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+   "primary": true,
+   "sources": [
+    {
+     "name": "Federal Register",
+     "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+     "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies"
+    }
+   ],
+   "published_at": "2026-12-15T12:00:00+00:00",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-19",
+   "signal": 72.8
   },
   {
    "id": "e5603c9984de",
