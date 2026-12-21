@@ -1,6 +1,6 @@
 {
  "schema": "magpie.constraints/1",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "layers": {
   "training": "Training runs and compute",
   "publishing": "Publishing model weights",
@@ -65,8 +65,8 @@
    ],
    "published_at": "2026-12-20T12:00:00+00:00",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
-   "signal": 88.6
+   "last_seen": "2026-12-21",
+   "signal": 81.6
   },
   {
    "id": "1474cd3d215c",
@@ -120,7 +120,7 @@
    ],
    "published_at": "2026-12-18T12:00:00+00:00",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "signal": 81.6
   },
   {
@@ -175,7 +175,7 @@
    ],
    "published_at": "2026-12-09T12:00:00+00:00",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "signal": 78.8
   },
   {
@@ -226,7 +226,7 @@
    ],
    "published_at": "2026-12-19T12:00:00+00:00",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "signal": 75.6
   },
   {
@@ -281,7 +281,7 @@
    ],
    "published_at": "2026-12-12T12:00:00+00:00",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "signal": 62.9
   },
   {

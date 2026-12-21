@@ -2,6 +2,87 @@
  "schema": "magpie.index/1",
  "days": [
   {
+   "date": "2026-12-21",
+   "headline": "Sharing KV caches across engines, running Nemotron locally, accelerating Vulkan kernels, and more",
+   "events": 248,
+   "sources": 682,
+   "enriched": true,
+   "top": [
+    {
+     "id": "67828d686489",
+     "title": "DeepSeek 3FS distributed filesystem draws renewed AI infra attention",
+     "impact": 4,
+     "vendor": "DeepSeek",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-21-67828d686489"
+    },
+    {
+     "id": "9a5240b510b5",
+     "title": "Delta3R bounds memory during streaming 3D reconstruction",
+     "impact": 3,
+     "vendor": "Research",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-21-9a5240b510b5"
+    },
+    {
+     "id": "808908590e9c",
+     "title": "Recursive Task Evolution generates terminal-agent training tasks",
+     "impact": 3,
+     "vendor": "Research",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-21-808908590e9c"
+    },
+    {
+     "id": "8cfbd72c6512",
+     "title": "NVIDIA garak trends as open LLM vulnerability scanner",
+     "impact": 3,
+     "vendor": "NVIDIA",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-21-8cfbd72c6512"
+    },
+    {
+     "id": "019c9bf6c0d2",
+     "title": "Agentic-awesome-skills adds AAS Core local skill catalog",
+     "impact": 3,
+     "vendor": "Open source",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-21-019c9bf6c0d2"
+    }
+   ],
+   "vendors": [
+    "Open source",
+    "Research",
+    "Anthropic",
+    "Google",
+    "OpenAI",
+    "Meta"
+   ],
+   "topics": {
+    "models": 89,
+    "coding": 66,
+    "multimodal": 65,
+    "agents": 62,
+    "local": 35,
+    "infra": 34,
+    "evals": 24,
+    "research": 22,
+    "memory": 20,
+    "mcp": 17,
+    "reverse": 11,
+    "security": 11,
+    "robotics": 8
+   },
+   "kinds": {
+    "social": 47,
+    "paper": 40,
+    "repo": 39,
+    "video": 36,
+    "model": 30,
+    "space": 20,
+    "community": 17,
+    "changelog": 13,
+    "newsletter": 3,
+    "blog": 3
+   },
+   "constraints": [],
+   "threats": []
+  },
+  {
    "date": "2026-12-20",
    "headline": "Pruning MoE experts, seeding models over BitTorrent, fitting 3D heads, and more",
    "events": 265,
@@ -8323,5 +8404,5 @@
    }
   }
  ],
- "latest": "2026-12-20"
+ "latest": "2026-12-21"
 }
