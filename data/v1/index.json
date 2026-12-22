@@ -2,6 +2,163 @@
  "schema": "magpie.index/1",
  "days": [
   {
+   "date": "2026-12-22",
+   "headline": "Upgrading to Claude 5.6, automating desktops with NOCA, serving DeepSeek locally, and more",
+   "events": 452,
+   "sources": 685,
+   "enriched": true,
+   "top": [
+    {
+     "id": "8d176d33b3cf",
+     "title": "NVIDIA open-sources NOCA computer-use agent and CLI",
+     "impact": 4,
+     "vendor": "NVIDIA",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-22-8d176d33b3cf"
+    },
+    {
+     "id": "c7c068e7a7e0",
+     "title": "OpenAI GPT-6.2 Cyber lands on Amazon Bedrock",
+     "impact": 4,
+     "vendor": "OpenAI",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-22-c7c068e7a7e0"
+    },
+    {
+     "id": "1198279ffcb6",
+     "title": "CyberPlayground benchmarks repository-level agent vulnerability discovery",
+     "impact": 3,
+     "vendor": "CyberPlayground",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-22-1198279ffcb6"
+    },
+    {
+     "id": "df0cded74c66",
+     "title": "CoSiT simulates robot manipulation with video diffusion",
+     "impact": 3,
+     "vendor": "CoSiT",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-22-df0cded74c66"
+    },
+    {
+     "id": "66f667c7c8cf",
+     "title": "reverse-api-engineer turns websites into typed API clients",
+     "impact": 3,
+     "vendor": "Open source",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-22-66f667c7c8cf"
+    }
+   ],
+   "vendors": [
+    "Open source",
+    "Anthropic",
+    "Research",
+    "OpenAI",
+    "AWS",
+    "Google"
+   ],
+   "topics": {
+    "models": 160,
+    "agents": 124,
+    "coding": 123,
+    "multimodal": 95,
+    "infra": 64,
+    "local": 41,
+    "evals": 37,
+    "mcp": 37,
+    "memory": 35,
+    "research": 33,
+    "reverse": 23,
+    "security": 20,
+    "robotics": 9
+   },
+   "kinds": {
+    "social": 95,
+    "video": 84,
+    "blog": 49,
+    "repo": 44,
+    "changelog": 41,
+    "paper": 40,
+    "community": 34,
+    "model": 30,
+    "space": 20,
+    "news": 9,
+    "newsletter": 6,
+    "constraint": 1
+   },
+   "constraints": [
+    {
+     "id": "80d073fe6661",
+     "headline": "U.S. Congress passes S.6088 banning AI chip exports to adversary nations",
+     "status": "proposed",
+     "jurisdiction": "US"
+    }
+   ],
+   "threats": [
+    {
+     "id": "thr-2026-12-22-logfire-python-sdk-vulnerable-to-mcp-format",
+     "title": "Logfire Python SDK vulnerable to MCP format-string injection",
+     "severity": "critical",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-22-mcp-python-interpreter-allows-unauthenticated-remote-code",
+     "title": "mcp-python-interpreter allows unauthenticated remote code execution",
+     "severity": "critical",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-22-compromised-pymilvus-pypi-release-ships-credential-stealer",
+     "title": "Compromised PyMilvus PyPI release ships credential stealer",
+     "severity": "critical",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-21-malicious-skills-flood-skills-sh-rankings-to",
+     "title": "Malicious skills flood skills.sh rankings to drop infostealer",
+     "severity": "critical",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-22-deepseek-reasonix-http-api-vulnerable-to-dns",
+     "title": "DeepSeek-Reasonix HTTP API vulnerable to DNS rebinding",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-22-hkuds-nanobot-webui-gateway-vulnerable-to-dns",
+     "title": "HKUDS nanobot WebUI gateway vulnerable to DNS rebinding",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-22-comfyui-manager-unauthenticated-routes-leak-saved-passwords",
+     "title": "ComfyUI-Manager unauthenticated routes leak saved passwords and tokens",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-22-laminar-shared-evaluation-endpoints-vulnerable-to-sql",
+     "title": "Laminar shared evaluation endpoints vulnerable to SQL injection",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-22-continue-cli-search-tool-allows-os-command",
+     "title": "Continue CLI Search tool allows OS command injection",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-22-portkey-ai-gateway-log-stream-exposes-api",
+     "title": "Portkey AI Gateway log stream exposes API keys",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-22-flowise-nvidia-nim-router-lacks-docker-management",
+     "title": "Flowise NVIDIA NIM router lacks Docker management authorization",
+     "severity": "high",
+     "exploited": null
+    }
+   ]
+  },
+  {
    "date": "2026-12-21",
    "headline": "Sharing KV caches across engines, running Nemotron locally, accelerating Vulkan kernels, and more",
    "events": 248,
@@ -8404,5 +8561,5 @@
    }
   }
  ],
- "latest": "2026-12-21"
+ "latest": "2026-12-22"
 }

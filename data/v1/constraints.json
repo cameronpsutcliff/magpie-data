@@ -1,6 +1,6 @@
 {
  "schema": "magpie.constraints/1",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "layers": {
   "training": "Training runs and compute",
   "publishing": "Publishing model weights",
@@ -65,7 +65,7 @@
    ],
    "published_at": "2026-12-20T12:00:00+00:00",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "signal": 81.6
   },
   {
@@ -120,7 +120,7 @@
    ],
    "published_at": "2026-12-18T12:00:00+00:00",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "signal": 81.6
   },
   {
@@ -175,7 +175,7 @@
    ],
    "published_at": "2026-12-09T12:00:00+00:00",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "signal": 78.8
   },
   {
@@ -183,11 +183,11 @@
    "key": "policy:inbox:url:federalregister.gov/public-inspection/2026-26009/additions-and-revisions-to-the-entity-list",
    "headline": "Commerce BIS adds 47 parties including Megaspeed unit to Entity List",
    "title": "Commerce BIS files Entity List rule adding 47 entities, including Megaspeed's Indonesian operation, over alleged diversion of advanced Nvidia AI chips to China",
-   "harder": "Exporting advanced Nvidia AI chips to 47 newly added parties, including Megaspeed's Indonesian unit, becomes harder under the EAR Entity List.",
+   "harder": "The 47 newly listed entities, including Megaspeed's Indonesian unit, face EAR Entity List restrictions following alleged diversion of advanced Nvidia AI chips to China.",
    "quote": "Adds 47 parties including Megaspeed's Indonesian unit to the EAR Entity List following Senate testimony on Nvidia H200 chip diversion.",
-   "who": "47 listed parties, including Megaspeed's Indonesian unit, and chip suppliers",
-   "why": "Teams sourcing Nvidia H200 compute or hardware through third-party operators face tighter Entity List screening and supply constraints.",
-   "limits": "Filed for public inspection only; Federal Register publication is scheduled for 2026-12-22.",
+   "who": "47 listed entities, including Megaspeed's Indonesian unit",
+   "why": "AI hardware suppliers and cloud operators must screen counterparties and avoid supplying advanced Nvidia chips through restricted entities.",
+   "limits": "",
    "status": "in_force",
    "instrument": "export_control",
    "layers": [
@@ -202,17 +202,18 @@
    "ripples": [
     {
      "topic": "infra",
-     "effect": "Tightens compliance checks on Nvidia H200 supply chains and GPU intermediaries."
+     "effect": "Restricts Nvidia H200 chip supply channels linked to Megaspeed's Indonesian unit."
     },
     {
      "topic": "security",
-     "effect": "Increases export-control screening requirements for hardware vendors and compute buyers."
+     "effect": "Adds 47 entities to EAR screening lists over Nvidia chip diversion."
     }
    ],
    "hats": {
-    "architect": "Check whether GPU providers or hardware resellers overlap with the 47 newly listed Entity List parties.",
-    "security": "Update vendor and compute-partner compliance screening for the 2026-12-18 EAR Entity List additions.",
-    "scout": "Review the 2026-12-22 Federal Register publication for the complete list of 47 named entities."
+    "architect": "Check that hardware and hosting vendors exclude the 47 entities added to the EAR Entity List.",
+    "security": "Screen supply-chain partners against the updated EAR Entity List to avoid restricted Nvidia chip transfers.",
+    "scout": "Watch for further BIS Entity List actions linked to Nvidia H200 chip diversion.",
+    "combinator": "Audit vendor procurement chains for exposure to the 47 listed parties, including Megaspeed's Indonesian unit."
    },
    "url": "https://www.federalregister.gov/public-inspection/2026-26009/additions-and-revisions-to-the-entity-list",
    "doc_url": "https://www.federalregister.gov/public-inspection/2026-26009/additions-and-revisions-to-the-entity-list",
@@ -226,7 +227,7 @@
    ],
    "published_at": "2026-12-19T12:00:00+00:00",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "signal": 75.6
   },
   {
@@ -281,8 +282,61 @@
    ],
    "published_at": "2026-12-12T12:00:00+00:00",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "signal": 62.9
+  },
+  {
+   "id": "80d073fe6661",
+   "key": "policy:inbox:url:congress.gov/bill/119th-congress/senate-bill/6088",
+   "headline": "U.S. Congress passes S.6088 banning AI chip exports to adversary nations",
+   "title": "U.S. Congress passes Export Controls Modernization Act of 2026 (S.6088) codifying AI chip export bans to China and adversary nations",
+   "harder": "Exporters face statutory bans on sending advanced AI chips and chipmaking equipment to China, Iran, Cuba, and North Korea, plus congressional license review and diversion-detection security mandates.",
+   "quote": "U.S. Congress passes Export Controls Modernization Act of 2026 (S.6088) codifying AI chip export bans to China and adversary nations",
+   "who": "AI chipmakers, equipment sellers, and buyers in China, Iran, Cuba, and North Korea",
+   "why": "Codifying export bans, congressional license review, and diversion-detection rules locks in hardware supply limits and adds compliance overhead across the AI chip supply chain.",
+   "limits": "Awaiting the President's signature to become law",
+   "status": "proposed",
+   "instrument": "bill",
+   "layers": [
+    "chips"
+   ],
+   "jurisdiction": "US",
+   "issuer": "U.S. Congress",
+   "effective": null,
+   "comment_deadline": null,
+   "access_now": false,
+   "impact": 4,
+   "ripples": [
+    {
+     "topic": "infra",
+     "effect": "Locks in statutory bans on advanced AI chip exports to adversaries."
+    },
+    {
+     "topic": "security",
+     "effect": "Mandates diversion-detection security mechanisms for advanced AI chip exports."
+    }
+   ],
+   "hats": {
+    "architect": "Plan compute sourcing around statutory bans on AI chip and chipmaking equipment exports to adversary nations.",
+    "security": "Prepare for mandatory diversion-detection security mechanisms on advanced AI chips under S.6088.",
+    "product": "Expect permanent limits on advanced AI chip availability in China, Iran, Cuba, and North Korea.",
+    "scout": "Track presidential signature of S.6088 and congressional license reviews once enacted.",
+    "combinator": "Factor statutory AI chip export bans and diversion-detection mandates into long-term hardware plans."
+   },
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
+   "doc_url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
+   "primary": true,
+   "sources": [
+    {
+     "name": "U.S. Congress",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
+     "title": "U.S. Congress passes Export Controls Modernization Act of 2026 (S.6088) codifying AI chip export bans to China and adversary nations"
+    }
+   ],
+   "published_at": "2026-12-22T12:00:00+00:00",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "signal": 62.8
   },
   {
    "id": "de12ac6ddbae",
