@@ -2,6 +2,109 @@
  "schema": "magpie.index/1",
  "days": [
   {
+   "date": "2026-12-23",
+   "headline": "Ranking local quants, tuning agents from traces, importing agent setups, and more",
+   "events": 531,
+   "sources": 729,
+   "enriched": true,
+   "top": [
+    {
+     "id": "d277fea6b442",
+     "title": "OpenEvals Local LLM Leaderboard ranks quants by memory budget",
+     "impact": 4,
+     "vendor": "Hugging Face",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-23-d277fea6b442"
+    },
+    {
+     "id": "1e85b72fbd9f",
+     "title": "WorkX routes desktop agents across on-device and cloud models",
+     "impact": 3,
+     "vendor": "Qwen",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-23-1e85b72fbd9f"
+    },
+    {
+     "id": "fe9d10ab1a5d",
+     "title": "Orca bot fleet runner holds GitHub monthly trending spot",
+     "impact": 4,
+     "vendor": "Open source",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-23-fe9d10ab1a5d"
+    },
+    {
+     "id": "4a182fafd780",
+     "title": "MiniSkydive explores real-time full-duplex open-source computer-use agents",
+     "impact": 3,
+     "vendor": "Research",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-23-4a182fafd780"
+    },
+    {
+     "id": "bfa228a28199",
+     "title": "Zuora tunes open-weight triage agent from production traces",
+     "impact": 4,
+     "vendor": "AWS",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-23-bfa228a28199"
+    }
+   ],
+   "vendors": [
+    "Open source",
+    "Anthropic",
+    "Research",
+    "Qwen",
+    "OpenAI",
+    "AWS"
+   ],
+   "topics": {
+    "models": 210,
+    "agents": 145,
+    "coding": 131,
+    "multimodal": 99,
+    "local": 65,
+    "infra": 51,
+    "memory": 45,
+    "evals": 41,
+    "mcp": 35,
+    "research": 34,
+    "security": 32,
+    "reverse": 22,
+    "robotics": 12
+   },
+   "kinds": {
+    "social": 100,
+    "video": 98,
+    "blog": 95,
+    "repo": 48,
+    "changelog": 44,
+    "paper": 40,
+    "community": 32,
+    "model": 30,
+    "space": 20,
+    "newsletter": 19,
+    "news": 5,
+    "constraint": 1
+   },
+   "constraints": [
+    {
+     "id": "82f85b944f60",
+     "headline": "Anthropic mandates 30-day retention for Claude Opus 5.6 customers",
+     "status": "in_force",
+     "jurisdiction": "Global"
+    }
+   ],
+   "threats": [
+    {
+     "id": "thr-2026-12-23-tidewave-for-rails-insecure-remote-access",
+     "title": "Tidewave for Rails insecure remote access",
+     "severity": "medium",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-23-openclaw-mixed-case-cron-payload-bypass",
+     "title": "OpenClaw mixed-case cron payload bypass",
+     "severity": "medium",
+     "exploited": null
+    }
+   ]
+  },
+  {
    "date": "2026-12-22",
    "headline": "Upgrading to Claude 5.6, automating desktops with NOCA, serving DeepSeek locally, and more",
    "events": 452,
@@ -8561,5 +8664,5 @@
    }
   }
  ],
- "latest": "2026-12-22"
+ "latest": "2026-12-23"
 }

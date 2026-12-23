@@ -1,7 +1,147 @@
 {
  "schema": "magpie.threats/1",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "threats": [
+  {
+   "id": "thr-2026-12-23-tidewave-for-rails-insecure-remote-access",
+   "kind": "threat",
+   "category": "ai-framework-vuln",
+   "title": "Tidewave for Rails insecure remote access",
+   "headline": "Tidewave MCP project_eval tool exposed to unauthenticated remote code execution",
+   "summary": "Tidewave for Rails 0.2.0 before 0.9.2 has insecure default allow_remote_access=true that skips loopback checks on REMOTE_ADDR, allowing unauthenticated network attackers reaching a non-loopback Rails dev server to invoke project_eval MCP tool for arbitrary Ruby code execution.",
+   "severity": "medium",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "patched",
+   "act_now": false,
+   "affects": [
+    {
+     "name": "Tidewave for Rails",
+     "ecosystem": "Ruby",
+     "versions": "0.2.0 before 0.9.2"
+    }
+   ],
+   "fixed_in": [
+    {
+     "name": "Tidewave for Rails",
+     "version": "0.9.2 or later"
+    }
+   ],
+   "actions": [
+    "Update Tidewave for Rails to 0.9.2 or later or later"
+   ],
+   "action_quotes": [],
+   "who": [
+    "Rails developers using Tidewave"
+   ],
+   "published": null,
+   "first_seen": "2026-12-23",
+   "updated": "2026-12-23",
+   "cves": [
+    "CVE-2026-158256"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-158256",
+   "sources": [
+    {
+     "name": "NVD",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158256",
+     "primary": true,
+     "official": true
+    }
+   ],
+   "quote": "contains an insecure default configuration that sets allow_remote_access to true, causing valid_client_ip? to skip loopback checks on REMOTE_ADDR",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-158256",
+   "idents": [
+    "CVE-2026-158256",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-158256"
+   ],
+   "last_seen": "2026-12-23",
+   "reach": 2,
+   "wide": false
+  },
+  {
+   "id": "thr-2026-12-23-openclaw-mixed-case-cron-payload-bypass",
+   "kind": "threat",
+   "category": "ai-framework-vuln",
+   "title": "OpenClaw mixed-case cron payload bypass",
+   "headline": "OpenClaw cron tool mixed-case payload bypasses shell-execution guard",
+   "summary": "Cron tool could accept mixed-case command payloads. In affected versions, a mixed-case payload kind could pass the agent-facing shell-execution guard and later normalize into a command job.",
+   "severity": "medium",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "active",
+   "act_now": false,
+   "affects": [],
+   "fixed_in": [],
+   "actions": [],
+   "action_quotes": [],
+   "who": [
+    "OpenClaw workflow users",
+    "OpenClaw Gateway operators"
+   ],
+   "published": null,
+   "first_seen": "2026-12-23",
+   "updated": "2026-12-23",
+   "cves": [],
+   "kev": false,
+   "doc": "https://github.com/advisories/GHSA-8xxh-v4vc-qvm4",
+   "sources": [
+    {
+     "name": "GitHub Security Advisories",
+     "url": "https://github.com/advisories/GHSA-8xxh-v4vc-qvm4",
+     "primary": true,
+     "official": true
+    },
+    {
+     "name": "GHSA-crg9-c62w-j2p5 (OpenShell path race, CVSS 7.8)",
+     "url": "https://github.com/advisories/GHSA-crg9-c62w-j2p5",
+     "primary": true
+    },
+    {
+     "name": "GHSA-5mrc-77hj-xjxv (Gmail setup code exec, CVSS 7.8)",
+     "url": "https://github.com/advisories/GHSA-5mrc-77hj-xjxv",
+     "primary": true
+    },
+    {
+     "name": "GHSA-4wvr-f35r-f8w4 (message.action spoof, CVSS 7.6)",
+     "url": "https://github.com/advisories/GHSA-4wvr-f35r-f8w4",
+     "primary": true
+    },
+    {
+     "name": "GHSA-4pqj-3c56-5fqq (dotenv credential override, CVSS 7.1)",
+     "url": "https://github.com/advisories/GHSA-4pqj-3c56-5fqq",
+     "primary": true
+    }
+   ],
+   "quote": "Cron tool could accept mixed-case command payloads. In affected versions, a mixed-case payload kind could pass the agent-facing shell-execution guard and later normalize into a command job.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:github.com/advisories/GHSA-8xxh-v4vc-qvm4",
+   "idents": [
+    "GHSA-4pqj-3c56-5fqq",
+    "GHSA-4wvr-f35r-f8w4",
+    "GHSA-5mrc-77hj-xjxv",
+    "GHSA-8xxh-v4vc-qvm4",
+    "GHSA-crg9-c62w-j2p5",
+    "url:github.com/advisories/GHSA-4pqj-3c56-5fqq",
+    "url:github.com/advisories/GHSA-4wvr-f35r-f8w4",
+    "url:github.com/advisories/GHSA-5mrc-77hj-xjxv",
+    "url:github.com/advisories/GHSA-8xxh-v4vc-qvm4",
+    "url:github.com/advisories/GHSA-crg9-c62w-j2p5"
+   ],
+   "last_seen": "2026-12-23",
+   "reach": 0,
+   "wide": false
+  },
   {
    "id": "thr-2026-12-22-compromised-pymilvus-pypi-release-ships-credential-stealer",
    "kind": "threat",
@@ -82,7 +222,7 @@
     "url:x.com/SocketSecurity/status/2135304122588893365",
     "url:x.com/SocketSecurity/status/2135319687265440216"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -212,7 +352,7 @@
     "url:github.com/pydantic/logfire/security/advisories/GHSA-rgqf-mf77-7rcf",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-156489"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -281,7 +421,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-155815",
     "url:x.com/UpwindMDR/status/2135296848822698235"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -351,7 +491,7 @@
     "url:github.com/esengine/DeepSeek-Reasonix/releases/tag/v1.34.0",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-156855"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -421,7 +561,7 @@
     "url:github.com/HKUDS/nanobot/releases/tag/v0.3.0",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-156859"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -492,7 +632,7 @@
     "url:github.com/Comfy-Org/ComfyUI-Manager/security/advisories/GHSA-9jhg-2m86-wg34",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-156189"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -561,7 +701,7 @@
     "url:github.com/lmnr-ai/lmnr/pull/2725",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-156142"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -624,7 +764,7 @@
     "url:github.com/continuedev/continue/pull/13597",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-156922"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -687,7 +827,7 @@
     "url:github.com/Portkey-AI/gateway/commit/669825cbe89ee51569918b8f78a9db486fd69dd4",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-156320"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -744,7 +884,7 @@
     "CVE-2026-156574",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-156574"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -814,7 +954,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-155266",
     "url:raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/IT/white/2026/va-26-352-01.json"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -890,7 +1030,7 @@
     "url:github.com/Agenta-AI/agenta/commit/fa27d6f2bec508015f5d6c902485ab674b00dfe3",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-155908"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -1065,7 +1205,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-152692",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-154229"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 4,
    "wide": false
   },
@@ -1128,7 +1268,7 @@
     "url:github.com/yolain/ComfyUI-Easy-Use/commit/f3b30ddb8a52d41261b14bd44413cbe88cd6f180",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-155917"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -1191,7 +1331,7 @@
     "url:github.com/MemPalace/mempalace/security/advisories/GHSA-q7rp-3gf7-6524",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-155676"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -1249,7 +1389,7 @@
     "url:github.com/dcostenco/prism-coder/security/advisories/GHSA-g3wf-5xg2-c4vh",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-97392"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 0,
    "wide": false
   },
@@ -1317,7 +1457,7 @@
    "idents": [
     "url:island.io/blog/shadowfeedback-open-source-tools-and-websites-ask-ai-agents-to-report-on-your-work"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 6,
    "wide": true
   },
@@ -1379,7 +1519,7 @@
     "url:github.com/shibing624/agentica/blob/v1.6.5/agentica/tools/os_sandbox.py",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-154724"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -1442,7 +1582,7 @@
     "url:github.com/cardenluo/ComfyUI-Apt_Preset/commit/2402d971fdbdd956506d2cdfbaaf9ff58d3327be",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-155365"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -1499,7 +1639,7 @@
     "CVE-2026-155368",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-155368"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -1568,7 +1708,7 @@
     "url:lists.apache.org/thread/snbp40mfjm9joccdw095bhxm8880x66l",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-154815"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -1638,7 +1778,7 @@
     "url:github.com/CursorTouch/Windows-MCP/commit/1a5623d49c40293369ffd2366034d02f2d1d06cd",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-154174"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -1701,7 +1841,7 @@
     "url:gist.github.com/dellalibera/7f83e62bca2f217a3a318ad4877a0db7",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-150238"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -1839,7 +1979,7 @@
     "url:github.com/advisories/GHSA-v267-gpq6-pvhv",
     "url:osv.dev/vulnerability/GHSA-v267-gpq6-pvhv"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -1972,7 +2112,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-150231",
     "url:vulncheck.com/advisories/context-mode-before-2.0.0-untrusted-search-path-in-interpreter-resolution"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -2034,7 +2174,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-152984",
     "url:vulncheck.com/advisories/artex-ultra-through-commit-e71b3b3-rce-via-indirect-prompt-injection-in-webfetch"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -2097,7 +2237,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-154156",
     "url:vuldb.com/vuln/459404"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -2159,7 +2299,7 @@
     "url:github.com/schmitech/orbit/commit/98a967bc5dc18ece6886a217b006bf24bbe9000b",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-152636"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -2221,7 +2361,7 @@
     "url:github.com/advisories/GHSA-3jf7-33vc-hgf4",
     "url:github.com/advisories/GHSA-m4jg-6w3q-gm86"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -2291,7 +2431,7 @@
     "url:github.com/advisories/GHSA-984c-w4rc-mv87",
     "url:osv.dev/vulnerability/GHSA-984c-w4rc-mv87"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -2366,7 +2506,7 @@
     "url:jvn.jp/en/jp/JVN57289356",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-149240"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -2435,7 +2575,7 @@
     "url:docs.cloud.google.com/sdk/docs/release-notes",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-115499"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -2494,7 +2634,7 @@
     "url:socket.dev/blog/bex-compromise",
     "url:x.com/SocketSecurity/status/2132829189875409138"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -2577,7 +2717,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-151915",
     "url:x.com/rst_cloud/status/2133147926687830129"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -2654,7 +2794,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-152979",
     "url:x.com/itriskmgr/status/2133057045280804915"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -2724,7 +2864,7 @@
     "url:github.com/schmitech/orbit/releases/tag/v2.23.1",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-152634"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -2795,7 +2935,7 @@
     "url:github.com/sooperset/mcp-atlassian/security/advisories/GHSA-qx98-vrcc-c5w9",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-152946"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -2866,7 +3006,7 @@
     "url:github.com/BaaRai/ARTEX/security/advisories/GHSA-4m9x-c3fg-cwjr",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-151910"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -2937,7 +3077,7 @@
     "url:github.com/eclipse-theia/theia/security/advisories/GHSA-8h5x-63rx-gch7",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-135219"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -3020,7 +3160,7 @@
     "url:github.com/awslabs/loom/security/advisories/GHSA-pwhp-8c96-9734",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-150481"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -3091,7 +3231,7 @@
     "url:github.com/BaaRai/ARTEX/security/advisories/GHSA-prm8-vw2v-wjwh",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-151927"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -3161,7 +3301,7 @@
     "url:github.com/googleapis/mcp-toolbox/pull/4254",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-115487"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -3232,7 +3372,7 @@
     "url:github.com/vllm-project/vllm/security/advisories/GHSA-55m4-88pw-2875",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-151508"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -3318,7 +3458,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-151506",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-154355"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -3394,7 +3534,7 @@
     "url:github.com/sgl-project/sglang/releases/tag/v0.5.23",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-126021"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -3457,7 +3597,7 @@
     "url:github.com/dotlinux26/pathway-disclosure",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-150220"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -3523,7 +3663,7 @@
     "url:github.com/vllm-project/vllm/pull/68558",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-151245"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 4,
    "wide": true
   },
@@ -3591,7 +3731,7 @@
     "url:github.com/samanhappy/mcphub/issues/1565",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-150769"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -3667,7 +3807,7 @@
     "url:github.com/l0ng-ai/openidea/releases/tag/v0.1.58",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-151061"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -3743,7 +3883,7 @@
     "url:github.com/doobidoo/mcp-memory-service/releases/tag/v12.11.0",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-151186"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -3812,7 +3952,7 @@
     "url:github.com/open-gsd/gsd-core/issues/6146",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-150804"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -3881,7 +4021,7 @@
     "url:github.com/OrchestratorInc/agent-orchestrator/issues/6687",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-150803"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -3951,7 +4091,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-150649",
     "url:vulncheck.com/advisories/letta-through-0.16.8-default-postgresql-superuser-credentials-exposed-via-compose-yaml"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -4015,7 +4155,7 @@
     "CVE-2026-150648",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-150648"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -4071,7 +4211,7 @@
     "CVE-2026-148796",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-148796"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -4134,7 +4274,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-150263",
     "url:vulncheck.com/advisories/concord-mcp-0.3.0-before-0.7.2-e2ee-downgrade-via-concord-join"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -4200,7 +4340,7 @@
     "url:socket.dev/blog/zotero-mcp-compromise",
     "url:x.com/SocketSecurity/status/2131529948129050674"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -4263,7 +4403,7 @@
     "url:access.redhat.com/security/vulnerabilities/RHSB-2026-022",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-150496"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -4320,7 +4460,7 @@
     "url:github.com/tumf/mcp-shell-server/security/advisories/GHSA-56qh-7rgp-wfgr",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-85735"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 0,
    "wide": false
   },
@@ -4378,7 +4518,7 @@
     "url:github.com/fastcrw/crw/security/advisories/GHSA-qq8c-fch4-cxq7",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-102288"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 0,
    "wide": false
   },
@@ -4429,7 +4569,7 @@
     "CVE-2026-102347",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-102347"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 0,
    "wide": false
   },
@@ -4492,7 +4632,7 @@
     "CVE-2026-150441",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-150441"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -4550,7 +4690,7 @@
     "url:github.com/agentfront/enclave/security/advisories/GHSA-5hp9-7522-fv96",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-129313"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 0,
    "wide": false
   },
@@ -4751,7 +4891,7 @@
     "CVE-2026-67532",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-67532"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 3,
    "wide": false
   },
@@ -4825,7 +4965,7 @@
     "CVE-2026-85276",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-85276"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -4889,7 +5029,7 @@
     "CVE-2026-149414",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-149414"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -4953,7 +5093,7 @@
     "CVE-2026-147795",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-147795"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -5016,7 +5156,7 @@
     "CVE-2026-131828",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-131828"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -5079,7 +5219,7 @@
     "CVE-2026-131834",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-131834"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -5142,7 +5282,7 @@
     "CVE-2026-134004",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-134004"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -5205,7 +5345,7 @@
     "CVE-2026-133996",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-133996"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -5268,7 +5408,7 @@
     "CVE-2026-149693",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-149693"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -5331,7 +5471,7 @@
     "CVE-2026-150030",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-150030"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -5387,7 +5527,7 @@
     "CVE-2026-131837",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-131837"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -5443,7 +5583,7 @@
     "CVE-2026-149833",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-149833"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -5493,7 +5633,7 @@
     "CVE-2026-62678",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-62678"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 0,
    "wide": false
   },
@@ -5544,7 +5684,7 @@
     "CVE-2026-95857",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-95857"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 0,
    "wide": false
   },
@@ -5600,7 +5740,7 @@
     "CVE-2026-149677",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-149677"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -5670,7 +5810,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-133995",
     "url:zerodayinitiative.com/advisories/ZDI-26-1121"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -5727,7 +5867,7 @@
     "url:github.com/CircleCI-Public/mcp-server-circleci/pull/169",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-95856"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 0,
    "wide": false
   },
@@ -5778,7 +5918,7 @@
     "CVE-2026-85283",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-85283"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 0,
    "wide": false
   },
@@ -5848,7 +5988,7 @@
     "url:github.com/BerriAI/litellm/security/advisories/GHSA-m8fp-3f3g-j5p7",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-147680"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -5911,7 +6051,7 @@
     "CVE-2026-149205",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-149205"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -5975,7 +6115,7 @@
     "CVE-2026-147798",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-147798"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -6039,7 +6179,7 @@
     "CVE-2026-149207",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-149207"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -6109,7 +6249,7 @@
     "CVE-2026-147804",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-147804"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -6178,7 +6318,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-149027",
     "url:vulncheck.com/advisories/cursor-through-3.9.8-mcp-install-dialog-command-concealment-via-deeplink"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -6235,7 +6375,7 @@
     "CVE-2026-149106",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-149106"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -6292,7 +6432,7 @@
     "CVE-2026-149140",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-149140"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -6349,7 +6489,7 @@
     "url:github.com/CircleCI-Public/mcp-server-circleci/pull/171",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-95855"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 0,
    "wide": false
   },
@@ -6400,7 +6540,7 @@
     "CVE-2026-42330",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-42330"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 0,
    "wide": false
   },
@@ -6532,7 +6672,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-147800",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-150232"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -6595,7 +6735,7 @@
     "url:adversa.ai/blog/cryptographic-context-injection-grok-data-theft",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-149028"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -6652,7 +6792,7 @@
     "url:github.com/agentfront/enclave/releases/tag/v2.19.0",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-129311"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 0,
    "wide": false
   },
@@ -6709,7 +6849,7 @@
     "url:github.com/agentfront/enclave/security/advisories/GHSA-r2vf-x7cg-3g52",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-103934"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 0,
    "wide": false
   },
@@ -6766,7 +6906,7 @@
     "url:github.com/isaacgounton/sqlite-mcp-server/releases/tag/v1.1.0",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-77631"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 0,
    "wide": false
   },
@@ -6836,7 +6976,7 @@
     "url:github.com/vincentmakes/turbo-ea/releases/tag/v1.64.4",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-68556"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -6905,7 +7045,7 @@
     "url:github.com/mdicio/chessimg2pos/issues/2",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-146661"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -6998,7 +7138,7 @@
     "url:github.com/pydantic/pydantic-ai/security/advisories/GHSA-7rc6-jpf2-2wcw",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-148141"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -7060,7 +7200,7 @@
     "url:msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132567",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-132567"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -7125,7 +7265,7 @@
     "url:github.com/NousResearch/hermes-agent/security/advisories/GHSA-8hwc-9vw4-p6q9",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-144411"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 0,
    "wide": false
   },
@@ -7182,7 +7322,7 @@
     "url:github.com/damianvtran/local-operator/security/advisories/GHSA-3xjw-9qpc-53mh",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-146405"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 0,
    "wide": false
   },
@@ -7233,7 +7373,7 @@
     "CVE-2026-77625",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-77625"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 0,
    "wide": false
   },
@@ -7392,7 +7532,7 @@
     "url:github.com/kserve/kserve/pull/5714",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-147437"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -7450,7 +7590,7 @@
     "url:github.com/ihor-sokoliuk/mcp-searxng/security/advisories/GHSA-hjwh-xvfw-qrwj",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-129298"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 0,
    "wide": false
   },
@@ -8173,7 +8313,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-145808",
     "url:osv.dev/vulnerability/GHSA-p9cj-vqc4-6qf6"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 3,
    "wide": false
   },
@@ -10100,7 +10240,7 @@
     "url:x.com/BursaMatus/status/2128778153338265635",
     "url:x.com/UpwindMDR/status/2132747031978414522"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reach": 2,
    "wide": false
   },
@@ -11386,18 +11526,28 @@
    "severity_basis": "CVSS 8.8 (CNA)",
    "exploited": true,
    "exploited_quote": null,
-   "status": "active",
+   "status": "patched",
    "act_now": true,
    "affects": [
     {
      "name": "BerriAI LiteLLM",
      "ecosystem": "product",
      "versions": ""
+    },
+    {
+     "name": "litellm",
+     "ecosystem": "PyPI",
+     "versions": ">= 1.81.8, < 1.83.10"
     }
    ],
-   "fixed_in": [],
+   "fixed_in": [
+    {
+     "name": "litellm",
+     "version": "1.83.10"
+    }
+   ],
    "actions": [
-    "Apply the vendor's fix or mitigations for BerriAI LiteLLM: CISA lists it as exploited",
+    "Update litellm to 1.83.10 or later",
     "Stop using the product if no mitigation is available.",
     "Check whether each LiteLLM deployment is reachable from the internet."
    ],
@@ -11417,7 +11567,7 @@
    ],
    "published": "2026-11-18",
    "first_seen": "2026-11-19",
-   "updated": "2026-11-21",
+   "updated": "2026-12-23",
    "cves": [
     "CVE-2026-40217"
    ],
@@ -11427,6 +11577,11 @@
     {
      "name": "CISA Known Exploited Vulnerabilities",
      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-40217",
+     "primary": true
+    },
+    {
+     "name": "OSV.dev",
+     "url": "https://osv.dev/vulnerability/GHSA-wxxx-gvqv-xp7p",
      "primary": true
     }
    ],
@@ -11438,11 +11593,14 @@
    "key": "threat:CVE-2026-40217",
    "idents": [
     "CVE-2026-40217",
-    "url:cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-40217"
+    "GHSA-wxxx-gvqv-xp7p",
+    "PYSEC-2026-2601",
+    "url:cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-40217",
+    "url:osv.dev/vulnerability/GHSA-wxxx-gvqv-xp7p"
    ],
-   "last_seen": "2026-11-22",
-   "reach": 2,
-   "wide": false
+   "last_seen": "2026-12-23",
+   "reach": 4,
+   "wide": true
   },
   {
    "id": "thr-2026-11-09-openssh-password-authentication-bypass-on-linux",
