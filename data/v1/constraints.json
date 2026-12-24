@@ -1,6 +1,6 @@
 {
  "schema": "magpie.constraints/1",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "layers": {
   "training": "Training runs and compute",
   "publishing": "Publishing model weights",
@@ -15,13 +15,13 @@
   {
    "id": "82f85b944f60",
    "key": "policy:inbox:url:support.claude.com/en/articles/15425695-covered-models",
-   "headline": "Anthropic mandates 30-day retention for Claude Opus 5.6 customers",
+   "headline": "Anthropic mandates 30-day retention for Claude Opus 5.6 users",
    "title": "Anthropic designates Claude Opus 5.6 as a Covered Model, mandating 30-day minimum prompt/completion retention and restricting Zero Data Retention across Claude, Bedrock, GCP, and Microsoft Foundry",
-   "harder": "Customers using Claude Opus 5.6 across Claude apps, Claude Platform, Amazon Bedrock, Google Cloud Agent Platform, or Microsoft Foundry face mandatory 30-day prompt and completion retention and cannot use standard Zero Data Retention unless eligible under Enterprise Frontier Safeguards.",
+   "harder": "Organizations using Claude Opus 5.6 across Claude apps, Claude Platform, Amazon Bedrock, Google Cloud Agent Platform, or Microsoft Foundry cannot use standard Zero Data Retention and must accept 30-day minimum prompt and completion retention unless eligible under Enterprise Frontier Safeguards.",
    "quote": "Anthropic designates Claude Opus 5.6 as a Covered Model, mandating 30-day minimum prompt/completion retention and restricting Zero Data Retention across Claude, Bedrock, GCP, and Microsoft Foundry",
-   "who": "Claude Opus 5.6 users on Claude, Bedrock, Google Cloud, and Microsoft Foundry",
-   "why": "Teams with strict zero-retention policies cannot adopt Claude Opus 5.6 by default on any major cloud and must qualify for Enterprise Frontier Safeguards.",
-   "limits": "Eligibility criteria for Enterprise Frontier Safeguards Zero Data Retention access are not detailed in this excerpt.",
+   "who": "Claude Opus 5.6 users across Claude, Bedrock, GCP, and Microsoft Foundry",
+   "why": "Teams with strict zero-retention policies cannot deploy Claude Opus 5.6 without qualifying for Enterprise Frontier Safeguards or accepting 30-day retention.",
+   "limits": "Eligibility criteria for Enterprise Frontier Safeguards are not detailed in this excerpt.",
    "status": "in_force",
    "instrument": "company_notice",
    "layers": [
@@ -37,20 +37,20 @@
    "ripples": [
     {
      "topic": "security",
-     "effect": "Prompts and completions remain retained 30 days for misuse checks."
+     "effect": "Mandated 30-day retention blocks standard zero-retention compliance for regulated workloads."
     },
     {
      "topic": "infra",
-     "effect": "Switching to Bedrock, GCP, or Foundry no longer avoids Anthropic retention."
+     "effect": "Retention applies across Bedrock, GCP, and Foundry, blocking cloud-host workarounds."
     }
    ],
    "hats": {
-    "architect": "Cannot bypass 30-day retention on Claude Opus 5.6 by moving workloads to Bedrock, GCP, or Microsoft Foundry.",
-    "security": "Review compliance rules before sending sensitive prompts to Claude Opus 5.6 because standard Zero Data Retention is unavailable.",
-    "data": "Account for mandatory 30-day prompt and completion retention, plus longer holds during safety investigations or legal obligations.",
-    "product": "Apply for Enterprise Frontier Safeguards before offering Claude Opus 5.6 to customers who require Zero Data Retention.",
-    "scout": "Track Anthropic's Covered Models list as future high-capability releases inherit these same retention and access policies automatically.",
-    "combinator": "Route zero-retention workflows to non-Covered Claude models, which continue operating under existing agreements and configured retention settings."
+    "architect": "Audit Claude Opus 5.6 routing across Bedrock, GCP, and Foundry for mandatory 30-day prompt and completion retention.",
+    "security": "Review data handling approvals because standard Zero Data Retention is disabled for Claude Opus 5.6.",
+    "data": "Prevent regulated or sensitive payloads from reaching Claude Opus 5.6 unless approved under Enterprise Frontier Safeguards.",
+    "product": "Check customer privacy commitments before enabling Claude Opus 5.6 for enterprise tiers requiring zero retention.",
+    "scout": "Track Anthropic Covered Models designations as newer frontier releases inherit mandatory retention across all cloud surfaces.",
+    "combinator": "Route sensitive workflows to non-covered Claude models that still honor existing zero-retention settings."
    },
    "url": "https://support.claude.com/en/articles/15425695-covered-models",
    "doc_url": "https://support.claude.com/en/articles/15425695-covered-models",
@@ -64,8 +64,8 @@
    ],
    "published_at": "2026-12-23T12:00:00+00:00",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
-   "signal": 88.6
+   "last_seen": "2026-12-24",
+   "signal": 81.6
   },
   {
    "id": "5bfa0fdba4d3",
@@ -120,7 +120,7 @@
    ],
    "published_at": "2026-12-20T12:00:00+00:00",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "signal": 81.6
   },
   {
@@ -175,8 +175,168 @@
    ],
    "published_at": "2026-12-18T12:00:00+00:00",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "signal": 81.6
+  },
+  {
+   "id": "f0823b9fd1b7",
+   "key": "policy:inbox:url:federalregister.gov/public-inspection/2026-26009/additions-and-revisions-to-the-entity-list",
+   "headline": "Commerce BIS adds 47 parties including Megaspeed unit to Entity List",
+   "title": "Commerce BIS files Entity List rule adding 47 entities, including Megaspeed's Indonesian operation, over alleged diversion of advanced Nvidia AI chips to China",
+   "harder": "The 47 newly listed entities, including Megaspeed's Indonesian unit, face EAR Entity List restrictions following alleged diversion of advanced Nvidia AI chips to China.",
+   "quote": "Adds 47 parties including Megaspeed's Indonesian unit to the EAR Entity List following Senate testimony on Nvidia H200 chip diversion.",
+   "who": "47 listed entities, including Megaspeed's Indonesian unit",
+   "why": "AI hardware suppliers and cloud operators must screen counterparties and avoid supplying advanced Nvidia chips through restricted entities.",
+   "limits": "",
+   "status": "in_force",
+   "instrument": "export_control",
+   "layers": [
+    "chips"
+   ],
+   "jurisdiction": "US",
+   "issuer": "U.S. Department of Commerce, Bureau of Industry and Security (BIS)",
+   "effective": "2026-12-18",
+   "comment_deadline": null,
+   "access_now": false,
+   "impact": 3,
+   "ripples": [
+    {
+     "topic": "infra",
+     "effect": "Restricts Nvidia H200 chip supply channels linked to Megaspeed's Indonesian unit."
+    },
+    {
+     "topic": "security",
+     "effect": "Adds 47 entities to EAR screening lists over Nvidia chip diversion."
+    }
+   ],
+   "hats": {
+    "architect": "Check that hardware and hosting vendors exclude the 47 entities added to the EAR Entity List.",
+    "security": "Screen supply-chain partners against the updated EAR Entity List to avoid restricted Nvidia chip transfers.",
+    "scout": "Watch for further BIS Entity List actions linked to Nvidia H200 chip diversion.",
+    "combinator": "Audit vendor procurement chains for exposure to the 47 listed parties, including Megaspeed's Indonesian unit."
+   },
+   "url": "https://www.federalregister.gov/public-inspection/2026-26009/additions-and-revisions-to-the-entity-list",
+   "doc_url": "https://www.federalregister.gov/public-inspection/2026-26009/additions-and-revisions-to-the-entity-list",
+   "primary": true,
+   "sources": [
+    {
+     "name": "U.S. Department of Commerce, Bureau of Industry and Security (BIS)",
+     "url": "https://www.federalregister.gov/public-inspection/2026-26009/additions-and-revisions-to-the-entity-list",
+     "title": "Commerce BIS files Entity List rule adding 47 entities, including Megaspeed's Indonesian operation, over alleged diversion of advanced Nvidia AI chips to China"
+    }
+   ],
+   "published_at": "2026-12-19T12:00:00+00:00",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-24",
+   "signal": 75.6
+  },
+  {
+   "id": "956dc3f29814",
+   "key": "policy:inbox:url:cisa.gov/resources-tools/resources/careful-adoption-agentic-ai-services",
+   "headline": "CISA, NSA, and ACSC update agentic AI security guidance for operators",
+   "title": "CISA, NSA, ASD's ACSC and partners update joint guidance Careful Adoption of Agentic AI Services, adding harness and managed service provider considerations",
+   "harder": "Organizations deploying agentic AI across government, critical infrastructure, and industry face added governance, harness security, continuous monitoring, and managed service provider oversight recommendations.",
+   "quote": "It emphasizes layered defenses, strong governance, and continuous monitoring and human oversight while highlighting the importance of collaboration and sharing best practices for expanding threat intelligence and developing robust agent-specific evaluations.",
+   "who": "Organizations and managed service providers building or operating agentic AI",
+   "why": "Builders and buyers deploying agentic AI in government, critical infrastructure, or industry may need harness controls, human oversight, and managed service provider reviews to align with agency guidance.",
+   "limits": "Voluntary joint guidance, not a binding mandate.",
+   "status": "final",
+   "instrument": "guidance",
+   "layers": [
+    "hosting",
+    "use"
+   ],
+   "jurisdiction": "US",
+   "issuer": "CISA, NSA and ASD's ACSC with international partners",
+   "effective": "2026-12-11",
+   "comment_deadline": null,
+   "access_now": false,
+   "impact": 2,
+   "ripples": [
+    {
+     "topic": "agents",
+     "effect": "Agent harnesses and MSPs face new governance and monitoring expectations."
+    },
+    {
+     "topic": "evals",
+     "effect": "Guidance calls for robust agent-specific evaluations alongside continuous monitoring."
+    }
+   ],
+   "hats": {
+    "architect": "Treat the agent harness and managed service providers as security-critical dependencies with layered defenses.",
+    "quality": "Build agent-specific evaluations and continuous monitoring for behavioral, structural, and accountability vulnerabilities.",
+    "security": "Assess privilege, identity, design, and MSP risks in agentic systems using CISA and NSA guidance.",
+    "product": "Plan human oversight and governance controls for agentic features targeting government or critical infrastructure buyers.",
+    "scout": "Track follow-on national requirements building on CISA, NSA, and ASD ACSC agentic AI guidance.",
+    "combinator": "Review how managed service providers operate third-party agents inside customer environments."
+   },
+   "url": "https://www.cisa.gov/resources-tools/resources/careful-adoption-agentic-ai-services",
+   "doc_url": "https://www.cisa.gov/resources-tools/resources/careful-adoption-agentic-ai-services",
+   "primary": true,
+   "sources": [
+    {
+     "name": "CISA, NSA and ASD's ACSC with international partners",
+     "url": "https://www.cisa.gov/resources-tools/resources/careful-adoption-agentic-ai-services",
+     "title": "CISA, NSA, ASD's ACSC and partners update joint guidance Careful Adoption of Agentic AI Services, adding harness and managed service provider considerations"
+    }
+   ],
+   "published_at": "2026-12-12T12:00:00+00:00",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-24",
+   "signal": 62.9
+  },
+  {
+   "id": "80d073fe6661",
+   "key": "policy:inbox:url:congress.gov/bill/119th-congress/senate-bill/6088",
+   "headline": "U.S. Congress passes S.6088 banning AI chip exports to adversary nations",
+   "title": "U.S. Congress passes Export Controls Modernization Act of 2026 (S.6088) codifying AI chip export bans to China and adversary nations",
+   "harder": "Exporters face statutory bans on sending advanced AI chips and chipmaking equipment to China, Iran, Cuba, and North Korea, plus congressional license review and diversion-detection security mandates.",
+   "quote": "U.S. Congress passes Export Controls Modernization Act of 2026 (S.6088) codifying AI chip export bans to China and adversary nations",
+   "who": "AI chipmakers, equipment sellers, and buyers in China, Iran, Cuba, and North Korea",
+   "why": "Codifying export bans, congressional license review, and diversion-detection rules locks in hardware supply limits and adds compliance overhead across the AI chip supply chain.",
+   "limits": "Awaiting the President's signature to become law",
+   "status": "proposed",
+   "instrument": "bill",
+   "layers": [
+    "chips"
+   ],
+   "jurisdiction": "US",
+   "issuer": "U.S. Congress",
+   "effective": null,
+   "comment_deadline": null,
+   "access_now": false,
+   "impact": 4,
+   "ripples": [
+    {
+     "topic": "infra",
+     "effect": "Locks in statutory bans on advanced AI chip exports to adversaries."
+    },
+    {
+     "topic": "security",
+     "effect": "Mandates diversion-detection security mechanisms for advanced AI chip exports."
+    }
+   ],
+   "hats": {
+    "architect": "Plan compute sourcing around statutory bans on AI chip and chipmaking equipment exports to adversary nations.",
+    "security": "Prepare for mandatory diversion-detection security mechanisms on advanced AI chips under S.6088.",
+    "product": "Expect permanent limits on advanced AI chip availability in China, Iran, Cuba, and North Korea.",
+    "scout": "Track presidential signature of S.6088 and congressional license reviews once enacted.",
+    "combinator": "Factor statutory AI chip export bans and diversion-detection mandates into long-term hardware plans."
+   },
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
+   "doc_url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
+   "primary": true,
+   "sources": [
+    {
+     "name": "U.S. Congress",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
+     "title": "U.S. Congress passes Export Controls Modernization Act of 2026 (S.6088) codifying AI chip export bans to China and adversary nations"
+    }
+   ],
+   "published_at": "2026-12-22T12:00:00+00:00",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-24",
+   "signal": 55.8
   },
   {
    "id": "d83930f8feb2",
@@ -232,166 +392,6 @@
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-23",
    "signal": 78.8
-  },
-  {
-   "id": "f0823b9fd1b7",
-   "key": "policy:inbox:url:federalregister.gov/public-inspection/2026-26009/additions-and-revisions-to-the-entity-list",
-   "headline": "Commerce BIS adds 47 parties including Megaspeed unit to Entity List",
-   "title": "Commerce BIS files Entity List rule adding 47 entities, including Megaspeed's Indonesian operation, over alleged diversion of advanced Nvidia AI chips to China",
-   "harder": "The 47 newly listed entities, including Megaspeed's Indonesian unit, face EAR Entity List restrictions following alleged diversion of advanced Nvidia AI chips to China.",
-   "quote": "Adds 47 parties including Megaspeed's Indonesian unit to the EAR Entity List following Senate testimony on Nvidia H200 chip diversion.",
-   "who": "47 listed entities, including Megaspeed's Indonesian unit",
-   "why": "AI hardware suppliers and cloud operators must screen counterparties and avoid supplying advanced Nvidia chips through restricted entities.",
-   "limits": "",
-   "status": "in_force",
-   "instrument": "export_control",
-   "layers": [
-    "chips"
-   ],
-   "jurisdiction": "US",
-   "issuer": "U.S. Department of Commerce, Bureau of Industry and Security (BIS)",
-   "effective": "2026-12-18",
-   "comment_deadline": null,
-   "access_now": false,
-   "impact": 3,
-   "ripples": [
-    {
-     "topic": "infra",
-     "effect": "Restricts Nvidia H200 chip supply channels linked to Megaspeed's Indonesian unit."
-    },
-    {
-     "topic": "security",
-     "effect": "Adds 47 entities to EAR screening lists over Nvidia chip diversion."
-    }
-   ],
-   "hats": {
-    "architect": "Check that hardware and hosting vendors exclude the 47 entities added to the EAR Entity List.",
-    "security": "Screen supply-chain partners against the updated EAR Entity List to avoid restricted Nvidia chip transfers.",
-    "scout": "Watch for further BIS Entity List actions linked to Nvidia H200 chip diversion.",
-    "combinator": "Audit vendor procurement chains for exposure to the 47 listed parties, including Megaspeed's Indonesian unit."
-   },
-   "url": "https://www.federalregister.gov/public-inspection/2026-26009/additions-and-revisions-to-the-entity-list",
-   "doc_url": "https://www.federalregister.gov/public-inspection/2026-26009/additions-and-revisions-to-the-entity-list",
-   "primary": true,
-   "sources": [
-    {
-     "name": "U.S. Department of Commerce, Bureau of Industry and Security (BIS)",
-     "url": "https://www.federalregister.gov/public-inspection/2026-26009/additions-and-revisions-to-the-entity-list",
-     "title": "Commerce BIS files Entity List rule adding 47 entities, including Megaspeed's Indonesian operation, over alleged diversion of advanced Nvidia AI chips to China"
-    }
-   ],
-   "published_at": "2026-12-19T12:00:00+00:00",
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-23",
-   "signal": 75.6
-  },
-  {
-   "id": "956dc3f29814",
-   "key": "policy:inbox:url:cisa.gov/resources-tools/resources/careful-adoption-agentic-ai-services",
-   "headline": "CISA, NSA, and ACSC update agentic AI security guidance for operators",
-   "title": "CISA, NSA, ASD's ACSC and partners update joint guidance Careful Adoption of Agentic AI Services, adding harness and managed service provider considerations",
-   "harder": "Organizations deploying agentic AI across government, critical infrastructure, and industry face added governance, harness security, continuous monitoring, and managed service provider oversight recommendations.",
-   "quote": "It emphasizes layered defenses, strong governance, and continuous monitoring and human oversight while highlighting the importance of collaboration and sharing best practices for expanding threat intelligence and developing robust agent-specific evaluations.",
-   "who": "Organizations and managed service providers building or operating agentic AI",
-   "why": "Builders and buyers deploying agentic AI in government, critical infrastructure, or industry may need harness controls, human oversight, and managed service provider reviews to align with agency guidance.",
-   "limits": "Voluntary joint guidance, not a binding mandate.",
-   "status": "final",
-   "instrument": "guidance",
-   "layers": [
-    "hosting",
-    "use"
-   ],
-   "jurisdiction": "US",
-   "issuer": "CISA, NSA and ASD's ACSC with international partners",
-   "effective": "2026-12-11",
-   "comment_deadline": null,
-   "access_now": false,
-   "impact": 2,
-   "ripples": [
-    {
-     "topic": "agents",
-     "effect": "Agent harnesses and MSPs face new governance and monitoring expectations."
-    },
-    {
-     "topic": "evals",
-     "effect": "Guidance calls for robust agent-specific evaluations alongside continuous monitoring."
-    }
-   ],
-   "hats": {
-    "architect": "Treat the agent harness and managed service providers as security-critical dependencies with layered defenses.",
-    "quality": "Build agent-specific evaluations and continuous monitoring for behavioral, structural, and accountability vulnerabilities.",
-    "security": "Assess privilege, identity, design, and MSP risks in agentic systems using CISA and NSA guidance.",
-    "product": "Plan human oversight and governance controls for agentic features targeting government or critical infrastructure buyers.",
-    "scout": "Track follow-on national requirements building on CISA, NSA, and ASD ACSC agentic AI guidance.",
-    "combinator": "Review how managed service providers operate third-party agents inside customer environments."
-   },
-   "url": "https://www.cisa.gov/resources-tools/resources/careful-adoption-agentic-ai-services",
-   "doc_url": "https://www.cisa.gov/resources-tools/resources/careful-adoption-agentic-ai-services",
-   "primary": true,
-   "sources": [
-    {
-     "name": "CISA, NSA and ASD's ACSC with international partners",
-     "url": "https://www.cisa.gov/resources-tools/resources/careful-adoption-agentic-ai-services",
-     "title": "CISA, NSA, ASD's ACSC and partners update joint guidance Careful Adoption of Agentic AI Services, adding harness and managed service provider considerations"
-    }
-   ],
-   "published_at": "2026-12-12T12:00:00+00:00",
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-23",
-   "signal": 62.9
-  },
-  {
-   "id": "80d073fe6661",
-   "key": "policy:inbox:url:congress.gov/bill/119th-congress/senate-bill/6088",
-   "headline": "U.S. Congress passes S.6088 banning AI chip exports to adversary nations",
-   "title": "U.S. Congress passes Export Controls Modernization Act of 2026 (S.6088) codifying AI chip export bans to China and adversary nations",
-   "harder": "Exporters face statutory bans on sending advanced AI chips and chipmaking equipment to China, Iran, Cuba, and North Korea, plus congressional license review and diversion-detection security mandates.",
-   "quote": "U.S. Congress passes Export Controls Modernization Act of 2026 (S.6088) codifying AI chip export bans to China and adversary nations",
-   "who": "AI chipmakers, equipment sellers, and buyers in China, Iran, Cuba, and North Korea",
-   "why": "Codifying export bans, congressional license review, and diversion-detection rules locks in hardware supply limits and adds compliance overhead across the AI chip supply chain.",
-   "limits": "Awaiting the President's signature to become law",
-   "status": "proposed",
-   "instrument": "bill",
-   "layers": [
-    "chips"
-   ],
-   "jurisdiction": "US",
-   "issuer": "U.S. Congress",
-   "effective": null,
-   "comment_deadline": null,
-   "access_now": false,
-   "impact": 4,
-   "ripples": [
-    {
-     "topic": "infra",
-     "effect": "Locks in statutory bans on advanced AI chip exports to adversaries."
-    },
-    {
-     "topic": "security",
-     "effect": "Mandates diversion-detection security mechanisms for advanced AI chip exports."
-    }
-   ],
-   "hats": {
-    "architect": "Plan compute sourcing around statutory bans on AI chip and chipmaking equipment exports to adversary nations.",
-    "security": "Prepare for mandatory diversion-detection security mechanisms on advanced AI chips under S.6088.",
-    "product": "Expect permanent limits on advanced AI chip availability in China, Iran, Cuba, and North Korea.",
-    "scout": "Track presidential signature of S.6088 and congressional license reviews once enacted.",
-    "combinator": "Factor statutory AI chip export bans and diversion-detection mandates into long-term hardware plans."
-   },
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
-   "doc_url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
-   "primary": true,
-   "sources": [
-    {
-     "name": "U.S. Congress",
-     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
-     "title": "U.S. Congress passes Export Controls Modernization Act of 2026 (S.6088) codifying AI chip export bans to China and adversary nations"
-    }
-   ],
-   "published_at": "2026-12-22T12:00:00+00:00",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23",
-   "signal": 55.8
   },
   {
    "id": "de12ac6ddbae",

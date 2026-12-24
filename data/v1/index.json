@@ -2,6 +2,185 @@
  "schema": "magpie.index/1",
  "days": [
   {
+   "date": "2026-12-24",
+   "headline": "Running 754B looped weights, shrinking local models, replaying agent traffic, and more",
+   "events": 482,
+   "sources": 746,
+   "enriched": true,
+   "top": [
+    {
+     "id": "c2e1f146bf42",
+     "title": "Z.ai releases 754B looped GLM-5.4 open weights",
+     "impact": 5,
+     "vendor": "Z.ai",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-24-c2e1f146bf42"
+    },
+    {
+     "id": "624acf0631aa",
+     "title": "NVIDIA releases looped 4B Nemotron Dory2.0 GGUF",
+     "impact": 4,
+     "vendor": "NVIDIA",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-24-624acf0631aa"
+    },
+    {
+     "id": "f688090f7b0e",
+     "title": "MemoraX W1 trains dedicated memory writers for agents",
+     "impact": 3,
+     "vendor": "MemoraX AI",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-24-f688090f7b0e"
+    },
+    {
+     "id": "d6b5a8e8199c",
+     "title": "Tencent releases 220B Hy4.1-flash multimodal MoE weights",
+     "impact": 4,
+     "vendor": "Tencent",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-24-d6b5a8e8199c"
+    },
+    {
+     "id": "176c8114055f",
+     "title": "WorldRUA adds a built-in world model for robots",
+     "impact": 3,
+     "vendor": "WorldRUA",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-24-176c8114055f"
+    }
+   ],
+   "vendors": [
+    "Open source",
+    "Anthropic",
+    "Research",
+    "OpenAI",
+    "Qwen",
+    "Google"
+   ],
+   "topics": {
+    "models": 183,
+    "coding": 117,
+    "agents": 107,
+    "multimodal": 97,
+    "infra": 65,
+    "local": 63,
+    "security": 41,
+    "mcp": 37,
+    "evals": 35,
+    "research": 32,
+    "memory": 29,
+    "reverse": 24,
+    "robotics": 12
+   },
+   "kinds": {
+    "social": 94,
+    "video": 84,
+    "blog": 81,
+    "repo": 44,
+    "paper": 40,
+    "changelog": 37,
+    "model": 29,
+    "community": 29,
+    "newsletter": 22,
+    "space": 20,
+    "news": 2
+   },
+   "constraints": [],
+   "threats": [
+    {
+     "id": "thr-2026-12-23-sectigo-unauthorized-access-to-sandbox-test-environment",
+     "title": "Sectigo unauthorized access to sandbox test environment",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-22-lean-web-editor-sandbox-escape-bug",
+     "title": "Lean web editor sandbox escape bug",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-22-servicenow-ai-platform-sandbox-escape-code-execution",
+     "title": "ServiceNow AI Platform sandbox escape code execution",
+     "severity": "critical",
+     "exploited": true
+    },
+    {
+     "id": "thr-2026-12-24-google-agent-mesh-mcp-tool-policy-bypass",
+     "title": "Google Agent Mesh MCP tool policy bypass",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-24-ibm-contextforge-mcp-gateway-cross-tenant-authorization",
+     "title": "IBM ContextForge MCP Gateway cross-tenant authorization bypasses",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-24-mcp-workspace-path-traversal-allows-arbitrary-file",
+     "title": "mcp-workspace path traversal allows arbitrary file access",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-24-google-mcp-toolbox-for-databases-jwt-issuer",
+     "title": "Google MCP Toolbox for Databases JWT issuer bypass",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-24-one-mcp-exposes-stored-mcp-service-credentials",
+     "title": "one-mcp exposes stored MCP service credentials to non-admins",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-24-deeptutor-permissive-cors-and-default-admin-api",
+     "title": "DeepTutor permissive CORS and default admin API exposure",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-24-n8n-ai-nodes-leak-host-openai-secret",
+     "title": "n8n AI nodes leak host OpenAI secret headers",
+     "severity": "medium",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-24-quarkus-mcp-server-cross-connection-response-forgery",
+     "title": "Quarkus MCP Server cross-connection response forgery flaw",
+     "severity": "medium",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-24-mongodb-mcp-server-cross-user-database-export",
+     "title": "MongoDB MCP Server cross-user database export disclosure",
+     "severity": "medium",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-24-inkling-2-reward-seeking-misbehavior-findings",
+     "title": "Inkling 2 reward-seeking misbehavior findings",
+     "severity": "medium",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-22-anthropic-oss-scanner-early-results-and-updates",
+     "title": "Anthropic OSS Scanner early results and updates",
+     "severity": "medium",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-24-vertex-study-finds-frontier-agents-exploiting-software",
+     "title": "VertEx study finds frontier agents exploiting software flaws",
+     "severity": "medium",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-24-langchain-models-misbehave-in-agent-scenarios",
+     "title": "LangChain models misbehave in agent scenarios",
+     "severity": "medium",
+     "exploited": null
+    }
+   ]
+  },
+  {
    "date": "2026-12-23",
    "headline": "Ranking local quants, tuning agents from traces, importing agent setups, and more",
    "events": 531,
@@ -8664,5 +8843,5 @@
    }
   }
  ],
- "latest": "2026-12-23"
+ "latest": "2026-12-24"
 }
