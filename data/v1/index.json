@@ -2,6 +2,118 @@
  "schema": "magpie.index/1",
  "days": [
   {
+   "date": "2026-12-25",
+   "headline": "Clustering USB4 desktops, benchmarking 48-hour agents, coding with Sonnet 5.6, and more",
+   "events": 385,
+   "sources": 746,
+   "enriched": true,
+   "top": [
+    {
+     "id": "6b100794d178",
+     "title": "dsh-Go runs coding agents on phones and remote desktops",
+     "impact": 4,
+     "vendor": "Open source",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-25-6b100794d178"
+    },
+    {
+     "id": "d277fea6b442",
+     "title": "Local LLM Leaderboard adds DeepSeek-V4.1-Flash 1-bit and GLM-5.4",
+     "impact": 4,
+     "vendor": "OpenEvals",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-25-d277fea6b442"
+    },
+    {
+     "id": "8e9395369910",
+     "title": "Framework clusters two desktops over USB4 for DeepSeek inference",
+     "impact": 5,
+     "vendor": "Framework",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-25-8e9395369910"
+    },
+    {
+     "id": "1047e6adc09e",
+     "title": "Kiro adds Claude Sonnet 5.6 with 1M-token context",
+     "impact": 4,
+     "vendor": "AWS",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-25-1047e6adc09e"
+    },
+    {
+     "id": "37e3eddbbc4e",
+     "title": "3DGameAgentBench tests coding agents across changing requirements",
+     "impact": 3,
+     "vendor": "Research",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-25-37e3eddbbc4e"
+    }
+   ],
+   "vendors": [
+    "Open source",
+    "Research",
+    "Qwen",
+    "Anthropic",
+    "OpenAI",
+    "Aktor Lab"
+   ],
+   "topics": {
+    "models": 186,
+    "multimodal": 96,
+    "agents": 91,
+    "coding": 89,
+    "local": 55,
+    "infra": 52,
+    "evals": 41,
+    "mcp": 32,
+    "research": 27,
+    "memory": 22,
+    "security": 22,
+    "reverse": 13,
+    "robotics": 8
+   },
+   "kinds": {
+    "social": 81,
+    "blog": 65,
+    "video": 48,
+    "repo": 47,
+    "paper": 40,
+    "changelog": 30,
+    "model": 30,
+    "space": 19,
+    "newsletter": 15,
+    "community": 10
+   },
+   "constraints": [],
+   "threats": [
+    {
+     "id": "thr-2026-12-25-openclaw-mcporter-mcp-auth-bypass",
+     "title": "OpenClaw mcporter MCP auth bypass",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-25-lingbot-map-insecure-deserialization-via-torch-load",
+     "title": "lingbot-map insecure deserialization via torch.load",
+     "severity": "medium",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-25-quarkus-mcp-server-predictable-ids-allow-connection",
+     "title": "Quarkus MCP server predictable IDs allow connection hijacking",
+     "severity": "medium",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-23-ai-agents-naughty-or-nice-list",
+     "title": "AI agents naughty or nice list",
+     "severity": "medium",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-25-open-webui-terminal-preview-proxy-escape",
+     "title": "Open WebUI terminal preview proxy escape",
+     "severity": "medium",
+     "exploited": null
+    }
+   ]
+  },
+  {
    "date": "2026-12-24",
    "headline": "Running 754B looped weights, shrinking local models, replaying agent traffic, and more",
    "events": 482,
@@ -8843,5 +8955,5 @@
    }
   }
  ],
- "latest": "2026-12-24"
+ "latest": "2026-12-25"
 }
