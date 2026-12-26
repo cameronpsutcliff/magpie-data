@@ -2,6 +2,100 @@
  "schema": "magpie.index/1",
  "days": [
   {
+   "date": "2026-12-26",
+   "headline": "Freezing running agents, offloading KV caches to NVMe, tuning AMD serving, and more",
+   "events": 338,
+   "sources": 746,
+   "enriched": true,
+   "top": [
+    {
+     "id": "8e17503ec9bb",
+     "title": "inclusionAI Ling-3.3-flash open multimodal MoE model",
+     "impact": 4,
+     "vendor": "inclusionAI",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-26-8e17503ec9bb"
+    },
+    {
+     "id": "681eab55279f",
+     "title": "Future AGI self-hostable LLM and agent ops platform",
+     "impact": 4,
+     "vendor": "Open source",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-26-681eab55279f"
+    },
+    {
+     "id": "1531d3b5d163",
+     "title": "TensorFold 1.4.10 adds lossless mid-generation agent snapshots",
+     "impact": 5,
+     "vendor": "TensorFold",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-26-1531d3b5d163"
+    },
+    {
+     "id": "c990a77323a0",
+     "title": "MFlashKV offloads KV cache to NVMe for 9.2x decode",
+     "impact": 4,
+     "vendor": "saladday",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-26-c990a77323a0"
+    },
+    {
+     "id": "6ce2b54ede56",
+     "title": "RSIBench tests whether agents can improve own harnesses",
+     "impact": 3,
+     "vendor": "Research",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-26-6ce2b54ede56"
+    }
+   ],
+   "vendors": [
+    "Open source",
+    "Research",
+    "Anthropic",
+    "Qwen",
+    "Google",
+    "Aktor Lab"
+   ],
+   "topics": {
+    "models": 155,
+    "coding": 84,
+    "multimodal": 77,
+    "agents": 73,
+    "local": 66,
+    "infra": 51,
+    "evals": 36,
+    "security": 24,
+    "mcp": 23,
+    "memory": 20,
+    "research": 20,
+    "reverse": 12,
+    "robotics": 5
+   },
+   "kinds": {
+    "social": 62,
+    "blog": 60,
+    "repo": 45,
+    "paper": 40,
+    "video": 33,
+    "model": 30,
+    "changelog": 25,
+    "space": 20,
+    "community": 15,
+    "newsletter": 8
+   },
+   "constraints": [],
+   "threats": [
+    {
+     "id": "thr-2026-12-26-ai-jail-sandbox-bypass-enables-host-code",
+     "title": "ai-jail sandbox bypass enables host code execution",
+     "severity": "medium",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-26-dagu-agent-session-authorization-bypass",
+     "title": "Dagu agent session authorization bypass",
+     "severity": "medium",
+     "exploited": null
+    }
+   ]
+  },
+  {
    "date": "2026-12-25",
    "headline": "Clustering USB4 desktops, benchmarking 48-hour agents, coding with Sonnet 5.6, and more",
    "events": 385,
@@ -8955,5 +9049,5 @@
    }
   }
  ],
- "latest": "2026-12-25"
+ "latest": "2026-12-26"
 }
