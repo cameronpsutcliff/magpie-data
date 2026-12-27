@@ -2,6 +2,106 @@
  "schema": "magpie.index/1",
  "days": [
   {
+   "date": "2026-12-27",
+   "headline": "Running desktop agents offline, cutting reasoning tokens, editing 3D scenes, and more",
+   "events": 299,
+   "sources": 718,
+   "enriched": true,
+   "top": [
+    {
+     "id": "6cdb2168fd38",
+     "title": "Hermes Desktop adds offline Local Models on managed llama.cpp",
+     "impact": 5,
+     "vendor": "Nous Research",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-27-6cdb2168fd38"
+    },
+    {
+     "id": "ebbdf5955b14",
+     "title": "Agent-Reach CLI lets agents search six web platforms",
+     "impact": 4,
+     "vendor": "Open source",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-27-ebbdf5955b14"
+    },
+    {
+     "id": "5a68cf600c44",
+     "title": "ARTEX autonomous pentesting repo maintains strong GitHub momentum",
+     "impact": 4,
+     "vendor": "Open source",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-27-5a68cf600c44"
+    },
+    {
+     "id": "ca092a2c8c77",
+     "title": "Inkling 2 Mini Thinkingless cuts reasoning tokens without training",
+     "impact": 4,
+     "vendor": "Ash Eriga",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-27-ca092a2c8c77"
+    },
+    {
+     "id": "d277fea6b442",
+     "title": "Local LLM Leaderboard adds new quants and averaged repeat runs",
+     "impact": 4,
+     "vendor": "OpenEvals",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-27-d277fea6b442"
+    }
+   ],
+   "vendors": [
+    "Open source",
+    "Research",
+    "Qwen",
+    "Anthropic",
+    "Google",
+    "OpenAI"
+   ],
+   "topics": {
+    "models": 125,
+    "multimodal": 70,
+    "coding": 67,
+    "agents": 64,
+    "local": 45,
+    "infra": 35,
+    "evals": 30,
+    "security": 26,
+    "research": 22,
+    "mcp": 21,
+    "memory": 19,
+    "reverse": 12,
+    "robotics": 8
+   },
+   "kinds": {
+    "blog": 55,
+    "repo": 46,
+    "social": 42,
+    "paper": 40,
+    "model": 30,
+    "video": 28,
+    "space": 20,
+    "changelog": 16,
+    "community": 15,
+    "newsletter": 7
+   },
+   "constraints": [],
+   "threats": [
+    {
+     "id": "thr-2026-12-27-emcp-tools-post-meta-authorization",
+     "title": "EMCP Tools post meta authorization",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-27-charmbracelet-crush-argument-injection",
+     "title": "Charmbracelet Crush argument injection",
+     "severity": "medium",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-27-jarvis-registry-path-traversal",
+     "title": "Jarvis Registry path traversal",
+     "severity": "medium",
+     "exploited": null
+    }
+   ]
+  },
+  {
    "date": "2026-12-26",
    "headline": "Freezing running agents, offloading KV caches to NVMe, tuning AMD serving, and more",
    "events": 338,
@@ -9049,5 +9149,5 @@
    }
   }
  ],
- "latest": "2026-12-26"
+ "latest": "2026-12-27"
 }

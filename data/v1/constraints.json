@@ -1,6 +1,6 @@
 {
  "schema": "magpie.constraints/1",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "layers": {
   "training": "Training runs and compute",
   "publishing": "Publishing model weights",
@@ -64,7 +64,7 @@
    ],
    "published_at": "2026-12-23T12:00:00+00:00",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "signal": 81.6
   },
   {
@@ -120,7 +120,7 @@
    ],
    "published_at": "2026-12-20T12:00:00+00:00",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "signal": 81.6
   },
   {
@@ -175,7 +175,7 @@
    ],
    "published_at": "2026-12-18T12:00:00+00:00",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "signal": 81.6
   },
   {
@@ -227,8 +227,61 @@
    ],
    "published_at": "2026-12-19T12:00:00+00:00",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "signal": 75.6
+  },
+  {
+   "id": "80d073fe6661",
+   "key": "policy:inbox:url:congress.gov/bill/119th-congress/senate-bill/6088",
+   "headline": "U.S. Congress passes S.6088 banning AI chip exports to adversary nations",
+   "title": "U.S. Congress passes Export Controls Modernization Act of 2026 (S.6088) codifying AI chip export bans to China and adversary nations",
+   "harder": "Exporters face statutory bans on sending advanced AI chips and chipmaking equipment to China, Iran, Cuba, and North Korea, plus congressional license review and diversion-detection security mandates.",
+   "quote": "U.S. Congress passes Export Controls Modernization Act of 2026 (S.6088) codifying AI chip export bans to China and adversary nations",
+   "who": "AI chipmakers, equipment sellers, and buyers in China, Iran, Cuba, and North Korea",
+   "why": "Codifying export bans, congressional license review, and diversion-detection rules locks in hardware supply limits and adds compliance overhead across the AI chip supply chain.",
+   "limits": "Awaiting the President's signature to become law",
+   "status": "proposed",
+   "instrument": "bill",
+   "layers": [
+    "chips"
+   ],
+   "jurisdiction": "US",
+   "issuer": "U.S. Congress",
+   "effective": null,
+   "comment_deadline": null,
+   "access_now": false,
+   "impact": 4,
+   "ripples": [
+    {
+     "topic": "infra",
+     "effect": "Locks in statutory bans on advanced AI chip exports to adversaries."
+    },
+    {
+     "topic": "security",
+     "effect": "Mandates diversion-detection security mechanisms for advanced AI chip exports."
+    }
+   ],
+   "hats": {
+    "architect": "Plan compute sourcing around statutory bans on AI chip and chipmaking equipment exports to adversary nations.",
+    "security": "Prepare for mandatory diversion-detection security mechanisms on advanced AI chips under S.6088.",
+    "product": "Expect permanent limits on advanced AI chip availability in China, Iran, Cuba, and North Korea.",
+    "scout": "Track presidential signature of S.6088 and congressional license reviews once enacted.",
+    "combinator": "Factor statutory AI chip export bans and diversion-detection mandates into long-term hardware plans."
+   },
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
+   "doc_url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
+   "primary": true,
+   "sources": [
+    {
+     "name": "U.S. Congress",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
+     "title": "U.S. Congress passes Export Controls Modernization Act of 2026 (S.6088) codifying AI chip export bans to China and adversary nations"
+    }
+   ],
+   "published_at": "2026-12-22T12:00:00+00:00",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-27",
+   "signal": 55.8
   },
   {
    "id": "956dc3f29814",
@@ -284,59 +337,6 @@
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-26",
    "signal": 62.9
-  },
-  {
-   "id": "80d073fe6661",
-   "key": "policy:inbox:url:congress.gov/bill/119th-congress/senate-bill/6088",
-   "headline": "U.S. Congress passes S.6088 banning AI chip exports to adversary nations",
-   "title": "U.S. Congress passes Export Controls Modernization Act of 2026 (S.6088) codifying AI chip export bans to China and adversary nations",
-   "harder": "Exporters face statutory bans on sending advanced AI chips and chipmaking equipment to China, Iran, Cuba, and North Korea, plus congressional license review and diversion-detection security mandates.",
-   "quote": "U.S. Congress passes Export Controls Modernization Act of 2026 (S.6088) codifying AI chip export bans to China and adversary nations",
-   "who": "AI chipmakers, equipment sellers, and buyers in China, Iran, Cuba, and North Korea",
-   "why": "Codifying export bans, congressional license review, and diversion-detection rules locks in hardware supply limits and adds compliance overhead across the AI chip supply chain.",
-   "limits": "Awaiting the President's signature to become law",
-   "status": "proposed",
-   "instrument": "bill",
-   "layers": [
-    "chips"
-   ],
-   "jurisdiction": "US",
-   "issuer": "U.S. Congress",
-   "effective": null,
-   "comment_deadline": null,
-   "access_now": false,
-   "impact": 4,
-   "ripples": [
-    {
-     "topic": "infra",
-     "effect": "Locks in statutory bans on advanced AI chip exports to adversaries."
-    },
-    {
-     "topic": "security",
-     "effect": "Mandates diversion-detection security mechanisms for advanced AI chip exports."
-    }
-   ],
-   "hats": {
-    "architect": "Plan compute sourcing around statutory bans on AI chip and chipmaking equipment exports to adversary nations.",
-    "security": "Prepare for mandatory diversion-detection security mechanisms on advanced AI chips under S.6088.",
-    "product": "Expect permanent limits on advanced AI chip availability in China, Iran, Cuba, and North Korea.",
-    "scout": "Track presidential signature of S.6088 and congressional license reviews once enacted.",
-    "combinator": "Factor statutory AI chip export bans and diversion-detection mandates into long-term hardware plans."
-   },
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
-   "doc_url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
-   "primary": true,
-   "sources": [
-    {
-     "name": "U.S. Congress",
-     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
-     "title": "U.S. Congress passes Export Controls Modernization Act of 2026 (S.6088) codifying AI chip export bans to China and adversary nations"
-    }
-   ],
-   "published_at": "2026-12-22T12:00:00+00:00",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
-   "signal": 55.8
   },
   {
    "id": "d83930f8feb2",
