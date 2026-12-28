@@ -2,6 +2,113 @@
  "schema": "magpie.index/1",
  "days": [
   {
+   "date": "2026-12-28",
+   "headline": "Sharing Apple Silicon memory, trimming agent context, connecting WeChat agents, and more",
+   "events": 288,
+   "sources": 718,
+   "enriched": true,
+   "top": [
+    {
+     "id": "c9c1e33c67cc",
+     "title": "agent-wechat opens WeChat to CLI, API, and agents",
+     "impact": 4,
+     "vendor": "Open source",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-28-c9c1e33c67cc"
+    },
+    {
+     "id": "b050768220f8",
+     "title": "context-mode cuts coding-agent tool output bytes 99 percent",
+     "impact": 4,
+     "vendor": "Open source",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-28-b050768220f8"
+    },
+    {
+     "id": "66266417f47e",
+     "title": "Uspace unifies streaming spatial reasoning and 3D reconstruction",
+     "impact": 3,
+     "vendor": "Uspace",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-28-66266417f47e"
+    },
+    {
+     "id": "39e26b6af927",
+     "title": "LangBot connects chat platforms to AI agent backends",
+     "impact": 4,
+     "vendor": "Open source",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-28-39e26b6af927"
+    },
+    {
+     "id": "b5b544d5d690",
+     "title": "Angle-Scheduled Muon replaces implicit step decay explicitly",
+     "impact": 3,
+     "vendor": "Research",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-28-b5b544d5d690"
+    }
+   ],
+   "vendors": [
+    "Open source",
+    "Research",
+    "Qwen",
+    "Anthropic",
+    "Aktor Lab",
+    "Google"
+   ],
+   "topics": {
+    "models": 132,
+    "agents": 65,
+    "coding": 63,
+    "multimodal": 63,
+    "local": 46,
+    "infra": 39,
+    "evals": 31,
+    "security": 26,
+    "research": 18,
+    "memory": 18,
+    "mcp": 16,
+    "reverse": 13,
+    "robotics": 8
+   },
+   "kinds": {
+    "blog": 56,
+    "social": 47,
+    "repo": 43,
+    "paper": 40,
+    "model": 30,
+    "video": 21,
+    "space": 19,
+    "changelog": 13,
+    "community": 11,
+    "newsletter": 7,
+    "news": 1
+   },
+   "constraints": [],
+   "threats": [
+    {
+     "id": "thr-2026-12-28-ecc-prompt-injection-triggers-os-command-execution",
+     "title": "ECC prompt injection triggers OS command execution via MCP reconnect hook",
+     "severity": "medium",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-28-bloopai-vibe-kanban-dns-rebinding-lets-attacker",
+     "title": "BloopAI Vibe Kanban DNS rebinding lets attacker control coding-agent server",
+     "severity": "medium",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-28-full-stack-ai-agent-template-rag-apps",
+     "title": "full-stack-ai-agent-template RAG apps let users clone credentials across tenants",
+     "severity": "medium",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-28-orchestratorinc-agent-orchestrator-terminal-mux-lacks-author",
+     "title": "OrchestratorInc agent-orchestrator terminal mux lacks authorization",
+     "severity": "medium",
+     "exploited": null
+    }
+   ]
+  },
+  {
    "date": "2026-12-27",
    "headline": "Running desktop agents offline, cutting reasoning tokens, editing 3D scenes, and more",
    "events": 299,
@@ -9149,5 +9256,5 @@
    }
   }
  ],
- "latest": "2026-12-27"
+ "latest": "2026-12-28"
 }
