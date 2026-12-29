@@ -2,6 +2,87 @@
  "schema": "magpie.index/1",
  "days": [
   {
+   "date": "2026-12-29",
+   "headline": "Qwen4-35B-A3B, LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex, Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation, and more",
+   "events": 366,
+   "sources": 682,
+   "enriched": false,
+   "top": [
+    {
+     "id": "740519acfba6",
+     "title": "Qwen/Qwen4-35B-A3B",
+     "impact": 5,
+     "vendor": "Qwen",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-29-740519acfba6"
+    },
+    {
+     "id": "0d5a75ca64d7",
+     "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+     "impact": 4,
+     "vendor": "Research",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-29-0d5a75ca64d7"
+    },
+    {
+     "id": "3b4faa5f22ee",
+     "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+     "impact": 4,
+     "vendor": "Research",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-29-3b4faa5f22ee"
+    },
+    {
+     "id": "c731d743448c",
+     "title": "unsloth/Qwen4-35B-A3B-GGUF",
+     "impact": 4,
+     "vendor": "Unsloth",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-29-c731d743448c"
+    },
+    {
+     "id": "66f667c7c8cf",
+     "title": "kalil0321/reverse-api-engineer",
+     "impact": 5,
+     "vendor": "Open source",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-29-66f667c7c8cf"
+    }
+   ],
+   "vendors": [
+    "Open source",
+    "Research",
+    "Anthropic",
+    "Qwen",
+    "Google",
+    "DeepSeek"
+   ],
+   "topics": {
+    "models": 179,
+    "coding": 96,
+    "agents": 93,
+    "multimodal": 87,
+    "infra": 60,
+    "local": 56,
+    "memory": 36,
+    "evals": 31,
+    "mcp": 24,
+    "reverse": 23,
+    "security": 23,
+    "research": 19,
+    "robotics": 15
+   },
+   "kinds": {
+    "social": 99,
+    "blog": 70,
+    "repo": 50,
+    "paper": 40,
+    "model": 30,
+    "community": 29,
+    "changelog": 21,
+    "space": 20,
+    "newsletter": 4,
+    "news": 3
+   },
+   "constraints": [],
+   "threats": []
+  },
+  {
    "date": "2026-12-28",
    "headline": "Sharing Apple Silicon memory, trimming agent context, connecting WeChat agents, and more",
    "events": 288,
@@ -9256,5 +9337,5 @@
    }
   }
  ],
- "latest": "2026-12-28"
+ "latest": "2026-12-29"
 }

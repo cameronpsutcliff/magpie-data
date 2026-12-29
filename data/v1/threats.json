@@ -1,6 +1,6 @@
 {
  "schema": "magpie.threats/1",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "threats": [
   {
    "id": "thr-2026-12-28-ecc-prompt-injection-triggers-os-command-execution",
@@ -4090,7 +4090,7 @@
     "url:github.com/advisories/GHSA-v267-gpq6-pvhv",
     "url:osv.dev/vulnerability/GHSA-v267-gpq6-pvhv"
    ],
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "reach": 2,
    "wide": false
   },
@@ -4542,7 +4542,7 @@
     "url:github.com/advisories/GHSA-984c-w4rc-mv87",
     "url:osv.dev/vulnerability/GHSA-984c-w4rc-mv87"
    ],
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "reach": 2,
    "wide": false
   },
@@ -8783,7 +8783,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-147800",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-150232"
    ],
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "reach": 2,
    "wide": false
   },
@@ -12351,7 +12351,7 @@
     "url:x.com/BursaMatus/status/2128778153338265635",
     "url:x.com/UpwindMDR/status/2132747031978414522"
    ],
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "reach": 2,
    "wide": false
   },
