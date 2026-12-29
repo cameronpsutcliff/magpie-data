@@ -3,8 +3,8 @@
  "days": [
   {
    "date": "2026-12-29",
-   "headline": "Qwen4-35B-A3B, LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex, Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation, and more",
-   "events": 366,
+   "headline": "Qwen4-35B-A3B, LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex, reverse-api-engineer, and more",
+   "events": 397,
    "sources": 682,
    "enriched": false,
    "top": [
@@ -23,11 +23,11 @@
      "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-29-0d5a75ca64d7"
     },
     {
-     "id": "3b4faa5f22ee",
-     "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
-     "impact": 4,
-     "vendor": "Research",
-     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-29-3b4faa5f22ee"
+     "id": "66f667c7c8cf",
+     "title": "kalil0321/reverse-api-engineer",
+     "impact": 5,
+     "vendor": "Open source",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-29-66f667c7c8cf"
     },
     {
      "id": "c731d743448c",
@@ -37,11 +37,11 @@
      "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-29-c731d743448c"
     },
     {
-     "id": "66f667c7c8cf",
-     "title": "kalil0321/reverse-api-engineer",
-     "impact": 5,
-     "vendor": "Open source",
-     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-29-66f667c7c8cf"
+     "id": "3b4faa5f22ee",
+     "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+     "impact": 4,
+     "vendor": "Research",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-29-3b4faa5f22ee"
     }
    ],
    "vendors": [
@@ -50,30 +50,30 @@
     "Anthropic",
     "Qwen",
     "Google",
-    "DeepSeek"
+    "Hugging Face"
    ],
    "topics": {
-    "models": 179,
-    "coding": 96,
-    "agents": 93,
-    "multimodal": 87,
-    "infra": 60,
-    "local": 56,
-    "memory": 36,
-    "evals": 31,
-    "mcp": 24,
-    "reverse": 23,
-    "security": 23,
-    "research": 19,
+    "models": 193,
+    "coding": 106,
+    "agents": 102,
+    "multimodal": 94,
+    "infra": 70,
+    "local": 63,
+    "memory": 43,
+    "evals": 36,
+    "mcp": 28,
+    "reverse": 26,
+    "research": 25,
+    "security": 24,
     "robotics": 15
    },
    "kinds": {
-    "social": 99,
-    "blog": 70,
+    "social": 125,
+    "blog": 74,
     "repo": 50,
     "paper": 40,
     "model": 30,
-    "community": 29,
+    "community": 30,
     "changelog": 21,
     "space": 20,
     "newsletter": 4,
