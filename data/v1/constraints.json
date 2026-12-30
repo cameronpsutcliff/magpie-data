@@ -1,6 +1,6 @@
 {
  "schema": "magpie.constraints/1",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "layers": {
   "training": "Training runs and compute",
   "publishing": "Publishing model weights",
@@ -15,18 +15,18 @@
   {
    "id": "82f85b944f60",
    "key": "policy:inbox:url:support.claude.com/en/articles/15425695-covered-models",
-   "headline": "Anthropic mandates 30-day retention for Claude Opus 5.6 users",
+   "headline": "Anthropic designates Opus 5.6 as Covered Model with 30-day retention mandate",
    "title": "Anthropic designates Claude Opus 5.6 as a Covered Model, mandating 30-day minimum prompt/completion retention and restricting Zero Data Retention across Claude, Bedrock, GCP, and Microsoft Foundry",
-   "harder": "Organizations using Claude Opus 5.6 across Claude apps, Claude Platform, Amazon Bedrock, Google Cloud Agent Platform, or Microsoft Foundry cannot use standard Zero Data Retention and must accept 30-day minimum prompt and completion retention unless eligible under Enterprise Frontier Safeguards.",
-   "quote": "Anthropic designates Claude Opus 5.6 as a Covered Model, mandating 30-day minimum prompt/completion retention and restricting Zero Data Retention across Claude, Bedrock, GCP, and Microsoft Foundry",
-   "who": "Claude Opus 5.6 users across Claude, Bedrock, GCP, and Microsoft Foundry",
-   "why": "Teams with strict zero-retention policies cannot deploy Claude Opus 5.6 without qualifying for Enterprise Frontier Safeguards or accepting 30-day retention.",
-   "limits": "Eligibility criteria for Enterprise Frontier Safeguards are not detailed in this excerpt.",
+   "harder": "Claude Opus 5.6 users must retain prompts and completions for at least 30 days, and Zero Data Retention is unavailable except for eligible Enterprise Frontier Safeguards customers, making data handling slower and costlier",
+   "quote": "30-day minimum retention by default. Prompts and model completions are retained for at least 30 days and then automatically deleted, unless they are subject to a safety investigation or we are legally required to…",
+   "who": "Claude Opus 5.6 users on all platforms",
+   "why": "Users lose the ability to use Zero Data Retention and face mandatory 30-day data retention, increasing costs and complicating compliance for sensitive workloads",
+   "limits": "",
    "status": "in_force",
    "instrument": "company_notice",
    "layers": [
     "access",
-    "hosting"
+    "training"
    ],
    "jurisdiction": "Global",
    "issuer": "Anthropic",
@@ -37,20 +37,12 @@
    "ripples": [
     {
      "topic": "security",
-     "effect": "Mandated 30-day retention blocks standard zero-retention compliance for regulated workloads."
-    },
-    {
-     "topic": "infra",
-     "effect": "Retention applies across Bedrock, GCP, and Foundry, blocking cloud-host workarounds."
+     "effect": "longer data retention increases exposure window for misuse"
     }
    ],
    "hats": {
-    "architect": "Audit Claude Opus 5.6 routing across Bedrock, GCP, and Foundry for mandatory 30-day prompt and completion retention.",
-    "security": "Review data handling approvals because standard Zero Data Retention is disabled for Claude Opus 5.6.",
-    "data": "Prevent regulated or sensitive payloads from reaching Claude Opus 5.6 unless approved under Enterprise Frontier Safeguards.",
-    "product": "Check customer privacy commitments before enabling Claude Opus 5.6 for enterprise tiers requiring zero retention.",
-    "scout": "Track Anthropic Covered Models designations as newer frontier releases inherit mandatory retention across all cloud surfaces.",
-    "combinator": "Route sensitive workflows to non-covered Claude models that still honor existing zero-retention settings."
+    "security": "longer retention expands forensic data available",
+    "product": "teams renegotiate data handling terms"
    },
    "url": "https://support.claude.com/en/articles/15425695-covered-models",
    "doc_url": "https://support.claude.com/en/articles/15425695-covered-models",
@@ -64,7 +56,7 @@
    ],
    "published_at": "2026-12-23T12:00:00+00:00",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-30",
    "signal": 81.6
   },
   {
@@ -120,7 +112,7 @@
    ],
    "published_at": "2026-12-20T12:00:00+00:00",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-30",
    "signal": 81.6
   },
   {
@@ -175,7 +167,7 @@
    ],
    "published_at": "2026-12-18T12:00:00+00:00",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-30",
    "signal": 81.6
   },
   {
@@ -227,7 +219,7 @@
    ],
    "published_at": "2026-12-19T12:00:00+00:00",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-30",
    "signal": 75.6
   },
   {
@@ -280,7 +272,7 @@
    ],
    "published_at": "2026-12-22T12:00:00+00:00",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-30",
    "signal": 55.8
   },
   {

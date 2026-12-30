@@ -2,6 +2,137 @@
  "schema": "magpie.index/1",
  "days": [
   {
+   "date": "2026-12-30",
+   "headline": "Halving GRPO attention cost, serving video on Cloud TPUs, shrinking MAGI-2, and more",
+   "events": 423,
+   "sources": 718,
+   "enriched": true,
+   "top": [
+    {
+     "id": "6b6041427b81",
+     "title": "Unsloth adds Dynamic v3.5, multimodal support, Windows signing",
+     "impact": 5,
+     "vendor": "Unsloth",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-30-6b6041427b81"
+    },
+    {
+     "id": "a3e99bcb6577",
+     "title": "Sand AI releases MAGI-2 text-to-video model",
+     "impact": 4,
+     "vendor": "Open source",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-30-a3e99bcb6577"
+    },
+    {
+     "id": "64abd6fc3045",
+     "title": "Hugging Face TRL v1.21.0 halves GRPO tree attention cost",
+     "impact": 5,
+     "vendor": "Hugging Face",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-30-64abd6fc3045"
+    },
+    {
+     "id": "612e1183f054",
+     "title": "Study tests agents directly editing model weights",
+     "impact": 3,
+     "vendor": "Research",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-30-612e1183f054"
+    },
+    {
+     "id": "16e21d7f7f04",
+     "title": "Cursor publishes plugin specification and official plugins",
+     "impact": 4,
+     "vendor": "Cursor",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-30-16e21d7f7f04"
+    }
+   ],
+   "vendors": [
+    "Open source",
+    "Research",
+    "Anthropic",
+    "Qwen",
+    "OpenAI",
+    "Google"
+   ],
+   "topics": {
+    "models": 187,
+    "agents": 111,
+    "coding": 101,
+    "multimodal": 95,
+    "local": 60,
+    "infra": 60,
+    "memory": 33,
+    "mcp": 33,
+    "research": 28,
+    "evals": 27,
+    "security": 17,
+    "reverse": 15,
+    "robotics": 7
+   },
+   "kinds": {
+    "social": 101,
+    "blog": 69,
+    "repo": 48,
+    "video": 46,
+    "paper": 40,
+    "model": 30,
+    "community": 28,
+    "changelog": 21,
+    "space": 20,
+    "newsletter": 18,
+    "news": 2
+   },
+   "constraints": [],
+   "threats": [
+    {
+     "id": "thr-2026-12-30-apache-answer-vectorsearch-visibility-check-skip",
+     "title": "Apache Answer VectorSearch visibility check skip",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-30-mcp-registry-unbounded-package-metadata-fetches",
+     "title": "MCP Registry unbounded package metadata fetches",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-30-pulumi-mcp-server-unauthenticated-http-transport",
+     "title": "Pulumi MCP Server unauthenticated HTTP transport",
+     "severity": "medium",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-30-ccglass-path-traversal-in-unauthenticated-dashboard",
+     "title": "ccglass path traversal in unauthenticated dashboard",
+     "severity": "medium",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-30-browser-use-domain-allowlist-bypass-via-fnmatch",
+     "title": "browser-use domain allowlist bypass via fnmatch",
+     "severity": "medium",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-30-openclaw-symlink-bypass-of-codex-read-policies",
+     "title": "OpenClaw symlink bypass of Codex read policies",
+     "severity": "medium",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-30-gmail-mcp-server-path-traversal-in-attachment",
+     "title": "Gmail-MCP-Server path traversal in attachment download",
+     "severity": "medium",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-30-ragflow-missing-authorization-on-system-variables",
+     "title": "RAGFlow missing authorization on system variables",
+     "severity": "medium",
+     "exploited": null
+    }
+   ]
+  },
+  {
    "date": "2026-12-29",
    "headline": "Qwen4-35B-A3B, LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex, reverse-api-engineer, and more",
    "events": 397,
@@ -9337,5 +9468,5 @@
    }
   }
  ],
- "latest": "2026-12-29"
+ "latest": "2026-12-30"
 }
