@@ -2,6 +2,154 @@
  "schema": "magpie.index/1",
  "days": [
   {
+   "date": "2026-12-31",
+   "headline": "Serving video on TPUs, running 109,000-agent swarms, rendering 3D locally, and more",
+   "events": 398,
+   "sources": 718,
+   "enriched": true,
+   "top": [
+    {
+     "id": "0c893ed5a2f1",
+     "title": "vLLM-Omni plugin serves image and video models on Cloud TPUs",
+     "impact": 5,
+     "vendor": "Google and Inferact",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-31-0c893ed5a2f1"
+    },
+    {
+     "id": "5ecaff55efb4",
+     "title": "Raea renders AI-directed videos, 3D, and games on local GPUs",
+     "impact": 4,
+     "vendor": "Open source",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-31-5ecaff55efb4"
+    },
+    {
+     "id": "7c1bac5e037f",
+     "title": "WoRV-0 trains 9B robot control model in simulation",
+     "impact": 3,
+     "vendor": "Research",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-31-7c1bac5e037f"
+    },
+    {
+     "id": "247dcb56cdbe",
+     "title": "Reelvolve introduces self-evolving code-video agents and CVRSI-Bench",
+     "impact": 3,
+     "vendor": "Research",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-31-247dcb56cdbe"
+    },
+    {
+     "id": "d9871a737675",
+     "title": "Spool open-sources Rust middleware for single-machine agent swarms",
+     "impact": 4,
+     "vendor": "Spool",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-31-d9871a737675"
+    }
+   ],
+   "vendors": [
+    "Open source",
+    "Research",
+    "Qwen",
+    "Anthropic",
+    "Google",
+    "OpenAI"
+   ],
+   "topics": {
+    "models": 160,
+    "multimodal": 106,
+    "agents": 101,
+    "coding": 96,
+    "local": 66,
+    "infra": 63,
+    "evals": 31,
+    "mcp": 28,
+    "research": 24,
+    "memory": 24,
+    "security": 20,
+    "robotics": 12,
+    "reverse": 12
+   },
+   "kinds": {
+    "social": 93,
+    "blog": 63,
+    "repo": 44,
+    "video": 43,
+    "paper": 40,
+    "model": 30,
+    "changelog": 25,
+    "newsletter": 23,
+    "space": 19,
+    "community": 18
+   },
+   "constraints": [],
+   "threats": [
+    {
+     "id": "thr-2026-12-31-sglang-weight-exfiltration-and-tampering",
+     "title": "SGLang weight exfiltration and tampering",
+     "severity": "critical",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-31-sglang-api-key-disclosure-via-server-info",
+     "title": "SGLang API key disclosure via server_info",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-31-passenger-workspace-trust-bypass-via-git-filter",
+     "title": "Passenger workspace trust bypass via git filter driver",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-31-librechat-account-takeover-via-unverified-provider-emails",
+     "title": "LibreChat account takeover via unverified provider emails",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-31-mcphub-regex-injection-in-prompts-get-handler",
+     "title": "MCPHub regex injection in prompts/get handler",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-31-nocobase-plugin-ai-privilege-escalation-via-aiworkflowtasks",
+     "title": "NocoBase plugin-ai privilege escalation via aiWorkflowTasks",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-31-fake-crypto-wallet-mcp-servers-on-pypi",
+     "title": "Fake crypto wallet MCP servers on PyPI run stealer on install and import",
+     "severity": "medium",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-31-baarai-artex-sandbox-egress-allowlist-suffix-match",
+     "title": "BaaRai ARTEX sandbox egress allowlist suffix match bypass",
+     "severity": "medium",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-31-malicious-pypi-mcp-wallet-package-execs-payload",
+     "title": "Malicious PyPI mcp-wallet package execs payload on server start",
+     "severity": "medium",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-31-weaviate-google-credential-ssrf-via-apiendpoint",
+     "title": "Weaviate Google credential SSRF via apiEndpoint",
+     "severity": "medium",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-31-phonebox-coding-agent-permission-cards-hide-sandbox",
+     "title": "PhoneBox coding-agent permission cards hide sandbox fields",
+     "severity": "medium",
+     "exploited": null
+    }
+   ]
+  },
+  {
    "date": "2026-12-30",
    "headline": "Halving GRPO attention cost, serving video on Cloud TPUs, shrinking MAGI-2, and more",
    "events": 423,
@@ -9468,5 +9616,5 @@
    }
   }
  ],
- "latest": "2026-12-30"
+ "latest": "2026-12-31"
 }

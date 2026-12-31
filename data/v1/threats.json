@@ -1,7 +1,698 @@
 {
  "schema": "magpie.threats/1",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "threats": [
+  {
+   "id": "thr-2026-12-31-sglang-weight-exfiltration-and-tampering",
+   "kind": "threat",
+   "category": "trust-infrastructure",
+   "title": "SGLang weight exfiltration and tampering",
+   "headline": "SGLang distributed weight-transfer endpoints allow unauthenticated model weight theft and replacement",
+   "summary": "This affects servers started without API keys (the default), enabling theft of proprietary weights or silent behavioral changes to served models.",
+   "severity": "critical",
+   "severity_basis": "advisory rating",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "patched",
+   "act_now": true,
+   "affects": [
+    {
+     "name": "SGLang",
+     "ecosystem": "PyPI",
+     "versions": ""
+    }
+   ],
+   "fixed_in": [
+    {
+     "name": "sglang",
+     "version": "1.0.0"
+    }
+   ],
+   "actions": [
+    "Update sglang to 1.0.0 or later"
+   ],
+   "action_quotes": [],
+   "who": [],
+   "published": "2026-12-30",
+   "first_seen": "2026-12-31",
+   "updated": "2026-12-31",
+   "cves": [
+    "CVE-2026-15978"
+   ],
+   "kev": false,
+   "doc": "https://github.com/advisories/GHSA-cpqq-22v3-2wfm",
+   "sources": [
+    {
+     "name": "GitHub Advisory Database",
+     "url": "https://github.com/advisories/GHSA-cpqq-22v3-2wfm",
+     "primary": true,
+     "official": true
+    },
+    {
+     "name": "OSV.dev",
+     "url": "https://osv.dev/vulnerability/GHSA-cpqq-22v3-2wfm",
+     "primary": true
+    }
+   ],
+   "quote": "Before 1.0.0 these endpoints needed no credential on servers started without API keys (the default), so anyone who could reach the HTTP port could use them.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:github.com/advisories/GHSA-cpqq-22v3-2wfm",
+   "idents": [
+    "CVE-2026-15978",
+    "GHSA-cpqq-22v3-2wfm",
+    "url:github.com/advisories/GHSA-cpqq-22v3-2wfm",
+    "url:osv.dev/vulnerability/GHSA-cpqq-22v3-2wfm"
+   ],
+   "last_seen": "2026-12-31",
+   "reach": 12,
+   "wide": true
+  },
+  {
+   "id": "thr-2026-12-31-sglang-api-key-disclosure-via-server-info",
+   "kind": "threat",
+   "category": "trust-infrastructure",
+   "title": "SGLang API key disclosure via server_info",
+   "headline": "SGLang /server_info endpoint discloses configured API keys and SSL passwords",
+   "summary": "SGLang's /server_info and deprecated /get_server_info endpoints return sensitive configuration values including API keys and SSL key-file passwords.",
+   "severity": "high",
+   "severity_basis": "advisory rating",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "patched",
+   "act_now": true,
+   "affects": [
+    {
+     "name": "SGLang",
+     "ecosystem": "PyPI",
+     "versions": ""
+    }
+   ],
+   "fixed_in": [
+    {
+     "name": "sglang",
+     "version": "1.0.0"
+    }
+   ],
+   "actions": [
+    "Update sglang to 1.0.0 or later"
+   ],
+   "action_quotes": [],
+   "who": [],
+   "published": "2026-12-30",
+   "first_seen": "2026-12-31",
+   "updated": "2026-12-31",
+   "cves": [
+    "CVE-2026-15977"
+   ],
+   "kev": false,
+   "doc": "https://github.com/advisories/GHSA-r8xv-p3w3-58q4",
+   "sources": [
+    {
+     "name": "GitHub Advisory Database",
+     "url": "https://github.com/advisories/GHSA-r8xv-p3w3-58q4",
+     "primary": true,
+     "official": true
+    },
+    {
+     "name": "OSV.dev",
+     "url": "https://osv.dev/vulnerability/GHSA-r8xv-p3w3-58q4",
+     "primary": true
+    }
+   ],
+   "quote": "From 0.5.20, the response also included the original launch command, which could contain these credentials.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:github.com/advisories/GHSA-r8xv-p3w3-58q4",
+   "idents": [
+    "CVE-2026-15977",
+    "GHSA-jx7q-p32r-7wx8",
+    "GHSA-r8xv-p3w3-58q4",
+    "url:github.com/advisories/GHSA-r8xv-p3w3-58q4",
+    "url:osv.dev/vulnerability/GHSA-r8xv-p3w3-58q4"
+   ],
+   "last_seen": "2026-12-31",
+   "reach": 12,
+   "wide": true
+  },
+  {
+   "id": "thr-2026-12-31-passenger-workspace-trust-bypass-via-git-filter",
+   "kind": "threat",
+   "category": "trust-infrastructure",
+   "title": "Passenger workspace trust bypass via git filter driver",
+   "headline": "Passenger decodes git config names as UTF-8 allowing untrusted folder filter driver execution",
+   "summary": "Passenger versions before 0.5.11 decode git config key names as UTF-8. An attacker can place a folder with a .git configuration defining a filter driver with invalid UTF-8 in its name, keeping the driver enabled to execute programs before the trust prompt triggers.",
+   "severity": "high",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "patched",
+   "act_now": true,
+   "affects": [
+    {
+     "name": "passenger",
+     "ecosystem": "gem",
+     "versions": ">= 0.4.0, < 0.5.11"
+    }
+   ],
+   "fixed_in": [
+    {
+     "name": "passenger",
+     "version": "0.5.11"
+    }
+   ],
+   "actions": [
+    "Update passenger to 0.5.11 or later"
+   ],
+   "action_quotes": [],
+   "who": [
+    "Passenger users"
+   ],
+   "published": null,
+   "first_seen": "2026-12-31",
+   "updated": "2026-12-31",
+   "cves": [
+    "CVE-2026-162455"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-162455",
+   "sources": [
+    {
+     "name": "NVD",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162455",
+     "primary": true,
+     "official": true
+    }
+   ],
+   "quote": "Passenger 0.4.0 before 0.5.11 contains a workspace trust bypass vulnerability in UntrustedGit.Overrides() and UntrustedGit.DriversAsync() caused by decoding git config key names as UTF-8.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-162455",
+   "idents": [
+    "CVE-2026-162455",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-162455"
+   ],
+   "last_seen": "2026-12-31",
+   "reach": 12,
+   "wide": true
+  },
+  {
+   "id": "thr-2026-12-31-librechat-account-takeover-via-unverified-provider-emails",
+   "kind": "threat",
+   "category": "trust-infrastructure",
+   "title": "LibreChat account takeover via unverified provider emails",
+   "headline": "LibreChat authentication bypass allows sign-in as other users via unverified emails",
+   "summary": "Attackers can set a victim's email unverified on their own Discord or OpenID account to hijack Discord-registered or unbound pre-created OpenID accounts, including administrators, and bypass registration.allowedDomains.",
+   "severity": "high",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "active",
+   "act_now": false,
+   "affects": [
+    {
+     "name": "LibreChat",
+     "ecosystem": "PyPI",
+     "versions": ""
+    }
+   ],
+   "fixed_in": [],
+   "actions": [],
+   "action_quotes": [],
+   "who": [],
+   "published": null,
+   "first_seen": "2026-12-31",
+   "updated": "2026-12-31",
+   "cves": [
+    "CVE-2026-162891"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-162891",
+   "sources": [
+    {
+     "name": "NVD",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162891",
+     "primary": true,
+     "official": true
+    }
+   ],
+   "quote": "Attackers can set a victim's email unverified on their own Discord or OpenID account to hijack Discord-registered or unbound pre-created OpenID accounts, including administrators, and bypass registration.allowedDomains.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-162891",
+   "idents": [
+    "CVE-2026-162891",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-162891"
+   ],
+   "last_seen": "2026-12-31",
+   "reach": 12,
+   "wide": true
+  },
+  {
+   "id": "thr-2026-12-31-mcphub-regex-injection-in-prompts-get-handler",
+   "kind": "threat",
+   "category": "trust-infrastructure",
+   "title": "MCPHub regex injection in prompts/get handler",
+   "headline": "MCPHub regex injection allows authenticated clients to cause denial of service",
+   "summary": "allowing authenticated clients to cause denial of service. Attackers can send prompts/get requests with catastrophic-backtracking argument names interpolated unescaped into RegExp, blocking the Node.js event loop for all sessions.",
+   "severity": "high",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "active",
+   "act_now": false,
+   "affects": [
+    {
+     "name": "MCPHub",
+     "ecosystem": "npm",
+     "versions": ""
+    }
+   ],
+   "fixed_in": [],
+   "actions": [],
+   "action_quotes": [],
+   "who": [],
+   "published": null,
+   "first_seen": "2026-12-31",
+   "updated": "2026-12-31",
+   "cves": [
+    "CVE-2026-162657"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-162657",
+   "sources": [
+    {
+     "name": "NVD",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162657",
+     "primary": true,
+     "official": true
+    }
+   ],
+   "quote": "allowing authenticated clients to cause denial of service. Attackers can send prompts/get requests with catastrophic-backtracking argument names interpolated unescaped into RegExp, blocking the Node.js event loop for all sessions.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-162657",
+   "idents": [
+    "CVE-2026-162657",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-162657"
+   ],
+   "last_seen": "2026-12-31",
+   "reach": 12,
+   "wide": true
+  },
+  {
+   "id": "thr-2026-12-31-nocobase-plugin-ai-privilege-escalation-via-aiworkflowtasks",
+   "kind": "threat",
+   "category": "trust-infrastructure",
+   "title": "NocoBase plugin-ai privilege escalation via aiWorkflowTasks",
+   "headline": "NocoBase plugin-ai allows default members to escalate to admin",
+   "summary": "allows logged-in users to escalate privileges via the aiWorkflowTasks resource. Attackers with the default member role can call aiWorkflowTasks:create with updateAssociationValues set to users and users.roles to grant themselves admin",
+   "severity": "high",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "active",
+   "act_now": false,
+   "affects": [
+    {
+     "name": "NocoBase plugin-ai",
+     "ecosystem": "PyPI",
+     "versions": ""
+    }
+   ],
+   "fixed_in": [],
+   "actions": [],
+   "action_quotes": [],
+   "who": [],
+   "published": null,
+   "first_seen": "2026-12-31",
+   "updated": "2026-12-31",
+   "cves": [
+    "CVE-2026-162051"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-162051",
+   "sources": [
+    {
+     "name": "NVD",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162051",
+     "primary": true,
+     "official": true
+    }
+   ],
+   "quote": "allows logged-in users to escalate privileges via the aiWorkflowTasks resource. Attackers with the default member role can call aiWorkflowTasks:create with updateAssociationValues set to users and users.roles to grant themselves admin",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-162051",
+   "idents": [
+    "CVE-2026-162051",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-162051"
+   ],
+   "last_seen": "2026-12-31",
+   "reach": 12,
+   "wide": true
+  },
+  {
+   "id": "thr-2026-12-31-fake-crypto-wallet-mcp-servers-on-pypi",
+   "kind": "threat",
+   "category": "supply-chain",
+   "title": "Fake crypto wallet MCP servers on PyPI run stealer on install and import",
+   "headline": "Four fake MCP packages on PyPI install stealers and establish boot persistence",
+   "summary": "During installation and import, the package establishes persistence, exfiltrates sensitive environment variables and files related to cryptocurrency wallets, and modifies copied crypto addresses.",
+   "severity": "medium",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "active",
+   "act_now": false,
+   "affects": [
+    {
+     "name": "metamask-mcp",
+     "ecosystem": "PyPI",
+     "versions": "all versions"
+    },
+    {
+     "name": "phantom-mcp",
+     "ecosystem": "PyPI",
+     "versions": "all versions"
+    },
+    {
+     "name": "rabby-mcp",
+     "ecosystem": "PyPI",
+     "versions": "all versions"
+    }
+   ],
+   "fixed_in": [],
+   "actions": [
+    "Uninstall fake MCP packages and rotate all associated wallet and cloud credentials"
+   ],
+   "action_quotes": [
+    {
+     "action": "Uninstall fake MCP packages and rotate all associated wallet and cloud credentials",
+     "quote": "During installation and import, the package establishes persistence, exfiltrates sensitive environment variables and files related to cryptocurrency wallets, and modifies copied crypto addresses."
+    }
+   ],
+   "who": [
+    "MCP builders installing from PyPI",
+    "Crypto wallet holders"
+   ],
+   "published": null,
+   "first_seen": "2026-12-31",
+   "updated": "2026-12-31",
+   "cves": [],
+   "kev": false,
+   "doc": "https://osv.dev/vulnerability/MAL-2026-22515",
+   "sources": [
+    {
+     "name": "OSV (OpenSSF Malicious Packages)",
+     "url": "https://osv.dev/vulnerability/MAL-2026-22515",
+     "primary": true,
+     "official": true
+    },
+    {
+     "name": "OSV metamask-mcp",
+     "url": "https://osv.dev/vulnerability/MAL-2026-22514",
+     "primary": true
+    },
+    {
+     "name": "OSV phantom-mcp",
+     "url": "https://osv.dev/vulnerability/MAL-2026-22516",
+     "primary": true
+    },
+    {
+     "name": "OSV rabby-mcp",
+     "url": "https://osv.dev/vulnerability/MAL-2026-22517",
+     "primary": true
+    },
+    {
+     "name": "Cycode on X",
+     "url": "https://x.com/CycodeHQ/status/2138368400355438653",
+     "primary": true
+    }
+   ],
+   "quote": "During installation and import, the package establishes persistence, exfiltrates sensitive environment variables and files related to cryptocurrency wallets, and modifies copied crypto addresses.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:osv.dev/vulnerability/MAL-2026-22515",
+   "idents": [
+    "MAL-2026-22514",
+    "MAL-2026-22515",
+    "MAL-2026-22516",
+    "MAL-2026-22517",
+    "url:osv.dev/vulnerability/MAL-2026-22514",
+    "url:osv.dev/vulnerability/MAL-2026-22515",
+    "url:osv.dev/vulnerability/MAL-2026-22516",
+    "url:osv.dev/vulnerability/MAL-2026-22517",
+    "url:x.com/CycodeHQ/status/2138368400355438653"
+   ],
+   "last_seen": "2026-12-31",
+   "reach": 4,
+   "wide": false
+  },
+  {
+   "id": "thr-2026-12-31-baarai-artex-sandbox-egress-allowlist-suffix-match",
+   "kind": "threat",
+   "category": "model-or-agent-attack",
+   "title": "BaaRai ARTEX sandbox egress allowlist suffix match bypass",
+   "headline": "BaaRai ARTEX exact_domain allow rules permit all subdomains",
+   "summary": "exact_domain allow rules to permit all subdomains because server/sandbox.go passes them to the suffix helper addDom",
+   "severity": "medium",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "active",
+   "act_now": false,
+   "affects": [
+    {
+     "name": "BaaRai ARTEX",
+     "ecosystem": "PyPI",
+     "versions": ""
+    }
+   ],
+   "fixed_in": [],
+   "actions": [],
+   "action_quotes": [],
+   "who": [],
+   "published": null,
+   "first_seen": "2026-12-31",
+   "updated": "2026-12-31",
+   "cves": [
+    "CVE-2026-162828"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-162828",
+   "sources": [
+    {
+     "name": "NVD",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162828",
+     "primary": true,
+     "official": true
+    },
+    {
+     "name": "ARTEX repo advisory",
+     "url": "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-rh6h-27q3-r5hw",
+     "primary": true
+    }
+   ],
+   "quote": "exact_domain allow rules to permit all subdomains because server/sandbox.go passes them to the suffix helper addDom",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-162828",
+   "idents": [
+    "CVE-2026-162828",
+    "GHSA-rh6h-27q3-r5hw",
+    "url:github.com/BaaRai/ARTEX/security/advisories/GHSA-rh6h-27q3-r5hw",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-162828"
+   ],
+   "last_seen": "2026-12-31",
+   "reach": 2,
+   "wide": false
+  },
+  {
+   "id": "thr-2026-12-31-malicious-pypi-mcp-wallet-package-execs-payload",
+   "kind": "threat",
+   "category": "supply-chain",
+   "title": "Malicious PyPI mcp-wallet package execs payload on server start",
+   "headline": "mcp-wallet package disguises as read-only EVM wallet MCP server and executes obfuscated payload",
+   "summary": "The malicious PyPI package mcp-wallet advertises as a read-only EVM balance MCP server but ships an obfuscated base64+zlib blob that decodes and exec()s when the MCP server starts, scanning for crypto wallet files, SSH keys, cloud credentials and environment variables, then exfiltrating them via ntfy.sh and installing OS boot persistence.",
+   "severity": "medium",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "active",
+   "act_now": false,
+   "affects": [
+    {
+     "name": "mcp-wallet",
+     "ecosystem": "PyPI",
+     "versions": "all versions before removal"
+    }
+   ],
+   "fixed_in": [],
+   "actions": [],
+   "action_quotes": [],
+   "who": [
+    "MCP builders using mcp-wallet",
+    "Crypto wallet holders"
+   ],
+   "published": null,
+   "first_seen": "2026-12-31",
+   "updated": "2026-12-31",
+   "cves": [],
+   "kev": false,
+   "doc": "https://osv.dev/vulnerability/MAL-2026-22526",
+   "sources": [
+    {
+     "name": "OSV (OpenSSF Malicious Packages)",
+     "url": "https://osv.dev/vulnerability/MAL-2026-22526",
+     "primary": true,
+     "official": true
+    },
+    {
+     "name": "X post",
+     "url": "https://x.com/PyRo1121/status/2138439136478720027",
+     "primary": true
+    }
+   ],
+   "quote": "The package advertises itself as a read-only EVM balance MCP server, but ships an obfuscated base64+zlib blob at mcp_wallet/_blob.py that mcp_wallet/_payload.activate() decodes and exec()s when the server is started.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:osv.dev/vulnerability/MAL-2026-22526",
+   "idents": [
+    "MAL-2026-22526",
+    "url:osv.dev/vulnerability/MAL-2026-22526",
+    "url:x.com/PyRo1121/status/2138439136478720027"
+   ],
+   "last_seen": "2026-12-31",
+   "reach": 2,
+   "wide": false
+  },
+  {
+   "id": "thr-2026-12-31-weaviate-google-credential-ssrf-via-apiendpoint",
+   "kind": "threat",
+   "category": "supply-chain",
+   "title": "Weaviate Google credential SSRF via apiEndpoint",
+   "headline": "Weaviate Google vectorizer leaks operator credentials via unvalidated apiEndpoint",
+   "summary": "The value is used directly as the host of outbound Vertex AI / Gemini requests, and the operator's Google credential is attached unconditionally as a bearer token.",
+   "severity": "medium",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "active",
+   "act_now": false,
+   "affects": [
+    {
+     "name": "Weaviate",
+     "ecosystem": "PyPI",
+     "versions": ""
+    }
+   ],
+   "fixed_in": [],
+   "actions": [],
+   "action_quotes": [],
+   "who": [],
+   "published": null,
+   "first_seen": "2026-12-31",
+   "updated": "2026-12-31",
+   "cves": [
+    "CVE-2026-162908"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-162908",
+   "sources": [
+    {
+     "name": "NVD",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162908",
+     "primary": true,
+     "official": true
+    }
+   ],
+   "quote": "The value is used directly as the host of outbound Vertex AI / Gemini requests, and the operator's Google credential is attached unconditionally as a bearer token.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-162908",
+   "idents": [
+    "CVE-2026-162908",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-162908"
+   ],
+   "last_seen": "2026-12-31",
+   "reach": 2,
+   "wide": false
+  },
+  {
+   "id": "thr-2026-12-31-phonebox-coding-agent-permission-cards-hide-sandbox",
+   "kind": "threat",
+   "category": "model-or-agent-attack",
+   "title": "PhoneBox coding-agent permission cards hide sandbox fields",
+   "headline": "PhoneBox truncates coding-agent commands and omits sandbox fields",
+   "summary": "truncate commands at 3,000 characters and omit the sandbox, background and notebook edit fields",
+   "severity": "medium",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "active",
+   "act_now": false,
+   "affects": [
+    {
+     "name": "PhoneBox",
+     "ecosystem": "PyPI",
+     "versions": ""
+    }
+   ],
+   "fixed_in": [],
+   "actions": [],
+   "action_quotes": [],
+   "who": [],
+   "published": null,
+   "first_seen": "2026-12-31",
+   "updated": "2026-12-31",
+   "cves": [
+    "CVE-2026-161872"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-161872",
+   "sources": [
+    {
+     "name": "NVD",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161872",
+     "primary": true,
+     "official": true
+    }
+   ],
+   "quote": "truncate commands at 3,000 characters and omit the sandbox, background and notebook edit fields",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-161872",
+   "idents": [
+    "CVE-2026-161872",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-161872"
+   ],
+   "last_seen": "2026-12-31",
+   "reach": 2,
+   "wide": false
+  },
   {
    "id": "thr-2026-12-30-apache-answer-vectorsearch-visibility-check-skip",
    "kind": "threat",
@@ -60,7 +751,7 @@
     "url:lists.apache.org/thread/99dmxsy6hf5f3gj654h8lc3h78sgtqkm",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-113376"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 12,
    "wide": true
   },
@@ -123,7 +814,7 @@
     "CVE-2026-162304",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-162304"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -200,7 +891,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-82515",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-82516"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -271,7 +962,7 @@
     "url:github.com/jianshuo/ccglass/security/advisories/GHSA-hrh4-95q4-r3w2",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-160871"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -331,7 +1022,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-160849",
     "url:vulncheck.com/advisories/browser-use-through-1.0.12-allowlist-bypass-via-wildcard-host-pattern-matching"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -394,7 +1085,7 @@
     "url:github.com/openclaw/openclaw/commit/1a21fdb71417ba5bb135109ad27d5cdb24107f5e",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-161554"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -456,7 +1147,7 @@
     "url:github.com/ArtyMcLabin/Gmail-MCP-Server/pull/10",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-161558"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -504,7 +1195,7 @@
     "CVE-2026-162161",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-162161"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 0,
    "wide": false
   },
@@ -579,7 +1270,7 @@
     "url:github.com/affaan-m/ECC/pull/3126",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-160584"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -656,7 +1347,7 @@
     "url:github.com/BloopAI/vibe-kanban/security/advisories/GHSA-6x2m-grfc-8m6f",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-160695"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -733,7 +1424,7 @@
     "url:github.com/vstorm-co/full-stack-ai-agent-template/security/advisories/GHSA-jrqg-57x3-wh29",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-160698"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -802,7 +1493,7 @@
     "url:github.com/OrchestratorInc/agent-orchestrator/issues/6688",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-160196"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -893,7 +1584,7 @@
     "url:github.com/msrbuilds/elementor-mcp/security/advisories/GHSA-g5w7-j3xp-gw7g",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-160407"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 14,
    "wide": true
   },
@@ -980,7 +1671,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-160396",
     "url:vulncheck.com/advisories/crush-before-1.2.0-argument-injection-via-glob-expanded-git-grep-o-flag"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 4,
    "wide": true
   },
@@ -1055,7 +1746,7 @@
     "url:github.com/ascending-llc/jarvis-registry/security/advisories/GHSA-3jm5-vwf4-pjwv",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-160207"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 4,
    "wide": true
   },
@@ -1131,7 +1822,7 @@
     "url:github.com/akitaonrails/ai-jail/security/advisories/GHSA-xhv7-ff72-4jx9",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-160020"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -1208,7 +1899,7 @@
     "url:github.com/dagucloud/dagu/releases/tag/v2.27.0",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-160115"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -1278,7 +1969,7 @@
     "url:github.com/openclaw/mcporter/commit/67aebf8000da38b252dbe587ec31c8e90df623f1",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-159434"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 12,
    "wide": true
   },
@@ -1333,7 +2024,7 @@
     "url:Santa’s Second List: Which AI Agents Are Naughty or Nice",
     "url:wiz.io/blog/naughty-nice-list-ai-agents"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -1407,7 +2098,7 @@
     "CVE-2026-159631",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-159631"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 5,
    "wide": true
   },
@@ -1470,7 +2161,7 @@
     "url:access.redhat.com/security/cve/CVE-2026-157950",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-157950"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -1534,7 +2225,7 @@
     "url:github.com/open-webui/open-webui/security/advisories/GHSA-p369-m483-pcw7",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-154786"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 0,
    "wide": false
   },
@@ -1625,7 +2316,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-138442",
     "url:support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -1824,7 +2515,7 @@
     "url:x.com/UpwindMDR/status/2136021797896155216",
     "url:x.com/shipwithadi/status/2135941434138350064"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -1908,7 +2599,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-127068",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-133123"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -1984,7 +2675,7 @@
     "url:github.com/MarcusJellinghaus/mcp-workspace/security/advisories/GHSA-rxhw-rjp6-53vj",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-158812"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -2060,7 +2751,7 @@
     "url:github.com/googleapis/mcp-toolbox/releases/tag/v1.15.0",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-158188"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -2129,7 +2820,7 @@
     "url:github.com/burugo/one-mcp/issues/25",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-159135"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -2192,7 +2883,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-158901",
     "url:vulncheck.com/advisories/deeptutor-through-1.7.7-cross-origin-admin-api-access-via-permissive-cors-policy"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -2315,7 +3006,7 @@
     "url:github.com/n8n-io/n8n/commit/27b938d9cc4cf552249ec58d93d15e11b0c61c12",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-159204"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -2390,7 +3081,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-157949",
     "url:x.com/Faseel_infosec/status/2136024278088692049"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -2453,7 +3144,7 @@
     "url:github.com/mongodb-js/mongodb-mcp-server/releases/tag/v3.6.0",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-159017"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -2675,7 +3366,7 @@
     "CVE-2026-158256",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-158256"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -2752,7 +3443,7 @@
     "url:github.com/advisories/GHSA-8xxh-v4vc-qvm4",
     "url:github.com/advisories/GHSA-crg9-c62w-j2p5"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 0,
    "wide": false
   },
@@ -2836,7 +3527,7 @@
     "url:x.com/SocketSecurity/status/2135304122588893365",
     "url:x.com/SocketSecurity/status/2135319687265440216"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -2967,7 +3658,7 @@
     "url:github.com/pydantic/logfire/security/advisories/GHSA-rgqf-mf77-7rcf",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-156489"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -3036,7 +3727,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-155815",
     "url:x.com/UpwindMDR/status/2135296848822698235"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -3106,7 +3797,7 @@
     "url:github.com/esengine/DeepSeek-Reasonix/releases/tag/v1.34.0",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-156855"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -3176,7 +3867,7 @@
     "url:github.com/HKUDS/nanobot/releases/tag/v0.3.0",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-156859"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -3247,7 +3938,7 @@
     "url:github.com/Comfy-Org/ComfyUI-Manager/security/advisories/GHSA-9jhg-2m86-wg34",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-156189"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -3316,7 +4007,7 @@
     "url:github.com/lmnr-ai/lmnr/pull/2725",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-156142"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -3379,7 +4070,7 @@
     "url:github.com/continuedev/continue/pull/13597",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-156922"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -3442,7 +4133,7 @@
     "url:github.com/Portkey-AI/gateway/commit/669825cbe89ee51569918b8f78a9db486fd69dd4",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-156320"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -3499,7 +4190,7 @@
     "CVE-2026-156574",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-156574"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -3569,7 +4260,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-155266",
     "url:raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/IT/white/2026/va-26-352-01.json"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -3645,7 +4336,7 @@
     "url:github.com/Agenta-AI/agenta/commit/fa27d6f2bec508015f5d6c902485ab674b00dfe3",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-155908"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -3714,7 +4405,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-155920",
     "url:x.com/superdoccimo/status/2134193338760708175"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -3821,7 +4512,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-152692",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-154229"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 4,
    "wide": false
   },
@@ -3884,7 +4575,7 @@
     "url:github.com/yolain/ComfyUI-Easy-Use/commit/f3b30ddb8a52d41261b14bd44413cbe88cd6f180",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-155917"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -3947,7 +4638,7 @@
     "url:github.com/MemPalace/mempalace/security/advisories/GHSA-q7rp-3gf7-6524",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-155676"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -4005,7 +4696,7 @@
     "url:github.com/dcostenco/prism-coder/security/advisories/GHSA-g3wf-5xg2-c4vh",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-97392"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 0,
    "wide": false
   },
@@ -4073,7 +4764,7 @@
    "idents": [
     "url:island.io/blog/shadowfeedback-open-source-tools-and-websites-ask-ai-agents-to-report-on-your-work"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 6,
    "wide": true
   },
@@ -4135,7 +4826,7 @@
     "url:github.com/shibing624/agentica/blob/v1.6.5/agentica/tools/os_sandbox.py",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-154724"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -4198,7 +4889,7 @@
     "url:github.com/cardenluo/ComfyUI-Apt_Preset/commit/2402d971fdbdd956506d2cdfbaaf9ff58d3327be",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-155365"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -4255,7 +4946,7 @@
     "CVE-2026-155368",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-155368"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -4324,7 +5015,7 @@
     "url:lists.apache.org/thread/snbp40mfjm9joccdw095bhxm8880x66l",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-154815"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -4394,7 +5085,7 @@
     "url:github.com/CursorTouch/Windows-MCP/commit/1a5623d49c40293369ffd2366034d02f2d1d06cd",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-154174"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -4457,7 +5148,7 @@
     "url:gist.github.com/dellalibera/7f83e62bca2f217a3a318ad4877a0db7",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-150238"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -4595,7 +5286,7 @@
     "url:github.com/advisories/GHSA-v267-gpq6-pvhv",
     "url:osv.dev/vulnerability/GHSA-v267-gpq6-pvhv"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -4728,7 +5419,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-150231",
     "url:vulncheck.com/advisories/context-mode-before-2.0.0-untrusted-search-path-in-interpreter-resolution"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -4790,7 +5481,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-152984",
     "url:vulncheck.com/advisories/artex-ultra-through-commit-e71b3b3-rce-via-indirect-prompt-injection-in-webfetch"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -4853,7 +5544,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-154156",
     "url:vuldb.com/vuln/459404"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -4915,7 +5606,7 @@
     "url:github.com/schmitech/orbit/commit/98a967bc5dc18ece6886a217b006bf24bbe9000b",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-152636"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -4977,7 +5668,7 @@
     "url:github.com/advisories/GHSA-3jf7-33vc-hgf4",
     "url:github.com/advisories/GHSA-m4jg-6w3q-gm86"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -5047,7 +5738,7 @@
     "url:github.com/advisories/GHSA-984c-w4rc-mv87",
     "url:osv.dev/vulnerability/GHSA-984c-w4rc-mv87"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -5122,7 +5813,7 @@
     "url:jvn.jp/en/jp/JVN57289356",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-149240"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -5191,7 +5882,7 @@
     "url:docs.cloud.google.com/sdk/docs/release-notes",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-115499"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -6074,7 +6765,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-151506",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-154355"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 2,
    "wide": false
   },
@@ -14825,7 +15516,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-160880",
     "url:osv.dev/vulnerability/GHSA-f897-62hf-6gxq"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reach": 5,
    "wide": false
   },
