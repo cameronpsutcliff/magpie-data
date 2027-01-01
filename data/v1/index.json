@@ -2,6 +2,100 @@
  "schema": "magpie.index/1",
  "days": [
   {
+   "date": "2027-01-01",
+   "headline": "Serving GGUF in vLLM, opening real-time computer-use weights, training 1M-context MoEs, and more",
+   "events": 393,
+   "sources": 718,
+   "enriched": true,
+   "top": [
+    {
+     "id": "0c4f3fbb8a28",
+     "title": "MiniCPM-o-5_5 demonstrated on 1 GB RAM device",
+     "impact": 4,
+     "vendor": "OpenBMB",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2027-01-01-0c4f3fbb8a28"
+    },
+    {
+     "id": "f52d92cbe76e",
+     "title": "River AI releases open-weight River-1-Base text model",
+     "impact": 3,
+     "vendor": "River AI",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2027-01-01-f52d92cbe76e"
+    },
+    {
+     "id": "15fa09943948",
+     "title": "China Telecom releases 1M-context Xing4.1-Flash Apache-2.0 MoE",
+     "impact": 5,
+     "vendor": "China Telecom",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2027-01-01-15fa09943948"
+    },
+    {
+     "id": "53d144a8a9ab",
+     "title": "Agnes AI releases open multimodal Agnes-3.1-Flash model",
+     "impact": 3,
+     "vendor": "Agnes AI",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2027-01-01-53d144a8a9ab"
+    },
+    {
+     "id": "8e1f5d5c9d27",
+     "title": "Alibaba releases SkyCUA computer-use weights, data, and code",
+     "impact": 4,
+     "vendor": "Alibaba Accio",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2027-01-01-8e1f5d5c9d27"
+    }
+   ],
+   "vendors": [
+    "Open source",
+    "Research",
+    "Anthropic",
+    "Qwen",
+    "Google",
+    "OpenAI"
+   ],
+   "topics": {
+    "models": 169,
+    "multimodal": 97,
+    "agents": 95,
+    "coding": 91,
+    "local": 68,
+    "infra": 63,
+    "evals": 35,
+    "security": 29,
+    "memory": 27,
+    "mcp": 22,
+    "research": 22,
+    "reverse": 16,
+    "robotics": 10
+   },
+   "kinds": {
+    "social": 77,
+    "blog": 63,
+    "repo": 48,
+    "paper": 39,
+    "video": 38,
+    "community": 35,
+    "model": 30,
+    "changelog": 23,
+    "newsletter": 21,
+    "space": 19
+   },
+   "constraints": [],
+   "threats": [
+    {
+     "id": "thr-2027-01-01-hermes-agent-url-safety-filter-bypass",
+     "title": "Hermes Agent URL safety filter bypass",
+     "severity": "medium",
+     "exploited": null
+    },
+    {
+     "id": "thr-2027-01-01-baarai-artex-symlink-escape-and-jwt-forgery",
+     "title": "BaaRai ARTEX symlink escape and JWT forgery",
+     "severity": "medium",
+     "exploited": null
+    }
+   ]
+  },
+  {
    "date": "2026-12-31",
    "headline": "Serving video on TPUs, running 109,000-agent swarms, rendering 3D locally, and more",
    "events": 398,
@@ -9616,5 +9710,5 @@
    }
   }
  ],
- "latest": "2026-12-31"
+ "latest": "2027-01-01"
 }
