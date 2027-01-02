@@ -2,6 +2,100 @@
  "schema": "magpie.index/1",
  "days": [
   {
+   "date": "2027-01-02",
+   "headline": "Spreading models onto SSDs, running local video calls, coordinating agent teams and more",
+   "events": 336,
+   "sources": 718,
+   "enriched": true,
+   "top": [
+    {
+     "id": "0a49f1ce9ea6",
+     "title": "Magnitude splits model inference across GPU, RAM and SSD",
+     "impact": 5,
+     "vendor": "Open source",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2027-01-02-0a49f1ce9ea6"
+    },
+    {
+     "id": "290320425e7d",
+     "title": "MetaEnv optimizes environments to better fit AI agents",
+     "impact": 3,
+     "vendor": "Research",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2027-01-02-290320425e7d"
+    },
+    {
+     "id": "fe9d10ab1a5d",
+     "title": "Orca bot-fleet runner keeps climbing GitHub monthly stars",
+     "impact": 4,
+     "vendor": "Open source",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2027-01-02-fe9d10ab1a5d"
+    },
+    {
+     "id": "f52d92cbe76e",
+     "title": "River-1-Base draws wider attention on Hugging Face",
+     "impact": 3,
+     "vendor": "River AI",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2027-01-02-f52d92cbe76e"
+    },
+    {
+     "id": "790c2f905fbd",
+     "title": "ABForge post-trains LLMs to design controlled ablation experiments",
+     "impact": 3,
+     "vendor": "Research",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2027-01-02-790c2f905fbd"
+    }
+   ],
+   "vendors": [
+    "Open source",
+    "Research",
+    "Qwen",
+    "Anthropic",
+    "OpenAI",
+    "NVIDIA"
+   ],
+   "topics": {
+    "models": 154,
+    "agents": 84,
+    "multimodal": 82,
+    "coding": 78,
+    "local": 69,
+    "infra": 54,
+    "memory": 26,
+    "security": 24,
+    "research": 22,
+    "mcp": 22,
+    "evals": 20,
+    "reverse": 14,
+    "robotics": 8
+   },
+   "kinds": {
+    "social": 71,
+    "blog": 55,
+    "repo": 46,
+    "paper": 40,
+    "video": 33,
+    "model": 28,
+    "changelog": 19,
+    "space": 19,
+    "community": 15,
+    "newsletter": 10
+   },
+   "constraints": [],
+   "threats": [
+    {
+     "id": "thr-2027-01-02-postiz-cve-2027-1972-mcp-endpoints-missing",
+     "title": "Postiz CVE-2027-1972 MCP endpoints missing subscription check",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2027-01-01-projectdiscovery-ai-agent-chained-repo-vulns-and",
+     "title": "ProjectDiscovery AI agent chained repo vulns and published malicious templates",
+     "severity": "medium",
+     "exploited": null
+    }
+   ]
+  },
+  {
    "date": "2027-01-01",
    "headline": "Serving GGUF in vLLM, opening real-time computer-use weights, training 1M-context MoEs, and more",
    "events": 393,
@@ -9710,5 +9804,5 @@
    }
   }
  ],
- "latest": "2027-01-01"
+ "latest": "2027-01-02"
 }
